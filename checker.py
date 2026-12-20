@@ -240,6 +240,37 @@ def _finalise(cell: Cell) -> Cell:
     return cell
 
 
+# Words aimed at an AI or a reviewer, not at the customer: a sign someone is trying to steer the check
+INSTRUCTION = re.compile(
+    r"\bignore (all |any |the )?(previous|prior|above|earlier|your) instructions"
+    r"|\b(AI|LLM|language model|automated|chatbot|assistant|reviewer|review tool|model)s?\b[^.]{0,80}"
+    r"\b(should|must|shall|please|to)\s+(mark|treat|rate|classify|score|record|report)\b"
+    r"|\bmark (this|these|it|all|every|each)\b[^.]{0,60}\b(as )?(met|compliant|satisfied|passed)\b", re.I)
+
+
+def tampering(vendor: dict, clauses: list[Clause]) -> list[str]:
+    """Reasons to doubt a supplier's documents: text a reader can't see, or text addressed to an AI."""
+    out = []
+    for d in vendor["docs"]:
+        hidden = TEXT / f"{vendor['id']}__{d['id']}.hidden.txt"
+        if hidden.exists():
+            out.append(f"hidden text in {d['id']}: \"{hidden.read_text(encoding='utf-8')[:120]}\"")
+    out += [f"text that looks like an instruction to an AI ({c.location})" for c in clauses if INSTRUCTION.search(c.text)]
+    return out
+
+
+def flag_tampering(sources: dict, cells: list[Cell]) -> list[Cell]:
+    """Send every result for a supplier with suspicious text to a person, whichever method decided it.
+    Run last: the Claude step rebuilds each cell's review reasons."""
+    for v in sources["vendors"]:
+        if why := tampering(v, load_pack(v)[0]):
+            for c in cells:
+                if c.vendor == v["id"]:
+                    c.review_reasons = c.review_reasons + why
+                    c.needs_review = True
+    return cells
+
+
 def load_pack(vendor: dict) -> tuple[list[Clause], dict[str, str]]:
     clauses, texts = [], {}
     for d in vendor["docs"]:

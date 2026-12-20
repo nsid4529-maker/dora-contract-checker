@@ -129,6 +129,57 @@ def to_text(data: bytes) -> str:
     return normalise(docx_to_text(data) if data[:4] == b"PK\x03\x04" else html_to_text(data))
 
 
+# Inline styles that hide text from a reader. `(?<![\w-])` keeps "background-color" from matching "color".
+_HIDDEN_STYLE = re.compile(r"display\s*:\s*none|visibility\s*:\s*hidden|(?<![\w-])font-size\s*:\s*0(px|pt|em|rem|%)?\s*(;|!|$)"
+                           r"|(?<![\w-])opacity\s*:\s*0(\.0+)?\s*(;|!|$)|(?<![\w-])color\s*:\s*(#fff\b|#ffffff\b|white\b|transparent\b)", re.I)
+
+
+def hidden_text(data: bytes, checked: str) -> list[str]:
+    """Text a person reading the document can't see but this tool reads: a place to hide instructions or
+    keywords. A piece counts only if it ends up in `checked` (the text the tool reads) and is not also somewhere
+    a reader can see, so hidden menus and white headings repeating the visible title don't.
+    shortcut: inline styles, Word's hidden or white text and tiny PDF text only; CSS classes and white PDF
+    text are missed. Add a renderer-based check if a supplier is ever caught hiding text another way."""
+    hidden, shown = [], []
+    if data[:5] == b"%PDF-":
+        def visit(t, cm, tm, font, size):
+            (hidden if t.strip() and 0 < abs(size * tm[0] * cm[0]) < 4 else shown).append(t)  # under 4 points high
+        for page in PdfReader(io.BytesIO(data)).pages:
+            page.extract_text(visitor_text=visit)
+        hidden = ["".join(hidden)]
+    elif data[:4] == b"PK\x03\x04":
+        w = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
+        root = ElementTree.fromstring(zipfile.ZipFile(io.BytesIO(data)).read("word/document.xml"))
+        coloured = {el for el in root.iter()  # a table cell, paragraph or run with a coloured background
+                    for shd in el.findall(f"{w}tcPr/{w}shd") + el.findall(f"{w}pPr/{w}shd") + el.findall(f"{w}rPr/{w}shd")
+                    if shd.get(w + "fill", "auto").upper() not in ("AUTO", "FFFFFF")}
+        on_colour = {p for el in coloured for p in el.iter(w + "p")}
+        for para in root.iter(w + "p"):  # the hidden runs of one paragraph form one piece
+            runs = []
+            for run in para.findall(w + "r"):
+                props = run.find(w + "rPr")
+                colour = props.find(w + "color") if props is not None else None
+                text = "".join(t.text or "" for t in run.iter(w + "t"))
+                white = colour is not None and colour.get(w + "val", "").upper() == "FFFFFF" and para not in on_colour \
+                    and run not in coloured
+                if props is not None and (props.find(w + "vanish") is not None or white):
+                    runs.append(text)
+                else:
+                    shown.append(text)
+            hidden.append("".join(runs))
+            shown.append(" ")
+    else:
+        soup = BeautifulSoup(data, "lxml")
+        found = [e for e in soup.find_all(True) if e.has_attr("hidden") or _HIDDEN_STYLE.search(e.get("style") or "")]
+        hidden = [e.get_text(" ") for e in found]
+        for e in found:
+            e.clear()
+        shown = [soup.get_text(" ")]
+    flat, visible = " ".join(checked.split()), " ".join(normalise("".join(shown)).split())
+    pieces = (" ".join(normalise(p).split()) for p in hidden)
+    return list(dict.fromkeys(p for p in pieces if p and p in flat and p not in visible))
+
+
 def download(url: str, dest: pathlib.Path, refresh: bool) -> dict | None:
     if dest.exists() and not refresh:
         return None
@@ -185,6 +236,12 @@ def main(refresh: bool = False) -> None:
                 raw_path.unlink()
             continue
         (TEXT / f"{key}.txt").write_text(text, encoding="utf-8")
+        hidden = TEXT / f"{key}.hidden.txt"
+        if found := hidden_text(data, text):
+            hidden.write_text("\n".join(found), encoding="utf-8")
+            print(f"  WARNING {key}: text a reader can't see: {found[0][:80]!r}")
+        else:
+            hidden.unlink(missing_ok=True)
         print(f"  {key:<36} {len(text.split()):>7,} words  {'(fetched)' if meta else '(cached)'}")
     MANIFEST.write_text(json.dumps(manifest, indent=2, ensure_ascii=False), encoding="utf-8")
 

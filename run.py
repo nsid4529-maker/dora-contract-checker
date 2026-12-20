@@ -57,6 +57,9 @@ def main(refresh: bool, llm: bool = False, rules: pathlib.Path | None = None) ->
         why = [r for c in cells + (company[2] if company else []) for r in c.review_reasons]
         print(f"    Claude and the rules disagree on {sum(r.startswith('rules said') for r in why)} DORA cells; "
               f"{sum(r.startswith('LLM check failed') for r in why)} LLM checks failed")
+    cells = checker.flag_tampering(sources, cells)
+    if company:
+        company = (*company[:2], checker.flag_tampering(sources, company[2]))
     bad = [(c.vendor, c.req) for c in cells for e in c.evidence if not e.verified]
     print(f"    {len(cells)} cells, {sum(c.needs_review for c in cells)} for human review, "
           f"{sum(len(c.evidence) for c in cells) - len(bad)}/{sum(len(c.evidence) for c in cells)} quotes verified verbatim")
