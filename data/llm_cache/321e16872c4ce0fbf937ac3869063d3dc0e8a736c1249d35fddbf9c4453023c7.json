@@ -1,0 +1,26 @@
+{
+  "elements": [
+    {
+      "element": "cooperation obligation",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "ICE shall, taking into account the nature of the ICT Services provided, fully cooperate with the Regulated Service Recipient's Regulators",
+      "why": "ICE commits to full cooperation, but only during an enquiry or intervention and qualified by the nature of the ICT Services."
+    },
+    {
+      "element": "competent/supervisory authorities",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "\"Regulator\" means any public authority in the European Economic Area (EEA) that regulates a Regulated Service Recipient's financial services activities",
+      "why": "The cooperation duty runs to Regulators, which are defined to cover the authorities supervising the customer."
+    },
+    {
+      "element": "resolution authorities",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "\"Regulator\" means any public authority in the European Economic Area (EEA) that regulates a Regulated Service Recipient's financial services activities, including any resolution authority",
+      "why": "The Regulator definition used in the cooperation clause expressly includes any resolution authority."
+    }
+  ],
+  "instructions_in_clauses": false
+}

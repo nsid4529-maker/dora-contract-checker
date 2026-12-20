@@ -1,0 +1,26 @@
+{
+  "elements": [
+    {
+      "element": "cooperation obligation",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "Upon your reasonable request and at your expense, Tailscale will timely and diligently cooperate with any competent authority having legal jurisdiction over your financial regulated activities to the extent required by applicable law",
+      "why": "Tailscale commits to cooperate, but only on request, at the customer's expense, as far as law requires, and subject to confidentiality protections."
+    },
+    {
+      "element": "competent/supervisory authorities",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "Tailscale will timely and diligently cooperate with any competent authority having legal jurisdiction over your financial regulated activities to the extent required by applicable law",
+      "why": "Cooperation with competent authorities is covered but qualified, not full cooperation."
+    },
+    {
+      "element": "resolution authorities",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause commits Tailscale to cooperate with resolution authorities; clause 2 only puts audit-access duties on subprocessors."
+    }
+  ],
+  "instructions_in_clauses": false
+}

@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "assistance with ICT incidents",
+      "answer": "yes",
+      "clause": 2,
+      "quote": "Amplitude shall promptly take reasonable steps to investigate, identify the cause of an ICT Incident, mitigate and remediate any ICT Incident",
+      "why": "Amplitude commits to notify the customer and to investigate, mitigate and remediate ICT incidents."
+    },
+    {
+      "element": "cost basis stated",
+      "answer": "partly",
+      "clause": 3,
+      "quote": "any additional assistance and associated costs beyond the scope of the Agreement to be determined ex-ante (in advance) and mutually agreed by the parties",
+      "why": "Costs for extra assistance are left to future mutual agreement rather than fixed, and the clause does not expressly say in-scope assistance comes at no additional cost."
+    }
+  ],
+  "instructions_in_clauses": false
+}

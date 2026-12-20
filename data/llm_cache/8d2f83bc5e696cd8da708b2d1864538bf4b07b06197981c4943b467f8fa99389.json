@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "service levels described",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "Clause 1 only mentions \"agreed ICT Service levels\" without describing them, and no clause sets out actual service level descriptions."
+    },
+    {
+      "element": "updates and revisions",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause commits to updating or revising service level descriptions; clause 0 only lets the supplier change security measures on its own for other customers."
+    }
+  ],
+  "instructions_in_clauses": false
+}

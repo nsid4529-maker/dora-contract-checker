@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "description of services",
+      "answer": "yes",
+      "clause": 1,
+      "quote": "All functions and services are described and set forth in the applicable Agreement and Order Form.",
+      "why": "The addendum ties the description of all functions and services to the Agreement and Order Form, though the description itself is not in this document."
+    },
+    {
+      "element": "subcontracting permitted + conditions",
+      "answer": "partly",
+      "clause": 2,
+      "quote": "the Amplitude subprocessor functions and location of the ICT services are set forth at https://amplitude.com/subprocessor-list",
+      "why": "It implies subcontracting by listing subprocessor functions but sets no conditions for subcontracting critical or important functions."
+    }
+  ],
+  "instructions_in_clauses": false
+}

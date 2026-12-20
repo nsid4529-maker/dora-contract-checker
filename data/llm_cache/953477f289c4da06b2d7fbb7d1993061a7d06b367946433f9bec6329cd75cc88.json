@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "service levels described",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "incident.io will deliver the Services as defined in the Terms and any applicable Order Form and in accordance with the service levels specified in the Service Level Agreement.",
+      "why": "The supplier commits to deliver the services to service levels that are described in a referenced Service Level Agreement."
+    },
+    {
+      "element": "updates and revisions",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause covers how service level descriptions are updated or revised."
+    }
+  ],
+  "instructions_in_clauses": false
+}

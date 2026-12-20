@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "description of services",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "The Licensed Software and any associated services are described in the Agreement",
+      "why": "The addendum only refers to a description held elsewhere in the Agreement, so a clear and complete description cannot be confirmed here."
+    },
+    {
+      "element": "subcontracting permitted + conditions",
+      "answer": "yes",
+      "clause": 6,
+      "quote": "we may engage subcontractors, including our Affiliates, to assist in the performance of any services. If we subcontract any of our services under the Agreement:",
+      "why": "The contract states subcontracting is permitted and clauses 7-9 set the conditions: a written flow-down agreement, retained responsibility, and oversight."
+    }
+  ],
+  "instructions_in_clauses": false
+}

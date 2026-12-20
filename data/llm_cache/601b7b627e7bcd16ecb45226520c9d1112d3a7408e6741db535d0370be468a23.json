@@ -1,0 +1,40 @@
+{
+  "elements": [
+    {
+      "element": "audit/inspection by the firm or its appointee",
+      "answer": "yes",
+      "clause": 2,
+      "quote": "Commvault shall participate and fully cooperate with regards to Customer's right to monitor the Solutions under applicable Financial-Sector Laws including by cooperating with Customer's, or its Auditors' or Regulators' onsite inspections or audits.",
+      "why": "Commvault must fully cooperate with onsite inspections and audits by the customer and its auditors."
+    },
+    {
+      "element": "by competent authority",
+      "answer": "yes",
+      "clause": 2,
+      "quote": "Commvault shall participate and fully cooperate with regards to Customer's right to monitor the Solutions under applicable Financial-Sector Laws including by cooperating with Customer's, or its Auditors' or Regulators' onsite inspections or audits.",
+      "why": "Commvault must cooperate with onsite inspections and audits by the customer's regulators."
+    },
+    {
+      "element": "on-site access / copies",
+      "answer": "partly",
+      "clause": 2,
+      "quote": "Such inspections or audits may include unrestricted rights of access and the right to relevant documentation on-site.",
+      "why": "On-site access and documentation are only stated as things audits 'may include', and there is no explicit right to take copies."
+    },
+    {
+      "element": "alternative assurance",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause gives a right to agree alternative assurance levels when other clients' rights are affected."
+    },
+    {
+      "element": "scope, procedures and frequency",
+      "answer": "partly",
+      "clause": 2,
+      "quote": "align with Commvault on the scope, procedures, and frequency",
+      "why": "Scope, procedures and frequency are left to be aligned by the customer, and Commvault does not commit to provide these details."
+    }
+  ],
+  "instructions_in_clauses": false
+}

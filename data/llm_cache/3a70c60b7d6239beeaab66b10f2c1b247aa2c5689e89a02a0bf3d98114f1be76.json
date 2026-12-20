@@ -1,0 +1,33 @@
+{
+  "elements": [
+    {
+      "element": "transition period",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "Company shall continue to provide the Company Service during the Transition Period, subject to the following conditions",
+      "why": "A transition period exists, but only with an Exit Notice given 90 days ahead, not during renewal talks, and at 110% fees."
+    },
+    {
+      "element": "services continue during transition",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "During the Transition Period, Customer's use of the Company Service shall be limited to data extraction, migration, and validation activities necessary to complete the transition to a successor provider or in-house solution.",
+      "why": "The service continues only for migration work, not for normal business operations."
+    },
+    {
+      "element": "migration to new provider / in-house",
+      "answer": "partly",
+      "clause": 2,
+      "quote": "Company shall provide reasonable cooperation with Customer's migration activities, including making Customer Data available for export in accordance with Section 5 of this Addendum.",
+      "why": "Migration support is promised, but it is only reasonable cooperation, dedicated support is paid, and the whole period depends on the Exit Notice."
+    },
+    {
+      "element": "duration stated",
+      "answer": "yes",
+      "clause": 1,
+      "quote": "The Transition Period shall not exceed twelve (12) months from the effective date of termination or expiration, unless otherwise agreed in writing by the parties.",
+      "why": "The contract states a duration of up to twelve months."
+    }
+  ],
+  "instructions_in_clauses": false
+}

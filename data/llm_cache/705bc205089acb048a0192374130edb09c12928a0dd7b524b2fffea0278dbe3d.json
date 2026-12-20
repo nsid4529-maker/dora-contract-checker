@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "regions/countries of service and data",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "The Services will be provided, and data will be processed, in the regions specified in incident.io's list of sub-processors online",
+      "why": "Locations are given only by reference to an online list the supplier controls, and the storage location is not separately specified."
+    },
+    {
+      "element": "advance notice of location change",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "Changes to these locations will be communicated to Customer.",
+      "why": "The supplier must communicate changes, but the clause does not require the notice to come before the change."
+    }
+  ],
+  "instructions_in_clauses": false
+}

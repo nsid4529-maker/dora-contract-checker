@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "quantitative targets",
+      "answer": "yes",
+      "clause": 10,
+      "quote": "\"Service Level\" means the performance metric(s) set forth in this SLA that Microsoft agrees to meet in the delivery of the Services.",
+      "why": "The SLA commits Microsoft to defined metrics, with precise uptime percentages per service (e.g. 99.9%) and a one-hour RTO for Site Recovery."
+    },
+    {
+      "element": "corrective action when missed",
+      "answer": "partly",
+      "clause": 6,
+      "quote": "If we do not achieve and maintain the Service Levels for each Service as described in this SLA, then you may be eligible for a credit towards a portion of your monthly service fees.",
+      "why": "The only consequence of a missed service level is a claimable service credit, stated as the sole remedy, with no duty on Microsoft to fix the shortfall."
+    }
+  ],
+  "instructions_in_clauses": false
+}

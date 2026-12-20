@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "description of services",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "Customer acknowledges and agrees that: (a) the Tailscale DPA includes a clear and complete description of all ICT services to be provided by Tailscale under the Agreement",
+      "why": "The clause does not describe the services; it only has the customer acknowledge that a description exists in another document."
+    },
+    {
+      "element": "subcontracting permitted + conditions",
+      "answer": "yes",
+      "clause": 3,
+      "quote": "Tailscale will: thoroughly vet its Subprocessors, including with respect to their security measures, location, business continuity planning, and service levels; continuously monitor their performance to ensure contractual obligations are met; and ensure they are required to grant to Customer and its relevant competent and resolution authorities adequate rights of access, inspection and audit consistent with DORA.",
+      "why": "The clause allows subcontracting and sets conditions, including vetting, monitoring, access rights and the customer's objection rights under the DPA."
+    }
+  ],
+  "instructions_in_clauses": false
+}

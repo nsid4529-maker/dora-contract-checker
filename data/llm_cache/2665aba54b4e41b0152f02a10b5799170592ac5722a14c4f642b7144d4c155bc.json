@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "termination right",
+      "answer": "yes",
+      "clause": 2,
+      "quote": "You may terminate the Agreement in whole or in part by notice in writing with immediate effect in the following events:",
+      "why": "The customer gets an express right to terminate, including when its competent authority instructs it to (clause 3) and for breach or insolvency (clause 5)."
+    },
+    {
+      "element": "notice period",
+      "answer": "partly",
+      "clause": 2,
+      "quote": "by notice in writing with immediate effect",
+      "why": "Only immediate written notice for customer termination is set out; no minimum notice periods are defined, including for supplier termination."
+    }
+  ],
+  "instructions_in_clauses": false
+}

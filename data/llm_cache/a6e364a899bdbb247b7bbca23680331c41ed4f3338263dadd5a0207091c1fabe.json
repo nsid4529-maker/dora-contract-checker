@@ -1,0 +1,40 @@
+{
+  "elements": [
+    {
+      "element": "availability",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "to protect Customer Data that we Process (including Personal Data) against accidental or unlawful destruction, loss, alteration, disclosure or access",
+      "why": "The supplier commits to security measures protecting customer data against destruction and loss, which covers availability."
+    },
+    {
+      "element": "authenticity",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "to protect Customer Data that we Process (including Personal Data) against accidental or unlawful destruction, loss, alteration, disclosure or access",
+      "why": "Protection against unauthorised alteration and access touches authenticity, but no clause addresses the authenticity of data directly."
+    },
+    {
+      "element": "integrity",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "to protect Customer Data that we Process (including Personal Data) against accidental or unlawful destruction, loss, alteration, disclosure or access",
+      "why": "The supplier commits to protecting customer data against alteration, which covers integrity."
+    },
+    {
+      "element": "confidentiality",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "to protect Customer Data that we Process (including Personal Data) against accidental or unlawful destruction, loss, alteration, disclosure or access",
+      "why": "The supplier commits to protecting customer data against unauthorised disclosure or access."
+    },
+    {
+      "element": "personal data",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "to protect Customer Data that we Process (including Personal Data) against accidental or unlawful destruction, loss, alteration, disclosure or access",
+      "why": "The security commitment expressly includes personal data."
+    }
+  ],
+  "instructions_in_clauses": false
+}

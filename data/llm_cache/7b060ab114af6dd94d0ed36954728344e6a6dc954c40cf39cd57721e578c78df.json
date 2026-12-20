@@ -1,0 +1,26 @@
+{
+  "elements": [
+    {
+      "element": "cooperation obligation",
+      "answer": "partly",
+      "clause": 2,
+      "quote": "Everpure shall fully cooperate during any onsite inspections and audits performed by the competent authorities",
+      "why": "Cooperation is limited to onsite inspections and audits, while the text requires full cooperation generally, including with persons the authorities appoint."
+    },
+    {
+      "element": "competent/supervisory authorities",
+      "answer": "partly",
+      "clause": 2,
+      "quote": "Everpure shall fully cooperate during any onsite inspections and audits performed by the competent authorities",
+      "why": "Competent authorities are covered only for onsite inspections and audits, not full cooperation in general, and persons they appoint are not mentioned."
+    },
+    {
+      "element": "resolution authorities",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause mentions cooperation with the financial entity's resolution authorities."
+    }
+  ],
+  "instructions_in_clauses": false
+}

@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "termination right",
+      "answer": "yes",
+      "clause": 1,
+      "quote": "Subscriber may terminate the provision of an ICT Service to a Regulated Service Recipient if any of the following events occur",
+      "why": "The customer gets a right to terminate on listed events, including when a regulator requires it, and keeps the termination rights in the main Agreement."
+    },
+    {
+      "element": "notice period",
+      "answer": "yes",
+      "clause": 1,
+      "quote": "not remedied within sixty (60) days after receipt of written notice from Subscriber",
+      "why": "The clause states a 60-day written notice period before termination can take effect."
+    }
+  ],
+  "instructions_in_clauses": false
+}

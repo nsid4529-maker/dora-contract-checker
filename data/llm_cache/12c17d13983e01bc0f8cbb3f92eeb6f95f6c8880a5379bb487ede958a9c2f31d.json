@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "provider participates",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "Recipient may request in writing from DBAG that DBAG's personnel involved in the provision of the ICT-Services shall take part in the Recipient's ICT security awareness programmes and digital operational resilience training.",
+      "why": "The clause sets the conditions for DBAG's personnel to take part: a written request, an incident trigger and an appropriateness test, with clause 1 spelling out the test and clause 3 making it a paid service."
+    },
+    {
+      "element": "awareness / resilience training",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "shall take part in the Recipient's ICT security awareness programmes and digital operational resilience training",
+      "why": "Participation covers the customer's own ICT security awareness programmes and digital operational resilience training under Article 13(6)."
+    }
+  ],
+  "instructions_in_clauses": false
+}

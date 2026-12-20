@@ -1,0 +1,26 @@
+{
+  "elements": [
+    {
+      "element": "cooperation obligation",
+      "answer": "partly",
+      "clause": 5,
+      "quote": "Microsoft agrees to cooperate with Regulators, where appropriate and necessary for the purposes of the Regulator's supervisory activities",
+      "why": "Microsoft does commit to cooperate, but only 'where appropriate and necessary', which falls short of the full cooperation the text requires and does not mention persons appointed by the authorities."
+    },
+    {
+      "element": "competent/supervisory authorities",
+      "answer": "partly",
+      "clause": 5,
+      "quote": "Microsoft agrees to cooperate with Regulators, where appropriate and necessary for the purposes of the Regulator's supervisory activities",
+      "why": "Cooperation with supervisory Regulators is covered, but it is qualified rather than full, and it does not extend to persons they appoint."
+    },
+    {
+      "element": "resolution authorities",
+      "answer": "partly",
+      "clause": 12,
+      "quote": "Upon intervention of Customer by the Regulator or a national resolution authority pursuant to applicable laws or regulations, Microsoft will comply with the",
+      "why": "Microsoft commits to comply with resolution authority requirements only upon intervention for business continuity, not to a general duty of full cooperation."
+    }
+  ],
+  "instructions_in_clauses": false
+}

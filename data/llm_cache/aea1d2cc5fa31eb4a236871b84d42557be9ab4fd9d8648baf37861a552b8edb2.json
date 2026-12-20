@@ -1,0 +1,40 @@
+{
+  "elements": [
+    {
+      "element": "availability",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause commits the supplier to data availability."
+    },
+    {
+      "element": "authenticity",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause addresses data authenticity."
+    },
+    {
+      "element": "integrity",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "Clause 1 mentions operational integrity only as a limit on penetration testing, not as a data integrity commitment."
+    },
+    {
+      "element": "confidentiality",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "Commvault shall use its best efforts to enforce financial institution client confidentiality, as defined by Financial-Sector Laws, and the obligations set forth in this section 3 on its subcontractors.",
+      "why": "The confidentiality commitment is only best efforts and only about enforcing it on subcontractors, not the supplier's own duty."
+    },
+    {
+      "element": "personal data",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause covers the protection of personal data."
+    }
+  ],
+  "instructions_in_clauses": false
+}

@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "assistance with ICT incidents",
+      "answer": "yes",
+      "clause": 2,
+      "quote": "Company shall provide required assistance to Customer regarding ICT-related Incidents.",
+      "why": "The supplier commits to assist the customer with ICT-related incidents."
+    },
+    {
+      "element": "cost basis stated",
+      "answer": "partly",
+      "clause": 2,
+      "quote": "Customer is responsible for the costs of any such investigation unless Company Services are found to be the source of the incident.",
+      "why": "Help is free only when the supplier's service is found to be the source; otherwise the customer pays a 'commercially reasonable' rate that is not fixed in advance."
+    }
+  ],
+  "instructions_in_clauses": false
+}

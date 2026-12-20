@@ -1,0 +1,33 @@
+{
+  "elements": [
+    {
+      "element": "access/recovery/return of data",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "Nasdaq will make Customer Data within Nasdaq's control available in a reasonable manner upon written request by the Customer",
+      "why": "Nasdaq commits to make customer data available on request, with personal data handling detailed in the Data Processing Addendum."
+    },
+    {
+      "element": "on insolvency/resolution/discontinuation",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "In the event of a Nasdaq insolvency, resolution in bankruptcy, or discontinuation of Nasdaq's business (other than as a result of a divestiture to a third party) that results or is reasonably likely to result in termination of the Service",
+      "why": "The data availability duty is triggered by Nasdaq's insolvency, resolution or discontinuation of business where the service would end."
+    },
+    {
+      "element": "on termination",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "or any termination of the Agreement with respect to a Service",
+      "why": "The data availability duty also applies on any termination of the agreement for a service."
+    },
+    {
+      "element": "easily accessible format",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "available in a reasonable manner",
+      "why": "The clause only promises a reasonable manner and does not commit to providing the data in an easily accessible format."
+    }
+  ],
+  "instructions_in_clauses": false
+}

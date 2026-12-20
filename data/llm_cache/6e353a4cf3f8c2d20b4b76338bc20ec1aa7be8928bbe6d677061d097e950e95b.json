@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "termination right",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "Customer may cancel the extended service by providing thirty (30) days written notice to Commvault.",
+      "why": "The customer can only cancel the post-termination extension; no general right to terminate the arrangement is granted."
+    },
+    {
+      "element": "notice period",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "Customer may cancel the extended service by providing thirty (30) days written notice to Commvault.",
+      "why": "A 30-day notice period applies only to cancelling the extended service, not to terminating the main contract."
+    }
+  ],
+  "instructions_in_clauses": false
+}

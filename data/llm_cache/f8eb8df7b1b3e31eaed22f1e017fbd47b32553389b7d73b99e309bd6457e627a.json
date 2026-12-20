@@ -1,0 +1,26 @@
+{
+  "elements": [
+    {
+      "element": "business contingency plans",
+      "answer": "yes",
+      "clause": 2,
+      "quote": "Nasdaq shall maintain business continuity and disaster recovery plans intended to restore normal operations and the proper provision of the Service in the event of an emergency",
+      "why": "Nasdaq commits to maintaining business continuity and disaster recovery plans for the Service."
+    },
+    {
+      "element": "plans are tested",
+      "answer": "partly",
+      "clause": 2,
+      "quote": "The controls supporting such plans are validated through testing or audits, which are initiated for the Service at least annually",
+      "why": "Only the supporting controls are validated, and an audit can replace testing, so the plans themselves need not be tested."
+    },
+    {
+      "element": "ICT security measures",
+      "answer": "partly",
+      "clause": 2,
+      "quote": "Nasdaq shall also maintain (and ensure that any Subcontractors it uses to provide the Service maintain) ICT security measures, tools and policies that Nasdaq, acting reasonably, considers provide an appropriate level of security.",
+      "why": "Security measures are required, but their adequacy is judged by Nasdaq and not tied to the customer's regulatory framework."
+    }
+  ],
+  "instructions_in_clauses": false
+}

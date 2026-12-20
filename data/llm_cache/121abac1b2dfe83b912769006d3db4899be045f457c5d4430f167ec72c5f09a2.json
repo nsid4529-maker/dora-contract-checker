@@ -1,0 +1,40 @@
+{
+  "elements": [
+    {
+      "element": "audit/inspection by the firm or its appointee",
+      "answer": "partly",
+      "clause": 6,
+      "quote": "then Nasdaq shall, subject to the remaining provisions of this Clause 6 of Section D (Additional Terms on ICT services supporting Critical or Important Functions), grant to the Customer's appointed third party such Right of Access and Audit",
+      "why": "The audit right applies only if the parties agree it is needed, and it is limited by a yearly cap, 90 days' notice, Nasdaq supervision and Nasdaq's risk veto."
+    },
+    {
+      "element": "by competent authority",
+      "answer": "partly",
+      "clause": 7,
+      "quote": "will, and will use commercially reasonable efforts to procure that its Subcontractors will, permit the Customer's Regulator and such Regulator's appointed representatives with the Right of Access and Audit",
+      "why": "Nasdaq commits to regulator access, but it stays subject to the clause 6 conditions, including Nasdaq's right to substitute alternative assurance."
+    },
+    {
+      "element": "on-site access / copies",
+      "answer": "partly",
+      "clause": 8,
+      "quote": "Nasdaq may identify documentation that it considers contains information that is critical to the operations of Customer and provided the Requester treats such documentation confidentially, the Requester may take copies of that documentation for the purposes of finalising its audit",
+      "why": "Copies are limited to documents Nasdaq chooses, and on-site access needs 90 days' notice and Nasdaq supervision."
+    },
+    {
+      "element": "alternative assurance",
+      "answer": "yes",
+      "clause": 9,
+      "quote": "the Requester and Nasdaq will agree on an alternative way to address the request that provides the Requester a similar level of assurance to the exercise of the Right of Access and Audit",
+      "why": "The contract provides for agreeing alternative assurance, though the trigger rests on Nasdaq's opinion."
+    },
+    {
+      "element": "scope, procedures and frequency",
+      "answer": "partly",
+      "clause": 8,
+      "quote": "the Requester will not exercise the Right of Access and Audit more than once in any 12 month period during the term of the Agreement",
+      "why": "Frequency and procedures are set mainly as limits on the customer, and the customer, not Nasdaq, must provide scope details."
+    }
+  ],
+  "instructions_in_clauses": false
+}

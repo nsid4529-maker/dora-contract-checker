@@ -1,0 +1,33 @@
+{
+  "elements": [
+    {
+      "element": "access/recovery/return of data",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "The only clause defines malicious code and says nothing about returning or recovering customer data."
+    },
+    {
+      "element": "on insolvency/resolution/discontinuation",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause addresses data access or return if the supplier becomes insolvent or stops operating."
+    },
+    {
+      "element": "on termination",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause addresses data access or return when the contract ends."
+    },
+    {
+      "element": "easily accessible format",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause specifies a format for returning data."
+    }
+  ],
+  "instructions_in_clauses": false
+}

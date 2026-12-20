@@ -1,0 +1,26 @@
+{
+  "elements": [
+    {
+      "element": "business contingency plans",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause requires the supplier to implement business contingency plans."
+    },
+    {
+      "element": "plans are tested",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause requires the supplier to test contingency plans."
+    },
+    {
+      "element": "ICT security measures",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "Amplitude will employ and maintain security protections in accordance with industry standards, including but not limited to technical and organizational measures to protect the availability, authenticity, integrity, and confidentiality of Customer Data.",
+      "why": "The supplier commits to maintain technical and organizational security measures to industry standards."
+    }
+  ],
+  "instructions_in_clauses": false
+}

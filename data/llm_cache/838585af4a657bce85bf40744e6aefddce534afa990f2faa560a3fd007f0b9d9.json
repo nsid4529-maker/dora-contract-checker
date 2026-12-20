@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "participate / cooperate",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "Clause 0 covers only the supplier's own annual penetration tests and sharing summaries, not participating or cooperating in the financial entity's testing."
+    },
+    {
+      "element": "TLPT named",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause mentions threat-led penetration testing under Articles 26 and 27; the only tests mentioned are the supplier's own routine penetration tests."
+    }
+  ],
+  "instructions_in_clauses": false
+}

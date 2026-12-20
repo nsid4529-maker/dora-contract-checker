@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "regions/countries of service and data",
+      "answer": "yes",
+      "clause": 2,
+      "quote": "The locations, namely the regions or countries, where the contracted or subcontracted functions and ICT-Services are to be provided and where data is to be processed, including the storage location (hereinafter collectively the \"Service Location\") are set forth in Annex 2 hereto.",
+      "why": "The supplier fixes service, processing and storage locations in an annex, and clause 6 names Europe as the region."
+    },
+    {
+      "element": "advance notice of location change",
+      "answer": "yes",
+      "clause": 2,
+      "quote": "DBAG shall notify Recipient in advance if DBAG envisages changing such Service Location.",
+      "why": "The supplier must give advance notice of any planned location change, though clause 5 lets it move data centres freely for network changes."
+    }
+  ],
+  "instructions_in_clauses": false
+}

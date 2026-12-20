@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "notify of material developments",
+      "answer": "yes",
+      "clause": 8,
+      "quote": "DBAG will inform the Recipient without undue delay about any development that may have a material impact on DBAG's ability to provide the ICT-Services supporting critical or important functions effectively",
+      "why": "The supplier actively commits to inform the customer of any development that may materially affect its ability to provide the critical services."
+    },
+    {
+      "element": "notification timing",
+      "answer": "partly",
+      "clause": 8,
+      "quote": "DBAG will inform the Recipient without undue delay",
+      "why": "Timing is set only as 'without undue delay', with no defined notice period."
+    }
+  ],
+  "instructions_in_clauses": false
+}

@@ -1,0 +1,40 @@
+{
+  "elements": [
+    {
+      "element": "audit/inspection by the firm or its appointee",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "Customer may have unrestricted rights of access, inspection, monitor and audit Company",
+      "why": "The audit right is worded as 'may', requires 30 days' notice, is capped at one audit a year, follows the supplier's policies, and does not clearly cover an appointed third party."
+    },
+    {
+      "element": "by competent authority",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "In the event a Regulator initiates an onsite audit or inspection, or requests information from Company, pursuant to Art. 30(2)(g) of DORA, Company shall fully cooperate as it relates to access to such information for the purposes of determining compliance with DORA.",
+      "why": "The supplier promises to cooperate with regulator audits, but only on access to information, and gives the authority no explicit unrestricted audit right."
+    },
+    {
+      "element": "on-site access / copies",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "the right to take copies of relevant documentation on-site if they are critical to the operations of the Company, as determined by Company.",
+      "why": "The right to take copies on site depends on the supplier deciding which documents are critical."
+    },
+    {
+      "element": "alternative assurance",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause gives a right to agree alternative assurance levels when other clients' rights are affected."
+    },
+    {
+      "element": "scope, procedures and frequency",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "shall be limited to one audit or inspection per year, unless Customer determines that a greater frequency of audits is necessary on the basis of a risk-based approach",
+      "why": "The clause sets frequency and some procedural rules, but it caps audits and does not describe the scope of audits."
+    }
+  ],
+  "instructions_in_clauses": false
+}

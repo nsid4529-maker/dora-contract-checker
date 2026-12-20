@@ -1,0 +1,26 @@
+{
+  "elements": [
+    {
+      "element": "business contingency plans",
+      "answer": "yes",
+      "clause": 1,
+      "quote": "Tailscale will implement, maintain and routinely test security incident, business continuity and disaster recovery policies, plans and procedures",
+      "why": "The supplier commits to implement and maintain business continuity and disaster recovery plans."
+    },
+    {
+      "element": "plans are tested",
+      "answer": "yes",
+      "clause": 1,
+      "quote": "Tailscale will implement, maintain and routinely test security incident, business continuity and disaster recovery policies, plans and procedures",
+      "why": "The supplier commits to routinely test its business continuity plans."
+    },
+    {
+      "element": "ICT security measures",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "Tailscale will maintain such security measures to provide a level of protection that is appropriate to the risks concerning confidentiality, integrity, availability and resilience of our systems and the Services",
+      "why": "The supplier commits to maintain technical and organisational security measures at an appropriate level for its systems and services."
+    }
+  ],
+  "instructions_in_clauses": false
+}

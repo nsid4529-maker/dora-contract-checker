@@ -1,0 +1,26 @@
+{
+  "company": "Example Bank (made up)",
+  "rules": [
+    {
+      "id": "C1",
+      "name": "Incidents reported within 24 hours",
+      "rule": "The supplier must tell us about any security incident affecting our data or services within 24 hours of becoming aware of it.",
+      "parts": ["supplier must report incidents", "within 24 hours"],
+      "topic_words": ["incident", "breach"]
+    },
+    {
+      "id": "C2",
+      "name": "Data stays in the UK or EU",
+      "rule": "Our data must be stored and processed only in the UK or the European Economic Area, unless we agree otherwise in writing first.",
+      "parts": ["storage only in the UK or EEA", "processing only in the UK or EEA"],
+      "topic_words": ["location", "region", "countr", "data cent", "stored", "storage"]
+    },
+    {
+      "id": "C3",
+      "name": "Six months of service after the contract ends",
+      "rule": "If we ask, the supplier must keep providing the service for at least 6 months after the contract ends, so that we can move to another supplier.",
+      "parts": ["service continues after the contract ends", "for at least 6 months"],
+      "topic_words": ["transition", "exit", "terminat", "migrat"]
+    }
+  ]
+}

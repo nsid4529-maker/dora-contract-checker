@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "quantitative targets",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "(a) specified in the Agreement for the particular ICT Service, if applicable; and (b) where no Service Levels are specified in the Agreement for a particular ICT Service, the levels of service currently provided to the Regulated Service Recipient or as otherwise provided in writing by ICE from time to time.",
+      "why": "Service levels apply only 'if applicable' and otherwise fall back to current or ICE-set levels, with no precise quantitative targets stated."
+    },
+    {
+      "element": "corrective action when missed",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause requires corrective action when service levels are not met."
+    }
+  ],
+  "instructions_in_clauses": false
+}

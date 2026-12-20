@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "notify of material developments",
+      "answer": "yes",
+      "clause": 3,
+      "quote": "Company will promptly and without undue delay notify Customer upon becoming aware of any developments that may cause a material impact to Company's ability to provide the Company Service.",
+      "why": "The supplier commits to notify the customer of developments that may materially affect its ability to provide a critical service."
+    },
+    {
+      "element": "notification timing",
+      "answer": "partly",
+      "clause": 3,
+      "quote": "Company will promptly and without undue delay notify Customer upon becoming aware",
+      "why": "Timing is only 'promptly and without undue delay', with no defined notice period."
+    }
+  ],
+  "instructions_in_clauses": false
+}

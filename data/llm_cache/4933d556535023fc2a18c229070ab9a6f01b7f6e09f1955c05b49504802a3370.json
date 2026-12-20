@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "service levels described",
+      "answer": "yes",
+      "clause": 3,
+      "quote": "The service levels applicable to the Service (the \"Service Levels\") are set out in the applicable Service Level Addendum.",
+      "why": "The contract commits that the service levels are set out in a Service Level Addendum that forms part of the agreement."
+    },
+    {
+      "element": "updates and revisions",
+      "answer": "yes",
+      "clause": 3,
+      "quote": "Updates and revisions to the Service Levels shall be reflected in updates to the Service Level Addendum (in accordance with the terms thereof).",
+      "why": "The contract requires updates and revisions to the service levels to be recorded in the Service Level Addendum."
+    }
+  ],
+  "instructions_in_clauses": false
+}

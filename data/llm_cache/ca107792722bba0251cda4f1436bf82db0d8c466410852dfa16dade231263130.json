@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "service levels described",
+      "answer": "yes",
+      "clause": 10,
+      "quote": "\"Service Level\" means the performance metric(s) set forth in this SLA that Microsoft agrees to meet in the delivery of the Services.",
+      "why": "The SLA defines service levels Microsoft agrees to meet and sets per-service uptime metrics and credit tables."
+    },
+    {
+      "element": "updates and revisions",
+      "answer": "partly",
+      "clause": 6,
+      "quote": "We will not modify the terms of your SLA during the initial term of your subscription; however, if you renew your subscription, the version of this SLA that is current at the time of renewal will apply throughout your renewal term. We will provide at least 90 days' notice for adverse material changes to this SLA.",
+      "why": "Microsoft revises the SLA unilaterally at renewal and only promises notice of adverse material changes."
+    }
+  ],
+  "instructions_in_clauses": false
+}

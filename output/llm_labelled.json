@@ -1,0 +1,1195 @@
+[
+  {
+    "vendor": "microsoft",
+    "req": "2b",
+    "status": "partial",
+    "confidence": 0.55,
+    "reason": "Claude's reading: regions/countries of service and data: partly (Storage regions are committed by Geo and EU Data Boundary services also fix processing locations, but for other services only storage at rest is located while processing and service provision may occur in any country where Microsoft or its subprocessors operate.) advance notice of location change: no (No clause requires Microsoft to notify the customer in advance of changing the regions or countries where services are provided or data is processed or stored.)",
+    "evidence": [
+      {
+        "quote": "For EU Data Boundary Services, Microsoft will store and process Customer Data, Personal Data, and store Professional Services Data at rest within the European Union and the European Free Trade Association (EFTA) as set forth in the Product Terms.",
+        "location": "\"Location of Customer Data\"",
+        "doc": "microsoft__dpa",
+        "verified": true
+      }
+    ],
+    "found": [
+      "regions/countries of service and data"
+    ],
+    "missing": [
+      "advance notice of location change"
+    ],
+    "weakened": [
+      "regions/countries of service and data"
+    ],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.55)"
+    ]
+  },
+  {
+    "vendor": "microsoft",
+    "req": "2g",
+    "status": "partial",
+    "confidence": 0.7,
+    "reason": "Claude's reading: cooperation obligation: partly (Microsoft does commit to cooperate, but only 'where appropriate and necessary', which falls short of the full cooperation the text requires and does not mention persons appointed by the authorities.) competent/supervisory authorities: partly (Cooperation with supervisory Regulators is covered, but it is qualified rather than full, and it does not extend to persons they appoint.) resolution authorities: partly (Microsoft commits to comply with resolution authority requirements only upon intervention for business continuity, not to a general duty of full cooperation.)",
+    "evidence": [
+      {
+        "quote": "Microsoft agrees to cooperate with Regulators, where appropriate and necessary for the purposes of the Regulator's supervisory activities",
+        "location": "§3 \"Unrestricted Rights of Examination or Audit by Regulator\" p.2",
+        "doc": "microsoft__fs_amendment",
+        "verified": true
+      },
+      {
+        "quote": "Upon intervention of Customer by the Regulator or a national resolution authority pursuant to applicable laws or regulations, Microsoft will comply with the",
+        "location": "§7 \"Business Continuity of Online Services\" p.5",
+        "doc": "microsoft__fs_amendment",
+        "verified": true
+      }
+    ],
+    "found": [
+      "cooperation obligation",
+      "competent/supervisory authorities",
+      "resolution authorities"
+    ],
+    "missing": [],
+    "weakened": [
+      "cooperation obligation",
+      "competent/supervisory authorities",
+      "resolution authorities"
+    ],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial"
+    ]
+  },
+  {
+    "vendor": "microsoft",
+    "req": "2h",
+    "status": "partial",
+    "confidence": 0.5,
+    "reason": "Claude's reading: termination right: yes (The customer has an express right to terminate in several scenarios, including at a regulator's direction and on Microsoft's breach.) notice period: partly (Notice is tied to regulators' expectations but no minimum period is stated, and Microsoft's own termination rights (clauses 10, 14 and 25) set no minimum notice.)",
+    "evidence": [
+      {
+        "quote": "Customer may terminate, with reasonable notice, an Online Service under the following scenarios: a. At the express direction of a Regulator; b. Upon Microsoft's breach of applicable law, regulations or its obligations under this Amendment;",
+        "location": "§6 \"Additional Customer Termination Rights\" p.4",
+        "doc": "microsoft__fs_amendment",
+        "verified": true
+      },
+      {
+        "quote": "\"Reasonable written notice\" as used in Section 6 of the FSA will be interpreted in accordance with the guidance and expectations of Regulators.",
+        "location": "§4.1 \"Additional Customer Termination Rights\" p.2",
+        "doc": "microsoft__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "termination right",
+      "notice period"
+    ],
+    "missing": [],
+    "weakened": [
+      "notice period"
+    ],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.50)",
+      "rules said met"
+    ]
+  },
+  {
+    "vendor": "microsoft",
+    "req": "3d",
+    "status": "met",
+    "confidence": 0.7,
+    "reason": "Claude's reading: participate / cooperate: yes (Microsoft commits to participate and fully cooperate in the customer's TLPT, limited only to what DORA itself requires.) TLPT named: yes (The clause names TLPT explicitly and ties it to the DORA Article 26 technical standards.)",
+    "evidence": [
+      {
+        "quote": "Microsoft will participate and fully cooperate in Customer threat- led penetration testing (TLPT)",
+        "location": "§2.1 \"Enabling Customer Compliance\" p.1",
+        "doc": "microsoft__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "Customer threat- led penetration testing (TLPT), in respect of Critical or Important Online Services in accordance with the Regulatory Technical Standards issued under Article 26(11) of DORA",
+        "location": "§2.1 \"Enabling Customer Compliance\" p.1",
+        "doc": "microsoft__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "participate / cooperate",
+      "TLPT named"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "nasdaq",
+    "req": "2d",
+    "status": "partial",
+    "confidence": 0.62,
+    "reason": "Claude's reading: access/recovery/return of data: yes (Nasdaq commits to make customer data available on request, with personal data handling detailed in the Data Processing Addendum.) on insolvency/resolution/discontinuation: yes (The data availability duty is triggered by Nasdaq's insolvency, resolution or discontinuation of business where the service would end.) on termination: yes (The data availability duty also applies on any termination of the agreement for a service.) easily accessible format: partly (The clause only promises a reasonable manner and does not commit to providing the data in an easily accessible format.)",
+    "evidence": [
+      {
+        "quote": "Nasdaq will make Customer Data within Nasdaq's control available in a reasonable manner upon written request by the Customer",
+        "location": "§4 \"Access, recovery and return in an easily accessible format o\"",
+        "doc": "nasdaq__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "In the event of a Nasdaq insolvency, resolution in bankruptcy, or discontinuation of Nasdaq's business (other than as a result of a divestiture to a third party) that results or is reasonably likely to result in termination of the Service",
+        "location": "§4 \"Access, recovery and return in an easily accessible format o\"",
+        "doc": "nasdaq__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "or any termination of the Agreement with respect to a Service",
+        "location": "§4 \"Access, recovery and return in an easily accessible format o\"",
+        "doc": "nasdaq__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "available in a reasonable manner",
+        "location": "§4 \"Access, recovery and return in an easily accessible format o\"",
+        "doc": "nasdaq__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "access/recovery/return of data",
+      "on insolvency/resolution/discontinuation",
+      "on termination",
+      "easily accessible format"
+    ],
+    "missing": [],
+    "weakened": [
+      "easily accessible format"
+    ],
+    "notes": [],
+    "explicit_cite": true,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.62)"
+    ]
+  },
+  {
+    "vendor": "nasdaq",
+    "req": "2f",
+    "status": "partial",
+    "confidence": 0.7,
+    "reason": "Claude's reading: assistance with ICT incidents: yes (Nasdaq commits to assist the Customer when an incident related to the Service occurs.) cost basis stated: partly (Extra incident assistance is charged at reasonable costs incurred, which is neither free nor a cost determined in advance as the text requires.)",
+    "evidence": [
+      {
+        "quote": "Nasdaq shall provide assistance to the Customer when an incident that is related to the Service occurs in accordance with the Agreement.",
+        "location": "§6 \"Assistance in the Event of ICT incident - Art 30.2.(f).\"",
+        "doc": "nasdaq__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "Nasdaq shall be entitled to reimbursement for the reasonable costs and fees, including third party costs, incurred as a result of such assistance.",
+        "location": "§E \"Costs, Fees on Termination\"",
+        "doc": "nasdaq__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "assistance with ICT incidents",
+      "cost basis stated"
+    ],
+    "missing": [],
+    "weakened": [
+      "cost basis stated"
+    ],
+    "notes": [],
+    "explicit_cite": true,
+    "needs_review": true,
+    "review_reasons": [
+      "partial"
+    ]
+  },
+  {
+    "vendor": "ice",
+    "req": "2c",
+    "status": "met",
+    "confidence": 0.6,
+    "reason": "Claude's reading: availability: yes (ICE commits to implement security requirements covering the availability of customer data.) authenticity: yes (ICE commits to implement security requirements covering the authenticity of customer data.) integrity: yes (ICE commits to implement security requirements covering the integrity of customer data.) confidentiality: yes (ICE commits to implement security requirements covering confidentiality, with details in the Agreement's confidentiality provisions.) personal data: yes (The protected data under ICE's security commitment in clause 1 is defined to include personal data.)",
+    "evidence": [
+      {
+        "quote": "ICE will implement appropriate ICT security requirements related to the availability, authenticity, integrity and confidentiality of Regulated Service Recipient Data",
+        "location": "§2.9 \"Security\" p.3",
+        "doc": "ice__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "\"Regulated Service Recipient Data\" means Personal Data and other data provided by a Regulated Service Recipient to ICE in connection with the ICT Services.",
+        "location": "§1.2 \"INTERPRETATION\" p.2",
+        "doc": "ice__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "availability",
+      "authenticity",
+      "integrity",
+      "confidentiality",
+      "personal data"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.60)"
+    ]
+  },
+  {
+    "vendor": "ice",
+    "req": "2e",
+    "status": "partial",
+    "confidence": 0.6,
+    "reason": "Claude's reading: service levels described: partly (Service levels are described only 'if applicable', with a fallback to whatever levels are currently provided, so a written description is not guaranteed.) updates and revisions: partly (Written updates apply only to the fallback case and are at ICE's discretion, with no commitment to document revisions of service levels set in the Agreement.)",
+    "evidence": [
+      {
+        "quote": "specified in the Agreement for the particular ICT Service, if applicable; and (b) where no Service Levels are specified in the Agreement for a particular ICT Service, the levels of service currently provided to the Regulated Service Recipient",
+        "location": "§2.7 \"Service Levels\" p.3",
+        "doc": "ice__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "or as otherwise provided in writing by ICE from time to time",
+        "location": "§2.7 \"Service Levels\" p.3",
+        "doc": "ice__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "service levels described",
+      "updates and revisions"
+    ],
+    "missing": [],
+    "weakened": [
+      "service levels described",
+      "updates and revisions"
+    ],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.60)"
+    ]
+  },
+  {
+    "vendor": "ice",
+    "req": "2h",
+    "status": "met",
+    "confidence": 0.5,
+    "reason": "Claude's reading: termination right: yes (The customer gets a right to terminate on listed events, including when a regulator requires it, and keeps the termination rights in the main Agreement.) notice period: yes (The clause states a 60-day written notice period before termination can take effect.)",
+    "evidence": [
+      {
+        "quote": "Subscriber may terminate the provision of an ICT Service to a Regulated Service Recipient if any of the following events occur",
+        "location": "§2.15 \"Termination\" p.5",
+        "doc": "ice__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "not remedied within sixty (60) days after receipt of written notice from Subscriber",
+        "location": "§2.15 \"Termination\" p.5",
+        "doc": "ice__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "termination right",
+      "notice period"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.50)",
+      "rules said partial"
+    ]
+  },
+  {
+    "vendor": "ice",
+    "req": "3b",
+    "status": "not found",
+    "confidence": 0.55,
+    "reason": "Claude's reading: notify of material developments: no (No clause requires ICE to notify the customer of developments that might materially affect its ability to provide the services; clause 2 only offers assistance with incidents and clause 1 puts a notice duty on the Subscriber.) notification timing: no (No clause sets notice periods or timing for ICE's notifications or reporting to the customer.)",
+    "evidence": [
+      {
+        "quote": "2.5 Subscriber must promptly notify ICE in writing of changes to the information specified in Section 2.3 with respect to any Regulated Service Recipient, including where there is a change in its regulatory status.",
+        "location": "§2.5 \"Regulated Service Recipients\" p.3",
+        "doc": "ice__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [],
+    "missing": [
+      "notify of material developments",
+      "notification timing"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.55)"
+    ]
+  },
+  {
+    "vendor": "deutsche_boerse",
+    "req": "2i",
+    "status": "met",
+    "confidence": 0.7,
+    "reason": "Claude's reading: provider participates: yes (The clause sets the conditions for DBAG's personnel to take part: a written request, an incident trigger and an appropriateness test, with clause 1 spelling out the test and clause 3 making it a paid service.) awareness / resilience training: yes (Participation covers the customer's own ICT security awareness programmes and digital operational resilience training under Article 13(6).)",
+    "evidence": [
+      {
+        "quote": "Recipient may request in writing from DBAG that DBAG's personnel involved in the provision of the ICT-Services shall take part in the Recipient's ICT security awareness programmes and digital operational resilience training.",
+        "location": "§10.1 \"Security Awareness Training\" p.7",
+        "doc": "deutsche_boerse__dora_appendix",
+        "verified": true
+      },
+      {
+        "quote": "shall take part in the Recipient's ICT security awareness programmes and digital operational resilience training",
+        "location": "§10.1 \"Security Awareness Training\" p.7",
+        "doc": "deutsche_boerse__dora_appendix",
+        "verified": true
+      }
+    ],
+    "found": [
+      "provider participates",
+      "awareness / resilience training"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "kx",
+    "req": "2c",
+    "status": "partial",
+    "confidence": 0.58,
+    "reason": "Claude's reading: availability: partly (This covers continuity of services, but there is no provision committing the supplier to keep the customer's data available.) authenticity: partly (Data authenticity appears only as a termination trigger, with no supplier commitment to protect it.) integrity: partly (Loss of integrity is only covered by incident notification, not by a supplier duty to protect data integrity.) confidentiality: yes (The supplier is bound by the Agreement's confidentiality provisions for customer information.) personal data: yes (The supplier commits to data protection law compliance and to a Data Processing Agreement for personal data.)",
+    "evidence": [
+      {
+        "quote": "We maintain a business continuity plan in line with industry standards (\"BCP\") aimed at ensuring the continuity of services to our customers and we test the BCP annually.",
+        "location": "\"To meet legal or regulatory obligations, or\"",
+        "doc": "kx__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "in the way it ensures the availability, authenticity, integrity and confidentiality of data, whether personal or otherwise sensitive data, or non-personal data;",
+        "location": "\"KX Provision\"",
+        "doc": "kx__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "unauthorized access to, disclosure or use of, or loss of integrity to your Confidential Information",
+        "location": "\"To meet legal or regulatory obligations, or\"",
+        "doc": "kx__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "The confidentiality provisions of your Agreement apply to any Confidential Information you share with us under the Agreement.",
+        "location": "\"KX Provision\"",
+        "doc": "kx__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "If, in the course of providing any services to you, we are a processor of your personal data, the provisions of the Data Processing Agreement will apply.",
+        "location": "\"KX Provision\"",
+        "doc": "kx__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "availability",
+      "authenticity",
+      "integrity",
+      "confidentiality",
+      "personal data"
+    ],
+    "missing": [],
+    "weakened": [
+      "availability",
+      "authenticity",
+      "integrity"
+    ],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.58)"
+    ]
+  },
+  {
+    "vendor": "kx",
+    "req": "2f",
+    "status": "partial",
+    "confidence": 0.55,
+    "reason": "Claude's reading: assistance with ICT incidents: partly (The supplier commits to assist only with Security Incidents it caused or that are security-related, not with all ICT incidents related to the service, such as non-malicious outages.) cost basis stated: no (No clause says the assistance is free or at a cost fixed in advance.)",
+    "evidence": [
+      {
+        "quote": "(iii) cooperate fully with you to respond to the Security Incident",
+        "location": "\"To meet legal or regulatory obligations, or\"",
+        "doc": "kx__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "assistance with ICT incidents"
+    ],
+    "missing": [
+      "cost basis stated"
+    ],
+    "weakened": [
+      "assistance with ICT incidents"
+    ],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.55)"
+    ]
+  },
+  {
+    "vendor": "kx",
+    "req": "2i",
+    "status": "met",
+    "confidence": 0.6,
+    "reason": "Claude's reading: provider participates: yes (KX commits to take part in the customer's training and states the conditions, including relevance and fees, which the text allows.) awareness / resilience training: yes (The commitment covers both the customer's security awareness training and its digital operational resilience training.)",
+    "evidence": [
+      {
+        "quote": "we agree to participate in any reasonable security awareness and digital operational resilience training required by you, which is proportionate and relevant to the services which we provide to you, subject to additional fees at our then current rates",
+        "location": "\"To meet legal or regulatory obligations, or\"",
+        "doc": "kx__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "security awareness and digital operational resilience training required by you",
+        "location": "\"To meet legal or regulatory obligations, or\"",
+        "doc": "kx__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "provider participates",
+      "awareness / resilience training"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.60)"
+    ]
+  },
+  {
+    "vendor": "kx",
+    "req": "3d",
+    "status": "not found",
+    "confidence": 0.55,
+    "reason": "Claude's reading: participate / cooperate: no (Clause 0 covers only the supplier's own annual penetration tests and sharing summaries, not participating or cooperating in the financial entity's testing.) TLPT named: no (No clause mentions threat-led penetration testing under Articles 26 and 27; the only tests mentioned are the supplier's own routine penetration tests.)",
+    "evidence": [
+      {
+        "quote": "We will conduct penetration tests of the Licensed Software annually. The summary reports for such third-party penetration tests are available upon request to you, subject to the confidentiality provisions of the Agreement.",
+        "location": "\"To meet legal or regulatory obligations, or\"",
+        "doc": "kx__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [],
+    "missing": [
+      "participate / cooperate",
+      "TLPT named"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.55)"
+    ]
+  },
+  {
+    "vendor": "kx",
+    "req": "3f",
+    "status": "partial",
+    "confidence": 0.53,
+    "reason": "Claude's reading: transition period: partly (A transition period exists, but it does not apply when the supplier terminates for cause, so it is not mandatory in every exit as the text requires.) services continue during transition: partly (The clause offers transition assistance, not a commitment that the supplier keeps providing the existing functions or services during the period, and it does not apply on termination for cause.) migration to new provider / in-house: partly (Migration to an alternative provider is covered, but a change to in-house solutions is not.) duration stated: yes (The clause states the transition period as up to six months from termination.)",
+    "evidence": [
+      {
+        "quote": "Upon termination of the Agreement other than where we terminate for cause, and where reasonably requested by you, we will provide you with reasonable transition services",
+        "location": "\"KX Provision\"",
+        "doc": "kx__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "we will provide you with reasonable transition services to the extent necessary to assist you with your smooth transition from our Licensed Software and associated services",
+        "location": "\"KX Provision\"",
+        "doc": "kx__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "to assist you with your smooth transition from our Licensed Software and associated services to an alternative provider",
+        "location": "\"KX Provision\"",
+        "doc": "kx__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "for a maximum period of six months from the date of termination",
+        "location": "\"KX Provision\"",
+        "doc": "kx__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "transition period",
+      "services continue during transition",
+      "migration to new provider / in-house",
+      "duration stated"
+    ],
+    "missing": [],
+    "weakened": [
+      "transition period",
+      "services continue during transition",
+      "migration to new provider / in-house"
+    ],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.53)"
+    ]
+  },
+  {
+    "vendor": "pure_storage",
+    "req": "2d",
+    "status": "not found",
+    "confidence": 0.85,
+    "reason": "No clause on this topic in the documents reviewed.",
+    "evidence": [],
+    "found": [],
+    "missing": [
+      "access/recovery/return of data",
+      "on insolvency/resolution/discontinuation",
+      "on termination",
+      "easily accessible format"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "pure_storage",
+    "req": "2g",
+    "status": "partial",
+    "confidence": 0.6,
+    "reason": "Claude's reading: cooperation obligation: partly (Cooperation is limited to onsite inspections and audits, while the text requires full cooperation generally, including with persons the authorities appoint.) competent/supervisory authorities: partly (Competent authorities are covered only for onsite inspections and audits, not full cooperation in general, and persons they appoint are not mentioned.) resolution authorities: no (No clause mentions cooperation with the financial entity's resolution authorities.)",
+    "evidence": [
+      {
+        "quote": "Everpure shall fully cooperate during any onsite inspections and audits performed by the competent authorities",
+        "location": "§8.3 \"Technical and organizational security measures\"",
+        "doc": "pure_storage__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "cooperation obligation",
+      "competent/supervisory authorities"
+    ],
+    "missing": [
+      "resolution authorities"
+    ],
+    "weakened": [
+      "cooperation obligation",
+      "competent/supervisory authorities"
+    ],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.60)"
+    ]
+  },
+  {
+    "vendor": "pure_storage",
+    "req": "3c",
+    "status": "partial",
+    "confidence": 0.5,
+    "reason": "Claude's reading: business contingency plans: yes (The supplier commits to implementing business contingency plans for the ICT Services.) plans are tested: yes (The supplier commits to regularly testing its continuity plans and documenting the results.) ICT security measures: partly (Security measures are not tied to the customer's regulatory framework, and the supplier may change them without consent to suit other customers.)",
+    "evidence": [
+      {
+        "quote": "Everpure shall implement and test reasonable business contingency plans with respect to the ICT Services.",
+        "location": "§5.1 \"Technical and organizational security measures\"",
+        "doc": "pure_storage__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "Everpure shall regularly update and test its Response and Recovery Plans as well as its Business Continuity Plans for adequacy and effectiveness",
+        "location": "§5.2 \"Technical and organizational security measures\"",
+        "doc": "pure_storage__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "Everpure shall have in place security measures, tools and policies that provide an appropriate level of security for the provision of services to the Customer.",
+        "location": "§5.1 \"Technical and organizational security measures\"",
+        "doc": "pure_storage__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "business contingency plans",
+      "plans are tested",
+      "ICT security measures"
+    ],
+    "missing": [],
+    "weakened": [
+      "ICT security measures"
+    ],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.50)",
+      "rules said met"
+    ]
+  },
+  {
+    "vendor": "commvault",
+    "req": "3e",
+    "status": "partial",
+    "confidence": 0.64,
+    "reason": "Claude's reading: audit/inspection by the firm or its appointee: yes (Commvault commits to fully cooperate with audits and inspections by the customer and its auditors.) by competent authority: yes (Commvault commits to cooperate with regulators' onsite inspections and audits.) on-site access / copies: partly (The clause gives unrestricted access and on-site documentation but does not state a right to take copies.) alternative assurance: no (No clause gives a right to agree alternative assurance levels when other clients' rights are affected.) scope, procedures and frequency: partly (Scope, procedures and frequency are to be aligned, but the duty sits on the customer and Commvault is not obliged to provide these details.)",
+    "evidence": [
+      {
+        "quote": "Commvault shall participate and fully cooperate with regards to Customer's right to monitor the Solutions under applicable Financial-Sector Laws including by cooperating with Customer's, or its Auditors' or Regulators' onsite inspections or audits.",
+        "location": "§4.3 \"Financial Sector Addendum (DORA)\"",
+        "doc": "commvault__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "Such inspections or audits may include unrestricted rights of access and the right to relevant documentation on-site.",
+        "location": "§4.3 \"Financial Sector Addendum (DORA)\"",
+        "doc": "commvault__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "align with Commvault on the scope, procedures, and frequency",
+        "location": "§4.3 \"Financial Sector Addendum (DORA)\"",
+        "doc": "commvault__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "audit/inspection by the firm or its appointee",
+      "by competent authority",
+      "on-site access / copies",
+      "scope, procedures and frequency"
+    ],
+    "missing": [
+      "alternative assurance"
+    ],
+    "weakened": [
+      "on-site access / copies",
+      "scope, procedures and frequency"
+    ],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.64)"
+    ]
+  },
+  {
+    "vendor": "incident_io",
+    "req": "2c",
+    "status": "met",
+    "confidence": 0.6,
+    "reason": "Claude's reading: availability: yes (The supplier commits to maintaining the availability of data it processes.) authenticity: yes (The supplier commits to maintaining the authenticity of data it processes.) integrity: yes (The supplier commits to maintaining the integrity of data it processes.) confidentiality: yes (The supplier commits to maintaining the confidentiality of data it processes.) personal data: yes (The commitment covers all data processed, with personal data protection detailed in the referenced Data Processing Addendum.)",
+    "evidence": [
+      {
+        "quote": "incident.io will take appropriate steps to maintain the availability, authenticity, integrity, and confidentiality of data processed under the Terms",
+        "location": "§5.1 \"Data Protection Obligations\"",
+        "doc": "incident_io__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "confidentiality of data processed under the Terms, including as specified in the Data Processing Addendum",
+        "location": "§5.1 \"Data Protection Obligations\"",
+        "doc": "incident_io__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "availability",
+      "authenticity",
+      "integrity",
+      "confidentiality",
+      "personal data"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.60)"
+    ]
+  },
+  {
+    "vendor": "incident_io",
+    "req": "2h",
+    "status": "met",
+    "confidence": 0.6,
+    "reason": "Claude's reading: termination right: yes (The customer is given termination rights for breach, impaired performance, security non-compliance and where its supervisory authority requires it.) notice period: yes (A minimum notice period for termination is stated.)",
+    "evidence": [
+      {
+        "quote": "Customer may terminate the Services in the following circumstances:",
+        "location": "§10.1 \"Termination\"",
+        "doc": "incident_io__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "The minimum notice period for termination will be 60 business days unless otherwise specified by regulatory requirements or in the Terms.",
+        "location": "§10.3 \"Termination\"",
+        "doc": "incident_io__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "termination right",
+      "notice period"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.60)"
+    ]
+  },
+  {
+    "vendor": "incident_io",
+    "req": "3e",
+    "status": "partial",
+    "confidence": 0.7,
+    "reason": "Claude's reading: audit/inspection by the firm or its appointee: partly (The right is limited by a necessity condition and requires supplier approval of the auditor, so it is not unrestricted as the text requires.) by competent authority: partly (Authorities get audit rights, but only to the extent necessary for the Services, which falls short of unrestricted access.) on-site access / copies: partly (Copies are available only when required by law and subject to a supplier security carve-out, so the right is limited rather than unrestricted.) alternative assurance: yes (The clause provides for agreeing alternative assurance levels where other clients' rights are affected.) scope, procedures and frequency: partly (Scope and procedure are covered only as a customer notice duty, and the frequency of audits is not stated.)",
+    "evidence": [
+      {
+        "quote": "To the extent necessary for the provision of the Services, Customer (or an appointed independent third-party auditor on its behalf that has been approved by Incident.io)",
+        "location": "§11.6.1 \"Ongoing Monitoring and Audits\"",
+        "doc": "incident_io__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "To the extent necessary for the provision of the Services, Customer (or an appointed independent third-party auditor on its behalf that has been approved by Incident.io) and the competent financial supervisory authorities may request to access, inspect, and audit",
+        "location": "§11.6.1 \"Ongoing Monitoring and Audits\"",
+        "doc": "incident_io__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "If Customer is required by applicable law to take copies of relevant documentation during an Audit, incident.io will provide such copies provided that it does not threaten the security or integrity of incident.io networks or systems",
+        "location": "§11.6.2 \"Ongoing Monitoring and Audits\"",
+        "doc": "incident_io__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "If an Audit would affect the rights of other incident.io customers, the parties will agree upon alternative assurance levels.",
+        "location": "§11.6.2 \"Ongoing Monitoring and Audits\"",
+        "doc": "incident_io__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "Customer will inform incident.io of the scope, duration (including start and end date) and procedure of an Audit at least one calendar month prior to the Audit.",
+        "location": "§11.6.3 \"Ongoing Monitoring and Audits\"",
+        "doc": "incident_io__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "audit/inspection by the firm or its appointee",
+      "by competent authority",
+      "on-site access / copies",
+      "alternative assurance",
+      "scope, procedures and frequency"
+    ],
+    "missing": [],
+    "weakened": [
+      "audit/inspection by the firm or its appointee",
+      "by competent authority",
+      "on-site access / copies",
+      "scope, procedures and frequency"
+    ],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial"
+    ]
+  },
+  {
+    "vendor": "tailscale",
+    "req": "2d",
+    "status": "partial",
+    "confidence": 0.55,
+    "reason": "Claude's reading: access/recovery/return of data: yes (Tailscale commits to transfer the customer's personal data and other information to the customer or its designee.) on insolvency/resolution/discontinuation: no (No clause covers data return if Tailscale becomes insolvent, enters resolution or discontinues its business.) on termination: yes (The transfer and transition assistance obligation applies on termination or expiration of the Agreement.) easily accessible format: no (No clause states that data will be returned in an easily accessible format.)",
+    "evidence": [
+      {
+        "quote": "transferring to Customer or its designee all Confidential Information, Personal Data, and related materials",
+        "location": "§5.5",
+        "doc": "tailscale__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "In the event of termination or expiration of the Agreement",
+        "location": "§5.5",
+        "doc": "tailscale__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "access/recovery/return of data",
+      "on termination"
+    ],
+    "missing": [
+      "on insolvency/resolution/discontinuation",
+      "easily accessible format"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.55)"
+    ]
+  },
+  {
+    "vendor": "tailscale",
+    "req": "2h",
+    "status": "partial",
+    "confidence": 0.55,
+    "reason": "Claude's reading: termination right: yes (The customer gets termination rights for regulatory grounds, including when a competent authority directs it, on top of the Agreement's other termination rights.) notice period: partly (Only immediate notice for the customer's regulatory termination is stated; no minimum notice periods are set for other termination, such as termination by the supplier.)",
+    "evidence": [
+      {
+        "quote": "Customer may also terminate the Agreement immediately upon written notice if: it is necessary to comply with applicable law, including any of the circumstances set out in Article 28(7) of DORA; directed by a competent authority of Customer",
+        "location": "§5.6",
+        "doc": "tailscale__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "Customer may also terminate the Agreement immediately upon written notice",
+        "location": "§5.6",
+        "doc": "tailscale__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "termination right",
+      "notice period"
+    ],
+    "missing": [],
+    "weakened": [
+      "notice period"
+    ],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.55)"
+    ]
+  },
+  {
+    "vendor": "tailscale",
+    "req": "3b",
+    "status": "partial",
+    "confidence": 0.6,
+    "reason": "Claude's reading: notify of material developments: partly (The supplier commits to inform, but may do so passively through a status page or bulletins that the customer must subscribe to, rather than actively notifying the customer.) notification timing: no (No notice period is set for material developments; the only ten-day period in clause 0 covers changes to service locations.)",
+    "evidence": [
+      {
+        "quote": "Tailscale will provide reasonable information to Customer of any circumstance that may have a material impact on Tailscale's ability to effectively provide the Services in line with agreed service levels.",
+        "location": "§5.1",
+        "doc": "tailscale__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "notify of material developments"
+    ],
+    "missing": [
+      "notification timing"
+    ],
+    "weakened": [
+      "notify of material developments"
+    ],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.60)"
+    ]
+  },
+  {
+    "vendor": "tailscale",
+    "req": "3e",
+    "status": "partial",
+    "confidence": 0.64,
+    "reason": "Claude's reading: audit/inspection by the firm or its appointee: partly (The rights only 'may entail' access and audit and are bound by DPA audit conditions, so they are not the unrestricted rights, free of other contractual limits, that the text requires.) by competent authority: partly (The competent authority is covered, but its rights are hedged ('may entail') and fall under DPA conditions rather than being unrestricted.) on-site access / copies: partly (On-site copies are mentioned only as something the rights 'may entail', and access can be denied on security grounds, so they are not unrestricted.) alternative assurance: partly (The supplier provides assurances on its own after a denial, but the customer gets no right to agree alternative assurance levels where other clients' rights are affected.) scope, procedures and frequency: yes (The clause commits to defined audit conditions, with the details set out in Section 8 of the DPA.)",
+    "evidence": [
+      {
+        "quote": "Such rights will be exercised under the conditions for general compliance audits set forth in Section 8 the Tailscale DPA",
+        "location": "§5.4",
+        "doc": "tailscale__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "Such rights may be exercised by Customer, its competent authority, or an appointed third party.",
+        "location": "§5.4",
+        "doc": "tailscale__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "which may entail rights of access, inspection, audit, and the right to make on-site copies of relevant documents",
+        "location": "§5.4",
+        "doc": "tailscale__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "If a request for access, inspection or audit is denied due to a threat to security or other service environments, Tailscale will provide alternative assurances to verify compliance.",
+        "location": "§5.4",
+        "doc": "tailscale__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "audit/inspection by the firm or its appointee",
+      "by competent authority",
+      "on-site access / copies",
+      "alternative assurance",
+      "scope, procedures and frequency"
+    ],
+    "missing": [],
+    "weakened": [
+      "audit/inspection by the firm or its appointee",
+      "by competent authority",
+      "on-site access / copies",
+      "alternative assurance"
+    ],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.64)"
+    ]
+  },
+  {
+    "vendor": "amplitude",
+    "req": "2g",
+    "status": "partial",
+    "confidence": 0.5,
+    "reason": "Claude's reading: cooperation obligation: partly (Amplitude commits to full cooperation, but the commitment is qualified by the nature of the services and Customer's information, and it does not cover persons appointed by the authorities.) competent/supervisory authorities: yes (The cooperation duty expressly extends to Customer's competent authorities.) resolution authorities: yes (The cooperation duty expressly extends to Customer's resolution authorities.)",
+    "evidence": [
+      {
+        "quote": "Taking into account the nature of Amplitude Services and the information provided by Customer to Amplitude, Amplitude shall fully cooperate with the competent authorities and the resolution authorities of Customer.",
+        "location": "§G \"Cooperation - Art. 30(2)(g).\"",
+        "doc": "amplitude__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "Amplitude shall fully cooperate with the competent authorities",
+        "location": "§G \"Cooperation - Art. 30(2)(g).\"",
+        "doc": "amplitude__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "Amplitude shall fully cooperate with the competent authorities and the resolution authorities of Customer.",
+        "location": "§G \"Cooperation - Art. 30(2)(g).\"",
+        "doc": "amplitude__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "cooperation obligation",
+      "competent/supervisory authorities",
+      "resolution authorities"
+    ],
+    "missing": [],
+    "weakened": [
+      "cooperation obligation"
+    ],
+    "notes": [],
+    "explicit_cite": true,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.50)",
+      "rules said met"
+    ]
+  },
+  {
+    "vendor": "amplitude",
+    "req": "2i",
+    "status": "partial",
+    "confidence": 0.5,
+    "reason": "Claude's reading: provider participates: partly (The customer can only request participation, and because it depends on terms still to be agreed and 'where appropriate', Amplitude is never actually committed to take part.) awareness / resilience training: partly (Both kinds of training are covered, but the clause sets no firm conditions for Amplitude to attend and limits it to virtual sessions 'where appropriate'.)",
+    "evidence": [
+      {
+        "quote": "Customer may, subject to mutually agreed terms, request Amplitude to participate in Customer's virtual security awareness programs or digital operational resilience training where appropriate.",
+        "location": "§I \"Training - Art 30(2)(i).\"",
+        "doc": "amplitude__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "request Amplitude to participate in Customer's virtual security awareness programs or digital operational resilience training where appropriate",
+        "location": "§I \"Training - Art 30(2)(i).\"",
+        "doc": "amplitude__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "provider participates",
+      "awareness / resilience training"
+    ],
+    "missing": [],
+    "weakened": [
+      "provider participates",
+      "awareness / resilience training"
+    ],
+    "notes": [],
+    "explicit_cite": true,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.50)",
+      "rules said met"
+    ]
+  },
+  {
+    "vendor": "amplitude",
+    "req": "3a",
+    "status": "not found",
+    "confidence": 0.55,
+    "reason": "Claude's reading: quantitative targets: no (The clause only commits to monitoring and publishing availability; it sets no precise quantitative or qualitative performance target.) corrective action when missed: partly (Notifying material availability events helps monitoring, but nothing provides for corrective action without undue delay when agreed service levels are missed.)",
+    "evidence": [
+      {
+        "quote": "Amplitude shall notify Customer of any events that have a material impact on the availability of Amplitude Services.",
+        "location": "§E \"Service Level Descriptions - Art. 30(2)(e).\"",
+        "doc": "amplitude__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [],
+    "missing": [
+      "quantitative targets",
+      "corrective action when missed"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.55)"
+    ]
+  },
+  {
+    "vendor": "amplitude",
+    "req": "3c",
+    "status": "partial",
+    "confidence": 0.5,
+    "reason": "Claude's reading: business contingency plans: no (No clause requires the supplier to implement business contingency plans.) plans are tested: no (No clause requires the supplier to test any contingency plans.) ICT security measures: yes (The supplier commits to maintain industry-standard technical and organisational security measures, with details set out in the DPA annex.)",
+    "evidence": [
+      {
+        "quote": "Amplitude will employ and maintain security protections in accordance with industry standards, including but not limited to technical and organizational measures to protect the availability, authenticity, integrity, and confidentiality of Customer Data.",
+        "location": "§C \"Availability, Authenticity, Integrity, and Confidentiality o\"",
+        "doc": "amplitude__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "ICT security measures"
+    ],
+    "missing": [
+      "business contingency plans",
+      "plans are tested"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.50)"
+    ]
+  },
+  {
+    "vendor": "amplitude",
+    "req": "3f",
+    "status": "partial",
+    "confidence": 0.5,
+    "reason": "Claude's reading: transition period: partly (The clause mentions an orderly transition, but it sets no mandatory transition period.) services continue during transition: no (No clause commits Amplitude to keep providing the services during a transition.) migration to new provider / in-house: partly (Only data retrieval assistance is promised, not support for migrating the service to another provider or in-house.) duration stated: no (No clause states how long any transition period lasts.)",
+    "evidence": [
+      {
+        "quote": "Amplitude will provide reasonable assistance to access, recover and retrieve Customer Data in the orderly transition away from Amplitude Services.",
+        "location": "§D \"Access, recovery and return in an easily accessible format o\"",
+        "doc": "amplitude__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "transition period",
+      "migration to new provider / in-house"
+    ],
+    "missing": [
+      "services continue during transition",
+      "duration stated"
+    ],
+    "weakened": [
+      "transition period",
+      "migration to new provider / in-house"
+    ],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.50)",
+      "rules said not found"
+    ]
+  }
+]

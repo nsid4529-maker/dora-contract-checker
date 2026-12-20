@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "notify of material developments",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause requires ICE to notify the customer of developments affecting its ability to provide the services; clause 2.5 puts a notice duty on the Subscriber, and clause 2.10 covers only paid incident assistance."
+    },
+    {
+      "element": "notification timing",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause sets a notice period or deadline for ICE to notify the customer; the only timing term ('promptly') binds the Subscriber."
+    }
+  ],
+  "instructions_in_clauses": false
+}

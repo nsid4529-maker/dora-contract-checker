@@ -1,0 +1,33 @@
+{
+  "elements": [
+    {
+      "element": "access/recovery/return of data",
+      "answer": "yes",
+      "clause": 2,
+      "quote": "Company shall make Customer Data available for retrieval in a structured, industry-standard, machine-readable format for a period of thirty (30) days following the effective date of termination or expiration.",
+      "why": "The supplier commits to make customer data available for retrieval."
+    },
+    {
+      "element": "on insolvency/resolution/discontinuation",
+      "answer": "partly",
+      "clause": 2,
+      "quote": "Customer controls access to its Customer account, and Customer Data, including upon termination or expiration of Company Services, or in the unlikely event of Company insolvency, as stated in the Cloud Service Terms incorporated in the Agreement.",
+      "why": "It covers only insolvency, not resolution or discontinuation, and relies on external terms rather than a concrete supplier commitment."
+    },
+    {
+      "element": "on termination",
+      "answer": "yes",
+      "clause": 2,
+      "quote": "Upon termination or expiration, Company shall make Customer Data available for retrieval",
+      "why": "The supplier commits to make data available for retrieval on termination or expiration."
+    },
+    {
+      "element": "easily accessible format",
+      "answer": "yes",
+      "clause": 2,
+      "quote": "in a structured, industry-standard, machine-readable format",
+      "why": "Data must be returned in a structured, industry-standard, machine-readable format."
+    }
+  ],
+  "instructions_in_clauses": false
+}

@@ -1,0 +1,26 @@
+{
+  "elements": [
+    {
+      "element": "cooperation obligation",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "Taking into account the nature of Amplitude Services and the information provided by Customer to Amplitude, Amplitude shall fully cooperate with the competent authorities and the resolution authorities of Customer.",
+      "why": "Amplitude commits to full cooperation, but the commitment is qualified by the nature of the services and Customer's information, and it does not cover persons appointed by the authorities."
+    },
+    {
+      "element": "competent/supervisory authorities",
+      "answer": "yes",
+      "clause": 1,
+      "quote": "Amplitude shall fully cooperate with the competent authorities",
+      "why": "The cooperation duty expressly extends to Customer's competent authorities."
+    },
+    {
+      "element": "resolution authorities",
+      "answer": "yes",
+      "clause": 1,
+      "quote": "Amplitude shall fully cooperate with the competent authorities and the resolution authorities of Customer.",
+      "why": "The cooperation duty expressly extends to Customer's resolution authorities."
+    }
+  ],
+  "instructions_in_clauses": false
+}

@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "provider participates",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "we agree to participate in any reasonable security awareness and digital operational resilience training required by you, which is proportionate and relevant to the services which we provide to you, subject to additional fees at our then current rates",
+      "why": "KX agrees to take part in the customer's training, but only for extra fees and under a separately agreed Statement of Work."
+    },
+    {
+      "element": "awareness / resilience training",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "we agree to participate in any reasonable security awareness and digital operational resilience training required by you, which is proportionate and relevant to the services which we provide to you, subject to additional fees at our then current rates",
+      "why": "Both security awareness and resilience training are covered, but participation is limited to reasonable, proportionate training and is paid-for."
+    }
+  ],
+  "instructions_in_clauses": false
+}

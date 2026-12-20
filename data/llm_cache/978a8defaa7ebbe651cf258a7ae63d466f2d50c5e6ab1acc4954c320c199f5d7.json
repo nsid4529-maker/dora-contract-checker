@@ -1,0 +1,40 @@
+{
+  "elements": [
+    {
+      "element": "availability",
+      "answer": "partly",
+      "clause": 3,
+      "quote": "The applicable Service Level Addendum also addresses availability of the Service.",
+      "why": "Availability is only covered by a reference to a separate service level document, and it concerns the service rather than the data."
+    },
+    {
+      "element": "authenticity",
+      "answer": "yes",
+      "clause": 3,
+      "quote": "Nasdaq shall, in relation to Customer Data, implement a written information security program which conforms with internationally recognised information security standards and that addresses authenticity and integrity of such Customer Data.",
+      "why": "Nasdaq commits to a security program that addresses the authenticity of Customer Data."
+    },
+    {
+      "element": "integrity",
+      "answer": "yes",
+      "clause": 3,
+      "quote": "Nasdaq shall, in relation to Customer Data, implement a written information security program which conforms with internationally recognised information security standards and that addresses authenticity and integrity of such Customer Data.",
+      "why": "Nasdaq commits to a security program that addresses the integrity of Customer Data."
+    },
+    {
+      "element": "confidentiality",
+      "answer": "partly",
+      "clause": 3,
+      "quote": "each party shall comply with its obligations related to confidentiality and data protection as provided for in the confidentiality provision of the Agreement",
+      "why": "Confidentiality is committed only by reference to a provision in the main Agreement that is not shown here."
+    },
+    {
+      "element": "personal data",
+      "answer": "partly",
+      "clause": 3,
+      "quote": "each party shall comply with its obligations related to confidentiality and data protection as provided for in the confidentiality provision of the Agreement and, if applicable, the Data Processing Addendum.",
+      "why": "Personal data protection is only covered by reference to a separate Data Processing Addendum, and only where it applies."
+    }
+  ],
+  "instructions_in_clauses": false
+}

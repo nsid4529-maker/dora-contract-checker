@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "service levels described",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "Amplitude shall monitor the availability of Amplitude Services and shall document records of such availability at https://status.amplitude.com.",
+      "why": "The supplier commits to monitoring and recording availability but sets no quantitative or qualitative service level targets."
+    },
+    {
+      "element": "updates and revisions",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "The only 'updates' mentioned are incident status notifications, not updates or revisions to the service level descriptions."
+    }
+  ],
+  "instructions_in_clauses": false
+}

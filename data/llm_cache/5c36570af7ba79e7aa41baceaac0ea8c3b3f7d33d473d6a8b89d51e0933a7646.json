@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "quantitative targets",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "The clause only promises to monitor and publish availability, with no numeric performance target."
+    },
+    {
+      "element": "corrective action when missed",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "The clause requires notice of material availability events but no corrective action or remedy when service levels are missed."
+    }
+  ],
+  "instructions_in_clauses": false
+}

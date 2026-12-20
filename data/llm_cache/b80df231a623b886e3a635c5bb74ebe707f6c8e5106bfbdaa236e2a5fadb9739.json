@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "provider participates",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "Company's personnel directly involved in Customer's implementation of the Company Service may participate in Customer's relevant security awareness programs and digital operational resilience training.",
+      "why": "Participation is optional ('may'), limited to certain personnel, and its conditions are left to later agreement."
+    },
+    {
+      "element": "awareness / resilience training",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "may participate in Customer's relevant security awareness programs and digital operational resilience training",
+      "why": "The right programmes are named, but taking part in them is only optional and the conditions are still to be agreed."
+    }
+  ],
+  "instructions_in_clauses": false
+}

@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "participate / cooperate",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "incident.io will participate in Customer Threat-Led Penetration Testing (\"TLPT\") efforts. Such participation will be limited to once per year",
+      "why": "The supplier commits to participate, but only once a year, on request, at its convenience, under relevance conditions and at the customer's cost, with no full-cooperation duty."
+    },
+    {
+      "element": "TLPT named",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "Customer Threat-Led Penetration Testing (\"TLPT\")",
+      "why": "The clause explicitly names the customer's threat-led penetration testing."
+    }
+  ],
+  "instructions_in_clauses": false
+}

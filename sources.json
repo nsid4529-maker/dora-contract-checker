@@ -1,0 +1,203 @@
+{
+  "regulation": {
+    "id": "dora",
+    "title": "Regulation (EU) 2022/2554 (DORA), Official Journal L 333, 27.12.2022",
+    "url": "http://publications.europa.eu/resource/celex/32022R2554",
+    "eurlex_url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj/eng",
+    "note": "Fetched from the EU Publications Office (Cellar), which serves the same Official Journal text as EUR-Lex. EUR-Lex itself returned a bot-challenge page to scripted requests, so it was not scraped."
+  },
+  "vendors": [
+    {
+      "id": "microsoft",
+      "name": "Microsoft",
+      "category": "Cloud / productivity",
+      "docs": [
+        {
+          "id": "dora_addendum",
+          "title": "Microsoft Customer Agreement - Financial Services DORA Addendum (Dec 2024)",
+          "url": "https://www.bechtle.com/dam/jcr:8c02188b-91e9-43cc-b7f8-8efa9f7c852f/MicrosoftCustomerAgreement(DORAAddendum)(WW)(ENG)(Dec2024).pdf",
+          "note": "Copy published by the reseller Bechtle, not by Microsoft itself."
+        },
+        {
+          "id": "fs_amendment",
+          "title": "Microsoft Customer Agreement - Financial Services Amendment (WW, Sept 2021)",
+          "url": "https://www.bechtle.com/dam/jcr:649c56d3-1eb2-4b2d-a36c-7fcc7ea6b189/MicrosoftCustomerAgreement(FinancialServicesTerms)(WW)(ENG)(Sept2021)(CR)%20(2).pdf",
+          "note": "The DORA Addendum supplements this amendment. Reseller copy; may not be the current version."
+        },
+        {
+          "id": "dpa",
+          "title": "Microsoft Products and Services Data Protection Addendum (WW, English, Nov 2026)",
+          "url": "https://www.microsoft.com/licensing/docs/documents/download/MicrosoftProductandServicesDPA(WW)(English)(November_2026)(CR).docx",
+          "note": "Microsoft's own copy. The FS Amendment and DORA Addendum refer to it.",
+          "start": "Introduction\n",
+          "names": [
+            "DPA",
+            "Data Protection Addendum",
+            "Data Processing Addendum"
+          ]
+        },
+        {
+          "id": "product_terms_privacy",
+          "title": "Microsoft Product Terms - Privacy & Security Terms (Microsoft Customer Agreement)",
+          "url": "https://www.microsoft.com/licensing/terms/product/PrivacyandSecurityTerms/MCA",
+          "note": "Live web page that Microsoft can update."
+        },
+        {
+          "id": "product_terms_online",
+          "title": "Microsoft Product Terms - Universal License Terms for Online Services (Microsoft Customer Agreement)",
+          "url": "https://www.microsoft.com/licensing/terms/product/ForOnlineServices/MCA",
+          "note": "Live web page that Microsoft can update. Product-specific pages were not reviewed.",
+          "names": [
+            "Product Terms",
+            "Online Services Terms"
+          ]
+        },
+        {
+          "id": "sla",
+          "title": "Service Level Agreement for Microsoft Online Services (WW, English, Dec 2026)",
+          "url": "https://www.microsoft.com/licensing/docs/documents/download/OnlineSvcsConsolidatedSLA(WW)(English)(December_2026)(CR).docx",
+          "note": "Microsoft's own copy. The Product Terms link to it for service levels.",
+          "start": "Introduction\n",
+          "names": [
+            "SLA",
+            "Service Level Agreement"
+          ]
+        }
+      ],
+      "scope": "30(2) and 30(3) - critical-function terms apply where the firm designates the service as critical"
+    },
+    {
+      "id": "nasdaq",
+      "name": "Nasdaq FinTech",
+      "category": "Capital-markets software (SaaS)",
+      "docs": [
+        {
+          "id": "dora_addendum",
+          "title": "DORA Addendum - Nasdaq FinTech SaaS (Critical Services)",
+          "url": "https://www.nasdaq.com/products/fintech/legal/dora-critical-terms/saas"
+        }
+      ],
+      "scope": "30(2) and 30(3) - critical-function terms apply where the firm designates the service as critical"
+    },
+    {
+      "id": "ice",
+      "name": "Intercontinental Exchange (ICE)",
+      "category": "Market data / exchange services",
+      "docs": [
+        {
+          "id": "dora_addendum",
+          "title": "ICT Services Addendum (Non-Critical Services), Dec 2024",
+          "url": "https://www.ice.com/publicdocs/DORA_ICT_Services_Addendum_Non_Critical.pdf"
+        }
+      ],
+      "scope": "30(2) only - addendum is titled 'Non-Critical Services'"
+    },
+    {
+      "id": "deutsche_boerse",
+      "name": "Deutsche Börse (WSS data)",
+      "category": "Securities reference data",
+      "docs": [
+        {
+          "id": "dora_appendix",
+          "title": "DORA Appendix to the Master Agreement for WSS Securities Information",
+          "url": "https://www.mds.deutsche-boerse.com/resource/blob/4206078/da03a3c1e26938748dc2827a05c12262/data/DORA_Appendix_for_WSS_Agreement.pdf"
+        }
+      ],
+      "scope": "30(2) and 30(3) - critical-function terms apply where the firm designates the service as critical"
+    },
+    {
+      "id": "kx",
+      "name": "KX (kdb+)",
+      "category": "Time-series database / analytics",
+      "docs": [
+        {
+          "id": "dora_addendum",
+          "title": "DORA Supplementary Addendum (v2.0, Oct 2025)",
+          "url": "https://kx.com/legal/dora-supplementary-addendum-10-25/"
+        }
+      ],
+      "scope": "30(2) and 30(3) - critical-function terms apply where the firm designates the service as critical"
+    },
+    {
+      "id": "cloud_software_group",
+      "name": "Cloud Software Group (Citrix, TIBCO)",
+      "category": "Virtualisation / integration software",
+      "docs": [
+        {
+          "id": "dora_addendum",
+          "title": "DORA Addendum",
+          "url": "https://www.cloud.com/content/dam/cloud/documents/legal/dora-addendum.pdf"
+        }
+      ],
+      "scope": "30(2) and 30(3) - critical-function terms apply where the firm designates the service as critical"
+    },
+    {
+      "id": "pure_storage",
+      "name": "Pure Storage (Everpure)",
+      "category": "Storage hardware and services",
+      "docs": [
+        {
+          "id": "dora_addendum",
+          "title": "DORA Addendum to the Pure End User Agreement and Customer Support Guide",
+          "url": "https://www.everpuredata.com/legal/dora-addendum.html",
+          "start": "DORA Addendum To The Everpure End User Agreement",
+          "end": "Last Updated May 19, 2026"
+        }
+      ],
+      "scope": "30(2) and 30(3) - critical-function terms apply where the firm designates the service as critical"
+    },
+    {
+      "id": "commvault",
+      "name": "Commvault",
+      "category": "Backup and data recovery",
+      "docs": [
+        {
+          "id": "dora_addendum",
+          "title": "Financial Sector Addendum (DORA)",
+          "url": "https://www.commvault.com/legal/financial-sector-addendum-dora"
+        }
+      ],
+      "scope": "30(2) and 30(3) - critical-function terms apply where the firm designates the service as critical"
+    },
+    {
+      "id": "incident_io",
+      "name": "incident.io",
+      "category": "Incident management SaaS",
+      "docs": [
+        {
+          "id": "dora_addendum",
+          "title": "DORA Addendum (effective Nov 2025)",
+          "url": "https://incident.io/legal/dora-addendum",
+          "start": "INTRODUCTION"
+        }
+      ],
+      "scope": "30(2) and 30(3) - critical-function terms apply where the firm designates the service as critical"
+    },
+    {
+      "id": "tailscale",
+      "name": "Tailscale",
+      "category": "Network access / VPN SaaS",
+      "docs": [
+        {
+          "id": "dora_addendum",
+          "title": "DORA Addendum (effective 30 June 2025)",
+          "url": "https://tailscale.com/dora-addendum"
+        }
+      ],
+      "scope": "30(2) and 30(3) - critical-function terms apply where the firm designates the service as critical"
+    },
+    {
+      "id": "amplitude",
+      "name": "Amplitude",
+      "category": "Product analytics SaaS",
+      "docs": [
+        {
+          "id": "dora_addendum",
+          "title": "DORA Addendum (effective 10 Sept 2025)",
+          "url": "https://amplitude.com/DORA-Addendum"
+        }
+      ],
+      "scope": "30(2) only - addendum states the services do not support critical or important functions"
+    }
+  ]
+}

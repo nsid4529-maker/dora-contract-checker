@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "notify of material developments",
+      "answer": "yes",
+      "clause": 1,
+      "quote": "Microsoft will notify Customer if Microsoft becomes aware of a development that Microsoft determines may have a material impact on Microsoft's ability to provide the Critical or Important Online Services in conformance with applicable service level agreements.",
+      "why": "Microsoft commits to notify the customer of developments that may materially affect its ability to deliver critical services to the SLAs, though Microsoft decides what counts as material."
+    },
+    {
+      "element": "notification timing",
+      "answer": "partly",
+      "clause": 2,
+      "quote": "Microsoft will notify Customer at least 6 months in advance of providing a new Important Provider with access to Customer Data",
+      "why": "Fixed notice periods exist only for specific events such as new subcontractors, while the general material-development notice in clause 1 has no timing."
+    }
+  ],
+  "instructions_in_clauses": false
+}

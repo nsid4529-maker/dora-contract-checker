@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "participate / cooperate",
+      "answer": "partly",
+      "clause": 4,
+      "quote": "Customer may, no more than once every three years, request that Nasdaq assist Customer in its TLPT of the Service",
+      "why": "Nasdaq only assists on request, once every three years, under strict conditions and at the customer's cost, and it can substitute a tabletop or pooled test."
+    },
+    {
+      "element": "TLPT named",
+      "answer": "yes",
+      "clause": 4,
+      "quote": "request that Nasdaq assist Customer in its TLPT of the Service",
+      "why": "The clause explicitly refers to the customer's TLPT of the Service."
+    }
+  ],
+  "instructions_in_clauses": false
+}

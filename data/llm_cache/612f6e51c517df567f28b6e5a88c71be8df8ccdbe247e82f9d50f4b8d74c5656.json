@@ -1,0 +1,26 @@
+{
+  "elements": [
+    {
+      "element": "business contingency plans",
+      "answer": "yes",
+      "clause": 3,
+      "quote": "We maintain a business continuity plan in line with industry standards (\"BCP\") aimed at ensuring the continuity of services to our customers",
+      "why": "The supplier commits to maintaining a business continuity plan for continuity of its services."
+    },
+    {
+      "element": "plans are tested",
+      "answer": "yes",
+      "clause": 3,
+      "quote": "we test the BCP annually",
+      "why": "The supplier commits to testing its business continuity plan every year."
+    },
+    {
+      "element": "ICT security measures",
+      "answer": "partly",
+      "clause": 3,
+      "quote": "We will adhere in all material respects to our security policies on our Trust Centre.",
+      "why": "The supplier only commits to follow its own externally hosted policies in material respects, with no commitment to an appropriate security level in line with the customer's regulatory framework."
+    }
+  ],
+  "instructions_in_clauses": false
+}

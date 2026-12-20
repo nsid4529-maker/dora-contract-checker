@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "assistance with ICT incidents",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "Everpure shall take reasonable measures to support the Customer in handling any ICT-Related Incidents which are related to the ICT Services.",
+      "why": "The supplier commits to incident support, but only to the extent of \"reasonable measures\"."
+    },
+    {
+      "element": "cost basis stated",
+      "answer": "partly",
+      "clause": 2,
+      "quote": "the Customer shall reimburse Everpure for the support provided pursuant to this Clause 6 on a time and material basis.",
+      "why": "A cost basis is stated, but time-and-materials charging is neither free nor a cost fixed in advance."
+    }
+  ],
+  "instructions_in_clauses": false
+}

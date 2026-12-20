@@ -1,0 +1,26 @@
+{
+  "elements": [
+    {
+      "element": "business contingency plans",
+      "answer": "yes",
+      "clause": 10,
+      "quote": "Microsoft represents and warrants that it has and will maintain for the duration of the Agreement adequate business continuity and disaster recovery plans intended to restore normal operations and the proper provision of the Online Services in the event of an emergency",
+      "why": "Microsoft warrants that it will maintain business continuity and disaster recovery plans for the Online Services."
+    },
+    {
+      "element": "plans are tested",
+      "answer": "partly",
+      "clause": 10,
+      "quote": "The controls supporting such plans are validated through ISO 27001 and SSAE 18 SOC 2 Type II audits, which are initiated for each Online Service at least annually",
+      "why": "Only the controls behind the plans are audited each year; Microsoft does not commit to testing the plans themselves, and the testing duty in clause 0 falls on subcontractors."
+    },
+    {
+      "element": "ICT security measures",
+      "answer": "yes",
+      "clause": 11,
+      "quote": "Microsoft will implement and maintain appropriate technical and organizational measures to protect Customer Data, Professional Services Data, and Personal Data against accidental or unlawful destruction, loss, alteration, unauthorized disclosure of, or access to, personal data transmitted, stored or otherwise processed.",
+      "why": "Microsoft commits to implementing and maintaining appropriate security measures, which are set out in a security policy."
+    }
+  ],
+  "instructions_in_clauses": false
+}

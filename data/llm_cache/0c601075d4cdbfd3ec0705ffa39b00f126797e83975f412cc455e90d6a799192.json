@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "participate / cooperate",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "Tailscale will fully participate and cooperate in Customer threat-led penetration testing (TLPT) programs pursuant to Articles 26 and 27 DORA, provided such testing does not impact or compromise the security, integrity or availability of the Services.",
+      "why": "Tailscale commits to participate and cooperate, but only if the testing does not affect its services, which it could use to limit cooperation."
+    },
+    {
+      "element": "TLPT named",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "threat-led penetration testing (TLPT) programs pursuant to Articles 26 and 27 DORA",
+      "why": "The clause names TLPT explicitly and refers to DORA Articles 26 and 27."
+    }
+  ],
+  "instructions_in_clauses": false
+}

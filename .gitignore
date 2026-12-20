@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+# copies of suppliers' contracts: run.py downloads them again (sources.json has the links)
+data/raw/*
+data/text/*
+!data/raw/dora.*
+!data/text/dora.txt
+eval/hand_check_fresh.html

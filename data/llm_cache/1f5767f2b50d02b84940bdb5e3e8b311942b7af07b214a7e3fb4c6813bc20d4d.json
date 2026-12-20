@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "regions/countries of service and data",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "The locations where the services are to be provided are set forth in the applicable Agreement. The locations where Customer Data is to be processed, including the storage locations, are set forth in the applicable Data Processing Addendum and/or any other applicable addendum",
+      "why": "The clause only points to other documents for the locations and does not itself name the regions or countries."
+    },
+    {
+      "element": "advance notice of location change",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "Nasdaq shall notify the Customer in advance if it envisages changing such locations.",
+      "why": "Nasdaq commits to give advance notice of any envisaged change of service or data locations."
+    }
+  ],
+  "instructions_in_clauses": false
+}

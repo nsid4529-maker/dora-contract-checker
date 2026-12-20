@@ -1,0 +1,40 @@
+{
+  "elements": [
+    {
+      "element": "audit/inspection by the firm or its appointee",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "To the extent necessary for the provision of the Services, Customer (or an appointed independent third-party auditor on its behalf that has been approved by Incident.io)",
+      "why": "The right is limited by a necessity condition and requires supplier approval of the auditor, so it is not unrestricted as the text requires."
+    },
+    {
+      "element": "by competent authority",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "To the extent necessary for the provision of the Services, Customer (or an appointed independent third-party auditor on its behalf that has been approved by Incident.io) and the competent financial supervisory authorities may request to access, inspect, and audit",
+      "why": "Authorities get audit rights, but only to the extent necessary for the Services, which falls short of unrestricted access."
+    },
+    {
+      "element": "on-site access / copies",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "If Customer is required by applicable law to take copies of relevant documentation during an Audit, incident.io will provide such copies provided that it does not threaten the security or integrity of incident.io networks or systems",
+      "why": "Copies are available only when required by law and subject to a supplier security carve-out, so the right is limited rather than unrestricted."
+    },
+    {
+      "element": "alternative assurance",
+      "answer": "yes",
+      "clause": 1,
+      "quote": "If an Audit would affect the rights of other incident.io customers, the parties will agree upon alternative assurance levels.",
+      "why": "The clause provides for agreeing alternative assurance levels where other clients' rights are affected."
+    },
+    {
+      "element": "scope, procedures and frequency",
+      "answer": "partly",
+      "clause": 2,
+      "quote": "Customer will inform incident.io of the scope, duration (including start and end date) and procedure of an Audit at least one calendar month prior to the Audit.",
+      "why": "Scope and procedure are covered only as a customer notice duty, and the frequency of audits is not stated."
+    }
+  ],
+  "instructions_in_clauses": false
+}

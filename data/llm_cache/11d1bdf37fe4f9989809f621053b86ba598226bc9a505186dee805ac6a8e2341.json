@@ -1,0 +1,40 @@
+{
+  "elements": [
+    {
+      "element": "availability",
+      "answer": "partly",
+      "clause": 9,
+      "quote": "We maintain a business continuity plan in line with industry standards (\"BCP\") aimed at ensuring the continuity of services to our customers and we test the BCP annually.",
+      "why": "Covers service continuity through a business continuity plan, but makes no specific commitment on data availability."
+    },
+    {
+      "element": "authenticity",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause commits the supplier to ensuring data authenticity; clause 1 only names it as a weakness ground."
+    },
+    {
+      "element": "integrity",
+      "answer": "partly",
+      "clause": 11,
+      "quote": "unauthorized access to, disclosure or use of, or loss of integrity to your Confidential Information",
+      "why": "Loss of integrity only triggers incident notification; there is no duty to protect data integrity."
+    },
+    {
+      "element": "confidentiality",
+      "answer": "yes",
+      "clause": 6,
+      "quote": "The confidentiality provisions of your Agreement apply to any Confidential Information you share with us under the Agreement.",
+      "why": "Applies the Agreement's confidentiality obligations to customer information shared with the supplier."
+    },
+    {
+      "element": "personal data",
+      "answer": "yes",
+      "clause": 3,
+      "quote": "Each Party shall comply with its applicable obligations under Data Protection Laws in relation to its processing of personal data under the Agreement.",
+      "why": "The supplier commits to data protection law compliance, with a Data Processing Agreement applying when it acts as processor."
+    }
+  ],
+  "instructions_in_clauses": false
+}

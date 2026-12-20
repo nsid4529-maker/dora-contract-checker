@@ -1,0 +1,33 @@
+{
+  "elements": [
+    {
+      "element": "transition period",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "incident.io will, upon written request, continue to make the Services available for up to 3 months following termination subject to certain conditions to be agreed upon by the parties.",
+      "why": "A transition period is offered, but only on request and subject to conditions still to be agreed, so it is not fully committed."
+    },
+    {
+      "element": "services continue during transition",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "During this period, incident.io will continue to offer the Services to minimise disruption to Customer's operations",
+      "why": "The supplier commits to continue the services, but the period itself depends on a request and on conditions not yet agreed."
+    },
+    {
+      "element": "migration to new provider / in-house",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "allow Customer to transition to another provider",
+      "why": "Moving to another provider is covered, but in-house solutions are not mentioned and migration help is only offered through negotiation at the customer's expense."
+    },
+    {
+      "element": "duration stated",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "for up to 3 months following termination",
+      "why": "The 3-month figure is only a maximum, so no minimum transition duration is guaranteed."
+    }
+  ],
+  "instructions_in_clauses": false
+}

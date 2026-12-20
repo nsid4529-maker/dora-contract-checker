@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "service levels described",
+      "answer": "yes",
+      "clause": 2,
+      "quote": "Service Level Descriptions (hereinafter \"SLD\") for Company Services, are defined in the Agreement, or if not specifically agreed, are located at:",
+      "why": "The addendum sets out where the service level descriptions are, either in the Agreement or in named documents."
+    },
+    {
+      "element": "updates and revisions",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause covers how service level descriptions are updated or revised, and the \"Updates\" mentioned in the definitions are software updates."
+    }
+  ],
+  "instructions_in_clauses": false
+}

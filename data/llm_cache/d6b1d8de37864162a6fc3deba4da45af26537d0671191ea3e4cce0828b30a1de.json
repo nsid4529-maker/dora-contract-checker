@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "participate / cooperate",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "Company shall participate and cooperate with Customer as per the process required to be followed for a TLPT, available on the Company Trust Center",
+      "why": "The supplier commits to participate, but only under its own unilaterally published process, and it reserves the right to switch to pooled testing, so it falls short of full cooperation."
+    },
+    {
+      "element": "TLPT named",
+      "answer": "yes",
+      "clause": 1,
+      "quote": "Customer may run, at no cost to Company, Threat-led Penetration Testing (as defined in DORA; hereinafter referred to as",
+      "why": "The clause explicitly names threat-led penetration testing as defined in DORA Articles 26 and 27."
+    }
+  ],
+  "instructions_in_clauses": false
+}

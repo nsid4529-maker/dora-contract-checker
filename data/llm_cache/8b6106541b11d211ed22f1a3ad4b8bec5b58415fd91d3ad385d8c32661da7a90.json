@@ -1,0 +1,33 @@
+{
+  "elements": [
+    {
+      "element": "transition period",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "Everpure shall, during a transition period of up to 6 months commencing upon the date of expiry or termination of this Addendum and the Main Agreements",
+      "why": "The supplier commits to a transition period after expiry or termination."
+    },
+    {
+      "element": "services continue during transition",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "continue providing the respective ICT services, with a view to reducing the risk of disruption at the Customer or to ensure the Customer's effective resolution and restructuring",
+      "why": "The supplier must keep providing the ICT services during the transition period."
+    },
+    {
+      "element": "migration to new provider / in-house",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "allow the Customer to migrate to another ICT third-party service provider or change to in-house solutions consistent with the complexity of the ICT Services provided",
+      "why": "The supplier must allow migration to another provider or to in-house solutions."
+    },
+    {
+      "element": "duration stated",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "during a transition period of up to 6 months",
+      "why": "Six months is only a maximum, so no minimum transition length is guaranteed."
+    }
+  ],
+  "instructions_in_clauses": false
+}

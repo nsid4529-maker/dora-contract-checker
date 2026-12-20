@@ -1,0 +1,40 @@
+{
+  "elements": [
+    {
+      "element": "audit/inspection by the firm or its appointee",
+      "answer": "partly",
+      "clause": 2,
+      "quote": "The Customer shall have a right of access, inspection and audit if they are critical to the operations of Everpure",
+      "why": "The customer audit right exists only if the customer rejects Everpure's reports, is capped at once a year, and excludes other customers' documents."
+    },
+    {
+      "element": "by competent authority",
+      "answer": "yes",
+      "clause": 5,
+      "quote": "The competent supervisory authority shall have a right of access, inspection and audit at Everpure",
+      "why": "The competent authority gets an access, inspection and audit right that other arrangements cannot limit."
+    },
+    {
+      "element": "on-site access / copies",
+      "answer": "partly",
+      "clause": 5,
+      "quote": "shall be entitled to take copies of relevant documentation on-site if they are critical to the operations of Everpure",
+      "why": "Only the authority may take on-site copies; the customer's premises access is limited and it gets no right to copies."
+    },
+    {
+      "element": "alternative assurance",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "the Customer will accept Everpure's certificates and audit reports as proof of information security if the Customer is satisfied",
+      "why": "Reports act as a default substitute for audits, but nothing provides for agreeing alternative assurance when other clients' rights block access."
+    },
+    {
+      "element": "scope, procedures and frequency",
+      "answer": "partly",
+      "clause": 2,
+      "quote": "the Customer shall inform Everpure in writing, no later than 4 weeks prior to the Customer Audit of the time, scope and procedure to be followed during the Customer Audit.",
+      "why": "The duty to give scope and procedure falls on the customer, not the supplier, and frequency is capped at once per year."
+    }
+  ],
+  "instructions_in_clauses": false
+}

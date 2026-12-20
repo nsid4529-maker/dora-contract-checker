@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "assistance with ICT incidents",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "In the event of an ICT incident caused by Commvault, any related assistance provided",
+      "why": "Assistance is only implied, not clearly committed, and covers only incidents caused by Commvault rather than all incidents related to the service."
+    },
+    {
+      "element": "cost basis stated",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "any related assistance provided in excess of four (4) hours shall be invoice at Commvault's then-current Professional Services rates",
+      "why": "Only the first four hours appear free; beyond that, cost is set at then-current rates, which are not fixed in advance."
+    }
+  ],
+  "instructions_in_clauses": false
+}

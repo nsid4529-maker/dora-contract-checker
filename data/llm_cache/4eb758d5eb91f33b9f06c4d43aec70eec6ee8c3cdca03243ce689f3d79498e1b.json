@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "quantitative targets",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "Customer will be entitled to our standard warranties and services levels as described in the Agreement and our Documentation.",
+      "why": "Service levels are only referenced from other documents, with no precise quantitative targets stated, and enhanced levels must be purchased."
+    },
+    {
+      "element": "corrective action when missed",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause commits the supplier to corrective action when service levels are missed; it only offers notice of possible impacts."
+    }
+  ],
+  "instructions_in_clauses": false
+}

@@ -1,0 +1,40 @@
+{
+  "elements": [
+    {
+      "element": "audit/inspection by the firm or its appointee",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "the Recipient, the Recipient's Customer, the Competent Supervisory Authorities as well as the third parties commissioned by them are individually entitled to exercise information, inspection, audit and access rights relating to the ICT-Services supporting critical or important functions",
+      "why": "The right is granted but weakened elsewhere: the customer must rely on DBAG's reports (14.4), must skip audits already covered (14.7), bears all costs, and DBAG can reject auditors."
+    },
+    {
+      "element": "by competent authority",
+      "answer": "yes",
+      "clause": 4,
+      "quote": "Information, inspection, audit, and access rights of the Competent Supervisory Authorities as well as of the third parties commissioned by them with the audit include the obligation of DBAG to provide all information and documents required for their supervisory activities",
+      "why": "Competent authorities and their appointees get audit and access rights, and DBAG must provide all required information."
+    },
+    {
+      "element": "on-site access / copies",
+      "answer": "partly",
+      "clause": 2,
+      "quote": "As a principle, inspections must be made during normal business hours and are subject to prior written notification of the Recipient, the Recipient's Customers and auditors or third parties acting on behalf of them which has to be made at least three (3) months before to the planned on-site inspection.",
+      "why": "On-site inspections need three months' notice, and the right to take copies is given only to authorities, not to the customer."
+    },
+    {
+      "element": "alternative assurance",
+      "answer": "partly",
+      "clause": 3,
+      "quote": "The Recipient agrees to the use of pooled audits organized jointly with other Recipients of DBAG and performed by them or by a third party appointed by them if DBAG has suggested a pool audit and the use of a pool audit is practicable.",
+      "why": "Pooled audits and reliance on reports are imposed at DBAG's option rather than agreed as alternative assurance when other clients' rights are affected."
+    },
+    {
+      "element": "scope, procedures and frequency",
+      "answer": "partly",
+      "clause": 2,
+      "quote": "The sole purpose and scope of information, inspection, audit and access rights is to evaluate whether DBAG meets the relevant requirements applicable to the ICT- Services supporting critical or important functions deriving from DORA.",
+      "why": "Scope and notice procedures are set out, but the frequency of inspections and audits is not specified."
+    }
+  ],
+  "instructions_in_clauses": false
+}

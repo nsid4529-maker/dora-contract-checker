@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "termination right",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "Subscriber may terminate the provision of an ICT Service to a Regulated Service Recipient if any of the following events occur and are not remedied within sixty (60) days after receipt of written notice from Subscriber",
+      "why": "The customer has a termination right, but only for listed events, subject to a cure period, and clause 2.16 requires paying all remaining-term fees for grounds (c) to (e)."
+    },
+    {
+      "element": "notice period",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "not remedied within sixty (60) days after receipt of written notice from Subscriber",
+      "why": "A 60-day period after written notice applies, but it is a cure period for the customer's termination, not a general minimum notice period for terminating the arrangement."
+    }
+  ],
+  "instructions_in_clauses": false
+}

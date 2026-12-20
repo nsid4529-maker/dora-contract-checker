@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "provider participates",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "Relevant Everpure or Subcontractor support personnel will participate in training on the digital operational resilience of the Customer.",
+      "why": "The supplier commits its relevant support personnel to take part in the customer's training, and the clause sets the conditions (virtual format, advance notice, alternative dates)."
+    },
+    {
+      "element": "awareness / resilience training",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "participate in training on the digital operational resilience of the Customer",
+      "why": "The clause covers digital operational resilience training but does not mention the customer's ICT security awareness programmes."
+    }
+  ],
+  "instructions_in_clauses": false
+}

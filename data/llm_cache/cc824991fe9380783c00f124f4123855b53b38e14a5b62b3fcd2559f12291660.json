@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "participate / cooperate",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "Commvault will participate in Threat Led Penetration testing (\"TLPT\") specific to its ICT services, provided such tests do not compromise the Solution's operational integrity or disclose proprietary information.",
+      "why": "Commvault commits to participate, but only under conditions it can invoke, and it does not promise to fully cooperate."
+    },
+    {
+      "element": "TLPT named",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "Commvault will participate in Threat Led Penetration testing (\"TLPT\")",
+      "why": "The clause explicitly names threat-led penetration testing (TLPT)."
+    }
+  ],
+  "instructions_in_clauses": false
+}

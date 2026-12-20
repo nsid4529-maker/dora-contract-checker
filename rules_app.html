@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Company rules</title>
+<style>
+:root{--bg:#fbfbf9;--fg:#1d1d1b;--muted:#65655f;--line:#d9d8d2;--card:#fff;--accent:#2b4c7e;--on:#fff;--bad:#a3362f;--ok:#2f7d4f;--warn:#8a5f00}
+@media (prefers-color-scheme:dark){:root{--bg:#161615;--fg:#ecebe6;--muted:#a3a29b;--line:#3a3935;--card:#1f1f1d;--accent:#8fb0e3;--on:#161615;--bad:#f0948c;--ok:#7fd19c;--warn:#f0c25a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:760px;margin:0 auto;padding:32px 16px 120px}h1{font-size:26px;margin:0 0 8px}p{margin:0 0 12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px;margin:20px 0}
+.head{display:flex;justify-content:space-between;align-items:center;gap:12px}h2{font-size:18px;margin:0}
+label{display:block;font-weight:600;margin-top:16px}.card>label:first-child{margin-top:0}.hint{display:block;font-weight:400;color:var(--muted);font-size:14px}
+input,textarea{width:100%;font:inherit;font-weight:400;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:8px 10px;margin-top:6px}
+textarea{resize:vertical}[aria-invalid=true]{border-color:var(--bad)}.err{color:var(--bad);font-size:14px;margin-top:4px}
+button{font:inherit;border-radius:6px;padding:8px 16px;border:1px solid var(--line);background:var(--card);color:inherit;cursor:pointer}
+button.main{background:var(--accent);color:var(--on);border-color:var(--accent);font-weight:600}button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.match{margin:16px 0 0;font-size:14px}.ok{color:var(--ok)}.warn{color:var(--warn)}
+footer{position:fixed;bottom:0;left:0;right:0;background:var(--card);border-top:1px solid var(--line);padding:12px 16px}
+footer div{max-width:728px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px}
+</style></head><body>
+<main><h1>Company rules</h1>
+<p>Write what your company needs from every supplier contract, in plain English. These rules are checked as well as the 15 DORA checks, which can't be changed here.</p>
+<div id="form" hidden><div class="card"><label for="company">Company name</label><input id="company" autocomplete="off"></div>
+<div id="rules"></div><button id="add" type="button">Add a rule</button></div></main>
+<footer><div><span id="status" role="status">Loading…</span><button id="save" type="button" class="main" disabled>Save</button></div></footer>
+<template id="t"><section class="card"><div class="head"><h2></h2><button type="button" class="remove">Remove</button></div>
+<label>Short name<input data-k="name" autocomplete="off" placeholder="Incidents reported within 24 hours"></label>
+<label>The rule<span class="hint">Say exactly what the supplier must do.</span><textarea data-k="rule" rows="3" placeholder="The supplier must tell us about any security incident within 24 hours."></textarea></label>
+<label>What to check for<span class="hint">Split the rule into parts, one per line. All of them are needed for “met”.</span><textarea data-k="parts" rows="3" placeholder="supplier must report incidents&#10;within 24 hours"></textarea></label>
+<label>Words to search for<span class="hint">Words a contract would use on this topic, separated by commas. The start of a word is enough: “incident” also finds “incidents”.</span><input data-k="topic_words" autocomplete="off" placeholder="incident, breach"></label>
+<p class="match"></p></section></template>
+<script>
+const $=id=>document.getElementById(id),status=$('status'),box=$('rules');let dirty=false;
+const say=(t,c='')=>{status.textContent=t;status.className=c};
+const touch=()=>{dirty=true;$('save').disabled=false;say('Not saved yet')};
+const cards=()=>[...box.children];
+const ids=()=>cards().map(c=>+c.dataset.id.slice(1));
+function titles(){cards().forEach((c,i)=>{c.querySelector('h2').textContent='Rule '+(i+1);c.querySelector('.remove').setAttribute('aria-label','Remove rule '+(i+1))})}
+function add(r){const c=$('t').content.firstElementChild.cloneNode(true);c.dataset.id=r.id;
+ for(const f of c.querySelectorAll('[data-k]')){const v=r[f.dataset.k];f.value=Array.isArray(v)?v.join(f.dataset.k==='parts'?'\n':', '):v||''}
+ c.querySelector('.remove').onclick=()=>{const was=c.nextElementSibling;c.remove();titles();touch();
+  const u=document.createElement('button');u.type='button';u.textContent='Undo remove';u.style.marginLeft='12px';
+  u.onclick=()=>{box.insertBefore(c,was&&was.parentNode===box?was:null);titles();touch()};status.append(u);(was||$('add')).querySelector?.('input')?.focus()};
+ box.append(c);titles();return c}
+function matches(d){for(const c of cards()){const m=d.unmatched[c.dataset.id],p=c.querySelector('.match');if(!m)continue;const n=d.suppliers-m.length;
+ p.className='match '+(m.length?'warn':'ok');
+ p.textContent=!d.suppliers?'No contracts downloaded yet, so there is nothing to search. Run ./run.sh first.':m.length?`Found clauses to check in ${n} of ${d.suppliers} contracts. Nothing matched in: ${m.join(', ')}. Try adding more words, or the contract may not cover this.`:`Found clauses to check in all ${n} contracts.`}}
+function read(c){const g=k=>c.querySelector(`[data-k=${k}]`).value.trim(),list=(s,by)=>[...new Set(s.split(by).map(x=>x.trim()).filter(Boolean))];
+ return{id:c.dataset.id,name:g('name'),rule:g('rule'),parts:list(g('parts'),'\n'),topic_words:list(g('topic_words'),/[,\n]/)}}
+function fault(f,msg){f.setAttribute('aria-invalid','true');const e=document.createElement('div');e.className='err';e.textContent=msg;e.id='e'+Math.random().toString(36).slice(2);f.after(e);f.setAttribute('aria-describedby',e.id)}
+function check(){document.querySelectorAll('.card .err').forEach(e=>e.remove());document.querySelectorAll('[aria-invalid]').forEach(f=>{f.removeAttribute('aria-invalid');f.removeAttribute('aria-describedby')});
+ if(!$('company').value.trim())fault($('company'),'Enter the company name.');
+ for(const c of cards()){const r=read(c),f=k=>c.querySelector(`[data-k=${k}]`);
+  if(!r.name)fault(f('name'),'Give the rule a short name.');if(!r.rule)fault(f('rule'),'Write the rule.');
+  if(!r.parts.length)fault(f('parts'),'Add at least one thing to check for.');
+  if(!r.topic_words.length)fault(f('topic_words'),'Add at least one word to search for.');
+  else if(r.topic_words.some(w=>w.length<3))fault(f('topic_words'),'Each word needs at least 3 letters.')}
+ const bad=document.querySelector('[aria-invalid=true]');if(bad){bad.focus();say('Not saved: fix the fields marked in red.','err')}
+ else if(!cards().length){say('Not saved: add at least one rule.','err');return false}return !bad}
+async function call(opt){const r=await fetch('/rules',opt),d=await r.json();if(!r.ok)throw Error(d.error);return d}
+const why=e=>e instanceof TypeError?'the app has stopped. Open “Edit company rules” again, then save. Keep this page open.':e.message;
+$('add').onclick=()=>{add({id:'C'+(Math.max(0,...ids())+1)}).querySelector('input').focus();touch()};
+$('form').addEventListener('input',touch);
+$('save').onclick=async()=>{if(!check())return;$('save').disabled=true;say('Saving…');dirty=false;
+ try{const d=await call({method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({company:$('company').value.trim(),rules:cards().map(read)})});
+  matches(d);if(!dirty)say('Saved','ok')}catch(e){dirty=true;$('save').disabled=false;say('Not saved: '+why(e),'err')}};
+addEventListener('beforeunload',e=>{if(dirty)e.preventDefault()});
+call().then(d=>{$('company').value=d.company;d.rules.forEach(add);matches(d);$('form').hidden=false;say(d.rules.length?'All changes saved':'Add your first rule')}).catch(e=>say('Can’t open the rules: '+why(e),'err'));
+</script></body></html>

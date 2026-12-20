@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "service levels described",
+      "answer": "yes",
+      "clause": 1,
+      "quote": "A full-service level description of the ICT-Services supporting critical or important functions is included in Annex 2 hereto.",
+      "why": "The contract includes a full service level description for the critical or important ICT services in Annex 2."
+    },
+    {
+      "element": "updates and revisions",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "DBAG will regularly review the service level description and provide for updates or revisions, if required.",
+      "why": "The supplier commits to regularly reviewing the service level description and updating or revising it when needed."
+    }
+  ],
+  "instructions_in_clauses": false
+}

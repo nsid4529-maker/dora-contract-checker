@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "provider participates",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "Customer may, subject to mutually agreed terms, request Amplitude to participate in Customer's virtual security awareness programs or digital operational resilience training where appropriate.",
+      "why": "The customer can only request participation, and because it depends on terms still to be agreed and 'where appropriate', Amplitude is never actually committed to take part."
+    },
+    {
+      "element": "awareness / resilience training",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "request Amplitude to participate in Customer's virtual security awareness programs or digital operational resilience training where appropriate",
+      "why": "Both kinds of training are covered, but the clause sets no firm conditions for Amplitude to attend and limits it to virtual sessions 'where appropriate'."
+    }
+  ],
+  "instructions_in_clauses": false
+}

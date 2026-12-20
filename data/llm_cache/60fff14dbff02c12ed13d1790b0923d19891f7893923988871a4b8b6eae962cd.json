@@ -1,0 +1,33 @@
+{
+  "elements": [
+    {
+      "element": "access/recovery/return of data",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "Amplitude will provide reasonable assistance to access, recover and retrieve Customer Data",
+      "why": "The supplier commits only to reasonable assistance, not to return the data itself, and clause 1 suggests data recovery may carry fees."
+    },
+    {
+      "element": "on insolvency/resolution/discontinuation",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "In the event of a Amplitude insolvency, resolution in bankruptcy, or discontinuation of Amplitude's business",
+      "why": "The duty applies on insolvency, resolution or discontinuation of the supplier's business."
+    },
+    {
+      "element": "on termination",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "or any termination of the Agreement",
+      "why": "The duty also applies on any termination of the agreement."
+    },
+    {
+      "element": "easily accessible format",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "Only the heading mentions format; the clause text sets no commitment on the format of returned data."
+    }
+  ],
+  "instructions_in_clauses": false
+}

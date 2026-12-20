@@ -1,0 +1,33 @@
+{
+  "elements": [
+    {
+      "element": "transition period",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "Amplitude will provide reasonable assistance to access, recover and retrieve Customer Data in the orderly transition away from Amplitude Services.",
+      "why": "The clause mentions an orderly transition, but it sets no mandatory transition period."
+    },
+    {
+      "element": "services continue during transition",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause commits Amplitude to keep providing the services during a transition."
+    },
+    {
+      "element": "migration to new provider / in-house",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "Amplitude will provide reasonable assistance to access, recover and retrieve Customer Data in the orderly transition away from Amplitude Services.",
+      "why": "Only data retrieval assistance is promised, not support for migrating the service to another provider or in-house."
+    },
+    {
+      "element": "duration stated",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause states how long any transition period lasts."
+    }
+  ],
+  "instructions_in_clauses": false
+}

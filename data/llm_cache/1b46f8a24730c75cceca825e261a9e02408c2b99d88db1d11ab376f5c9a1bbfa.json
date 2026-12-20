@@ -1,0 +1,40 @@
+{
+  "elements": [
+    {
+      "element": "availability",
+      "answer": "yes",
+      "clause": 1,
+      "quote": "incident.io will take appropriate steps to maintain the availability, authenticity, integrity, and confidentiality of data processed under the Terms",
+      "why": "The supplier commits to maintaining the availability of data it processes."
+    },
+    {
+      "element": "authenticity",
+      "answer": "yes",
+      "clause": 1,
+      "quote": "incident.io will take appropriate steps to maintain the availability, authenticity, integrity, and confidentiality of data processed under the Terms",
+      "why": "The supplier commits to maintaining the authenticity of data it processes."
+    },
+    {
+      "element": "integrity",
+      "answer": "yes",
+      "clause": 1,
+      "quote": "incident.io will take appropriate steps to maintain the availability, authenticity, integrity, and confidentiality of data processed under the Terms",
+      "why": "The supplier commits to maintaining the integrity of data it processes."
+    },
+    {
+      "element": "confidentiality",
+      "answer": "yes",
+      "clause": 1,
+      "quote": "incident.io will take appropriate steps to maintain the availability, authenticity, integrity, and confidentiality of data processed under the Terms",
+      "why": "The supplier commits to maintaining the confidentiality of data it processes."
+    },
+    {
+      "element": "personal data",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "including as specified in the Data Processing Addendum",
+      "why": "Personal data protection is covered only by general reference to a Data Processing Addendum that is not provided here."
+    }
+  ],
+  "instructions_in_clauses": false
+}

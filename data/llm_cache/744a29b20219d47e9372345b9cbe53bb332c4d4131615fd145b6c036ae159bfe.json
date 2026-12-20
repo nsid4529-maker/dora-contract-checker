@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "provider participates",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "Recipient may request in writing from DBAG that DBAG's personnel involved in the provision of the ICT-Services shall take part in the Recipient's ICT security awareness programmes and digital operational resilience training",
+      "why": "DBAG staff take part only after incidents show a gap, only on request, DBAG can reject, and it is a paid service."
+    },
+    {
+      "element": "awareness / resilience training",
+      "answer": "partly",
+      "clause": 3,
+      "quote": "Participation in Recipient's or Recipient's Customer's trainings or programmes pursuant to Section 10 of the DORA Appendix",
+      "why": "The customer's awareness and resilience training is covered, but only as a chargeable service subject to the limits in sections 10.1 and 10.2."
+    }
+  ],
+  "instructions_in_clauses": false
+}

@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "termination right",
+      "answer": "partly",
+      "clause": 3,
+      "quote": "In the following circumstances, Customer may terminate the Agreement with respect to the Service by providing reasonable, advance written notice to Nasdaq",
+      "why": "The customer can terminate only in listed events, mostly after a 30-day cure period, and clause 8 makes all remaining term fees payable except on material breach."
+    },
+    {
+      "element": "notice period",
+      "answer": "partly",
+      "clause": 3,
+      "quote": "by providing reasonable, advance written notice to Nasdaq",
+      "why": "Notice must be reasonable and in advance, but no minimum notice period is stated."
+    }
+  ],
+  "instructions_in_clauses": false
+}

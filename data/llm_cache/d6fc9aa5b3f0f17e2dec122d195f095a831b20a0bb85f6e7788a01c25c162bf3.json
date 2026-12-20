@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "termination right",
+      "answer": "yes",
+      "clause": 3,
+      "quote": "Customer may terminate the Agreement with respect to Amplitude Services by providing written notice to Amplitude: a. where Amplitude is in material breach of its contractual obligations under the Agreement",
+      "why": "The customer gets an explicit right to terminate for uncured material breach, and clause 4 adds termination on regulator instruction."
+    },
+    {
+      "element": "notice period",
+      "answer": "partly",
+      "clause": 2,
+      "quote": "The periods for notice of termination specified in the Agreement shall remain unaffected.",
+      "why": "Notice periods are only referenced to the main Agreement, and the addendum sets no minimum notice period of its own."
+    }
+  ],
+  "instructions_in_clauses": false
+}

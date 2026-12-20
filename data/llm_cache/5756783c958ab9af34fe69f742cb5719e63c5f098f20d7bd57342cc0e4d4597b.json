@@ -1,0 +1,40 @@
+{
+  "elements": [
+    {
+      "element": "audit/inspection by the firm or its appointee",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "Customer (or an appointed independent third-party auditor on its behalf that has been approved by Incident.io) and the competent financial supervisory authorities may request to access, inspect, and audit incident.io's facilities, systems, and documentation",
+      "why": "The audit right is only a right to request, is limited to what is necessary for the Services, and the appointed auditor needs incident.io's approval."
+    },
+    {
+      "element": "by competent authority",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "the competent financial supervisory authorities may request to access, inspect, and audit incident.io's facilities, systems, and documentation",
+      "why": "Authorities may only request access, and only to the extent necessary for the Services, so the right is not unrestricted."
+    },
+    {
+      "element": "on-site access / copies",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "If Customer is required by applicable law to take copies of relevant documentation during an Audit, incident.io will provide such copies provided that it does not threaten the security or integrity of incident.io networks or systems or other customers' data or services.",
+      "why": "Copies are provided only when the law requires them and only if security concerns allow."
+    },
+    {
+      "element": "alternative assurance",
+      "answer": "yes",
+      "clause": 1,
+      "quote": "If an Audit would affect the rights of other incident.io customers, the parties will agree upon alternative assurance levels.",
+      "why": "The parties commit to agree on alternative assurance levels when other customers' rights are affected."
+    },
+    {
+      "element": "scope, procedures and frequency",
+      "answer": "partly",
+      "clause": 2,
+      "quote": "Customer will inform incident.io of the scope, duration (including start and end date) and procedure of an Audit at least one calendar month prior to the Audit.",
+      "why": "Scope and procedure are covered only as a notice duty on the customer, and frequency is not addressed."
+    }
+  ],
+  "instructions_in_clauses": false
+}

@@ -1,0 +1,33 @@
+{
+  "elements": [
+    {
+      "element": "transition period",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "Tailscale shall cooperate and provide all reasonable assistance to Customer (at Customer's expense) to smoothly transition from the Services",
+      "why": "A transition period exists, but assistance is at the customer's expense and the period is only a maximum, not a guaranteed adequate one."
+    },
+    {
+      "element": "services continue during transition",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "Tailscale will continue to provide the Services under the Agreement during the transition period while Customer continues to pay applicable Fees.",
+      "why": "The supplier commits to keep providing the services during the transition period while normal fees are paid."
+    },
+    {
+      "element": "migration to new provider / in-house",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "to smoothly transition from the Services, including transferring to Customer or its designee all Confidential Information, Personal Data, and related materials",
+      "why": "The supplier supports moving to the customer or a designee, but only at the customer's expense."
+    },
+    {
+      "element": "duration stated",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "for a transition period that will not exceed thirty (30) days after the effective date of termination or expiration",
+      "why": "A duration is stated only as a 30-day ceiling, not as a guaranteed minimum period."
+    }
+  ],
+  "instructions_in_clauses": false
+}

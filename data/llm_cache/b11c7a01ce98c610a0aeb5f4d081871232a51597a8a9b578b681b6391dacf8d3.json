@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "regions/countries of service and data",
+      "answer": "partly",
+      "clause": 2,
+      "quote": "The Service Locations are the location(s) provided by ICE at the request of Subscriber.",
+      "why": "Locations are not stated in the contract and are given only on request, with no specific mention of data processing or storage locations."
+    },
+    {
+      "element": "advance notice of location change",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause requires ICE to notify the customer in advance of changing service or data locations."
+    }
+  ],
+  "instructions_in_clauses": false
+}

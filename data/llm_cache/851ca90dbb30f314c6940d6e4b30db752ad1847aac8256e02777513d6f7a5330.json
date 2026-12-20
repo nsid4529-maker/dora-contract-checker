@@ -1,0 +1,33 @@
+{
+  "elements": [
+    {
+      "element": "access/recovery/return of data",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "transferring to Customer or its designee all Confidential Information, Personal Data, and related materials",
+      "why": "Tailscale commits to transfer the customer's personal data and other information to the customer or its designee."
+    },
+    {
+      "element": "on insolvency/resolution/discontinuation",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause covers data return if Tailscale becomes insolvent, enters resolution or discontinues its business."
+    },
+    {
+      "element": "on termination",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "In the event of termination or expiration of the Agreement",
+      "why": "The transfer and transition assistance obligation applies on termination or expiration of the Agreement."
+    },
+    {
+      "element": "easily accessible format",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause states that data will be returned in an easily accessible format."
+    }
+  ],
+  "instructions_in_clauses": false
+}

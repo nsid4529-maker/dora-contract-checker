@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "service levels described",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "Customer will be entitled to our standard warranties and services levels as described in the Agreement and our Documentation.",
+      "why": "The supplier commits to standard service levels, which are described by reference to the Agreement and Documentation."
+    },
+    {
+      "element": "updates and revisions",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause covers how service level descriptions are updated or revised; the mentioned updates concern status pages and bulletins, not service levels."
+    }
+  ],
+  "instructions_in_clauses": false
+}

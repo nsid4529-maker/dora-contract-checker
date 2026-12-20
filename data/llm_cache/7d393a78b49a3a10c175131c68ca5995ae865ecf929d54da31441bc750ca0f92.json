@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "quantitative targets",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause sets any precise quantitative or qualitative performance targets; clause 1 only refers to unspecified agreed service levels."
+    },
+    {
+      "element": "corrective action when missed",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "Clause 1 only requires notice of developments that may affect service levels and commits to no corrective action when levels are missed."
+    }
+  ],
+  "instructions_in_clauses": false
+}

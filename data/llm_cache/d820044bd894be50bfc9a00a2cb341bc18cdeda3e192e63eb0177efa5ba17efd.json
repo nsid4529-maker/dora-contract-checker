@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "regions/countries of service and data",
+      "answer": "partly",
+      "clause": 14,
+      "quote": "For EU Data Boundary Services, Microsoft will store and process Customer Data, Personal Data, and store Professional Services Data at rest within the European Union and the European Free Trade Association (EFTA) as set forth in the Product Terms.",
+      "why": "Storage regions are committed by Geo and EU Data Boundary services also fix processing locations, but for other services only storage at rest is located while processing and service provision may occur in any country where Microsoft or its subprocessors operate."
+    },
+    {
+      "element": "advance notice of location change",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause requires Microsoft to notify the customer in advance of changing the regions or countries where services are provided or data is processed or stored."
+    }
+  ],
+  "instructions_in_clauses": false
+}

@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "termination right",
+      "answer": "yes",
+      "clause": 3,
+      "quote": "the Recipient has the right to terminate the relevant ICT-Service or Agreement for cause",
+      "why": "The customer gets a termination right covering the breach, risk, weakness, supervisory and resolution cases."
+    },
+    {
+      "element": "notice period",
+      "answer": "yes",
+      "clause": 3,
+      "quote": "with a termination notice period of 30 calendar days to the end of a calendar month",
+      "why": "The clause sets a defined minimum notice period for the customer's termination."
+    }
+  ],
+  "instructions_in_clauses": false
+}

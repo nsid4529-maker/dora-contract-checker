@@ -1,0 +1,33 @@
+{
+  "elements": [
+    {
+      "element": "access/recovery/return of data",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "Tailscale shall cooperate and provide all reasonable assistance to Customer (at Customer's expense) to smoothly transition from the Services, including transferring to Customer or its designee all Confidential Information, Personal Data, and related materials",
+      "why": "Data transfer is committed, but only at the customer's expense and normally capped at a 30-day transition period."
+    },
+    {
+      "element": "on insolvency/resolution/discontinuation",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "The clause covers only termination or expiration, not insolvency, resolution or discontinuation of the supplier's business."
+    },
+    {
+      "element": "on termination",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "In the event of termination or expiration of the Agreement, the parties will work together in good faith to jointly prepare an exit transition plan.",
+      "why": "The exit and data transfer obligations apply on termination or expiration."
+    },
+    {
+      "element": "easily accessible format",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause specifies the format in which data will be returned."
+    }
+  ],
+  "instructions_in_clauses": false
+}

@@ -1,0 +1,26 @@
+{
+  "elements": [
+    {
+      "element": "cooperation obligation",
+      "answer": "partly",
+      "clause": 2,
+      "quote": "Taking into account the nature of the Service and the information available to Nasdaq, Nasdaq shall provide assistance as required to be provided by a service provider to a Financial Entity under DORA and fully cooperate with Customer Regulators (or persons appointed by any Customer Regulator).",
+      "why": "Nasdaq commits to fully cooperate, but the duty is qualified by the nature of the Service and the information available to Nasdaq."
+    },
+    {
+      "element": "competent/supervisory authorities",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "\"Regulator\" means a government, regulatory body, or competent authority with binding authority to regulate Customer's activities as a Financial Entity",
+      "why": "The cooperation duty in clause 2 runs to Customer Regulators, which are defined to include competent authorities."
+    },
+    {
+      "element": "resolution authorities",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "or resolution authority with respect to the Customer.",
+      "why": "Customer Regulators, whom Nasdaq must cooperate with under clause 2, are defined to include the Customer's resolution authority."
+    }
+  ],
+  "instructions_in_clauses": false
+}

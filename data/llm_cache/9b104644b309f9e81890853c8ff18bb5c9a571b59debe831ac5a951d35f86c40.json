@@ -1,0 +1,33 @@
+{
+  "elements": [
+    {
+      "element": "access/recovery/return of data",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "Customer may retrieve its Customer Data through Commvault's standard processes",
+      "why": "Data retrieval is allowed only during a paid extension period using standard processes, with no clear return or recovery duty on the supplier."
+    },
+    {
+      "element": "on insolvency/resolution/discontinuation",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "The clause does not address insolvency, resolution or discontinuation of the supplier's business."
+    },
+    {
+      "element": "on termination",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "In the event of termination or expiry of the SaaS Solution, Customer may elect to extend the SaaS Solution on a month-to-month basis for up to twelve (12) months from the date of termination by providing notice to Commvault.",
+      "why": "Data access on termination depends on the customer electing and paying for an extended service."
+    },
+    {
+      "element": "easily accessible format",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause specifies that data will be returned in an easily accessible format."
+    }
+  ],
+  "instructions_in_clauses": false
+}

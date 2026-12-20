@@ -1,0 +1,40 @@
+{
+  "elements": [
+    {
+      "element": "audit/inspection by the firm or its appointee",
+      "answer": "partly",
+      "clause": 5,
+      "quote": "Microsoft will provide Customer and Customer Auditors unrestricted rights of inspection and auditing related to the outsourcing arrangement(s)",
+      "why": "The right exists, but it is subject to proportionality and mutually agreed scheduling, and the customer pays Microsoft's audit costs at $4,000 per day (clause 7)."
+    },
+    {
+      "element": "by competent authority",
+      "answer": "yes",
+      "clause": 4,
+      "quote": "Microsoft will provide the Regulator with an unrestricted right to examine or audit the Online Services.",
+      "why": "Microsoft directly commits to an unrestricted regulator audit right, including access to premises."
+    },
+    {
+      "element": "on-site access / copies",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "A Customer Audit or audit by a Regulator may allow the Customer or Regulator to take copies of Microsoft's relevant documentation on-site where such documentation is critical to Microsoft's operations.",
+      "why": "On-site premises access is granted, but the right to take copies is only a non-committal \"may\"."
+    },
+    {
+      "element": "alternative assurance",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "Microsoft will use commercially reasonable efforts to provide an alternative, mutually agreed upon way to deliver a similar level of assurance regarding the topic of the audit request.",
+      "why": "Alternative assurance is offered only on a commercially reasonable efforts basis."
+    },
+    {
+      "element": "scope, procedures and frequency",
+      "answer": "partly",
+      "clause": 5,
+      "quote": "b. Customer Audit Scope. Customer has the right to access for itself, its regulated Affiliates, Customer Auditors or the Regulator all information necessary to enable compliance under relevant legal obligations",
+      "why": "Scope and procedures are described, but the frequency of audits is not specified."
+    }
+  ],
+  "instructions_in_clauses": false
+}

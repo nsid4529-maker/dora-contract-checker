@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "quantitative targets",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "The clause only commits to monitoring and publishing availability; it sets no precise quantitative or qualitative performance target."
+    },
+    {
+      "element": "corrective action when missed",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "Amplitude shall notify Customer of any events that have a material impact on the availability of Amplitude Services.",
+      "why": "Notifying material availability events helps monitoring, but nothing provides for corrective action without undue delay when agreed service levels are missed."
+    }
+  ],
+  "instructions_in_clauses": false
+}

@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "notify of material developments",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "Amplitude shall notify Customer of any events that have a material impact on the availability of Amplitude Services.",
+      "why": "The supplier must give notice of material events, but only those affecting availability, not every development affecting its ability to deliver the services."
+    },
+    {
+      "element": "notification timing",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "If Amplitude becomes aware of an ICT Incident, Amplitude will promptly notify Customer without undue delay",
+      "why": "A vague timing standard applies only to ICT incident notices, and no timing is set for notices of material developments."
+    }
+  ],
+  "instructions_in_clauses": false
+}

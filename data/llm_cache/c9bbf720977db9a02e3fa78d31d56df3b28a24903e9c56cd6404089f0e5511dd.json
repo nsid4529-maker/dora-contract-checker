@@ -1,0 +1,40 @@
+{
+  "elements": [
+    {
+      "element": "availability",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "ICE will implement appropriate ICT security requirements related to the availability, authenticity, integrity and confidentiality of Regulated Service Recipient Data, as specified in the confidentiality provisions in the Agreement",
+      "why": "ICE commits to availability controls, but their content is set only by the Agreement's confidentiality provisions, which may not cover availability."
+    },
+    {
+      "element": "authenticity",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "ICE will implement appropriate ICT security requirements related to the availability, authenticity, integrity and confidentiality of Regulated Service Recipient Data, as specified in the confidentiality provisions in the Agreement",
+      "why": "ICE commits to authenticity controls, but their content is set only by the Agreement's confidentiality provisions."
+    },
+    {
+      "element": "integrity",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "ICE will implement appropriate ICT security requirements related to the availability, authenticity, integrity and confidentiality of Regulated Service Recipient Data, as specified in the confidentiality provisions in the Agreement",
+      "why": "ICE commits to integrity controls, but their content is set only by the Agreement's confidentiality provisions."
+    },
+    {
+      "element": "confidentiality",
+      "answer": "yes",
+      "clause": 1,
+      "quote": "ICE will implement appropriate ICT security requirements related to the availability, authenticity, integrity and confidentiality of Regulated Service Recipient Data, as specified in the confidentiality provisions in the Agreement",
+      "why": "ICE commits to confidentiality security requirements, backed by the Agreement's confidentiality provisions."
+    },
+    {
+      "element": "personal data",
+      "answer": "yes",
+      "clause": 1,
+      "quote": "ICE will implement appropriate ICT security requirements related to the availability, authenticity, integrity and confidentiality of Regulated Service Recipient Data",
+      "why": "The protected data is defined in clause 0 to include Personal Data, so the security commitment covers personal data."
+    }
+  ],
+  "instructions_in_clauses": false
+}

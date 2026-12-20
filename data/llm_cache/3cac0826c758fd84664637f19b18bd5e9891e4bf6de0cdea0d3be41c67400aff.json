@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "regions/countries of service and data",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "The locations where Amplitude Services are provided, the Amplitude subprocessor functions and location of the ICT services are set forth at https://amplitude.com/subprocessor-list.",
+      "why": "Service locations are only given by reference to an external web page, and data processing and storage locations are not expressly covered."
+    },
+    {
+      "element": "advance notice of location change",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause requires the supplier to notify the customer in advance before changing locations."
+    }
+  ],
+  "instructions_in_clauses": false
+}

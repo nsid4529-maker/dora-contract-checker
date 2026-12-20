@@ -1,0 +1,26 @@
+{
+  "elements": [
+    {
+      "element": "cooperation obligation",
+      "answer": "partly",
+      "clause": 2,
+      "quote": "We shall fully cooperate as reasonably requested with you and/or your competent authorities, and any auditor appointed by you and/or your competent authorities in any audit permitted under the Agreement",
+      "why": "The supplier commits to cooperate, but only as reasonably requested and only for permitted audits."
+    },
+    {
+      "element": "competent/supervisory authorities",
+      "answer": "partly",
+      "clause": 2,
+      "quote": "We shall fully cooperate as reasonably requested with you and/or your competent authorities, and any auditor appointed by you and/or your competent authorities in any audit permitted under the Agreement",
+      "why": "Cooperation with competent authorities and their appointees is limited to audits and qualified by reasonableness."
+    },
+    {
+      "element": "resolution authorities",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause mentions cooperation with resolution authorities."
+    }
+  ],
+  "instructions_in_clauses": false
+}

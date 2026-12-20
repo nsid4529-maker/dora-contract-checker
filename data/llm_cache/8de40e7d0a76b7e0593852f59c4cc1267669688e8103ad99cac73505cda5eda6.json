@@ -1,0 +1,33 @@
+{
+  "elements": [
+    {
+      "element": "transition period",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "Customer may elect to extend the Online Services on a month-to-month basis for up to twelve months",
+      "why": "After any termination or expiry, the customer has the right to extend the services for a transition period."
+    },
+    {
+      "element": "services continue during transition",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "During such period, Microsoft will continue to provide, and Customer will continue to receive and pay for, the Online Services pursuant to the terms and conditions of the Agreement.",
+      "why": "Microsoft commits to keep providing the services on existing terms during the extension."
+    },
+    {
+      "element": "migration to new provider / in-house",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "Customer may request that Microsoft provide assistance in such transition through Microsoft's Professional Services organization at the then-current rates for such services.",
+      "why": "Migration help exists only on request and at extra cost, and data retrieval is at the customer's expense."
+    },
+    {
+      "element": "duration stated",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "for up to twelve months, or longer if expressly required by a Regulator in writing that Microsoft continue to provide the Online Services, from the date of termination",
+      "why": "The clause sets a duration of up to twelve months, extendable if a regulator requires it."
+    }
+  ],
+  "instructions_in_clauses": false
+}

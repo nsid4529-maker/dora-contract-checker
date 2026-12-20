@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "termination right",
+      "answer": "yes",
+      "clause": 3,
+      "quote": "the Customer may terminate this Addendum for cause, in whole or in part, without limitation, if:",
+      "why": "The customer gets an explicit right to terminate for cause on grounds that match DORA, including a supervisory authority's instruction."
+    },
+    {
+      "element": "notice period",
+      "answer": "yes",
+      "clause": 1,
+      "quote": "This Addendum may be terminated by each party upon giving 30 days prior written notice to the end of a calendar year.",
+      "why": "The clause sets a minimum notice period of 30 days' written notice for ordinary termination."
+    }
+  ],
+  "instructions_in_clauses": false
+}

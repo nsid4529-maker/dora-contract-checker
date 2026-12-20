@@ -1,0 +1,33 @@
+{
+  "elements": [
+    {
+      "element": "transition period",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "Customer may elect to extend the SaaS Solution on a month-to-month basis for up to twelve (12) months from the date of termination by providing notice to Commvault.",
+      "why": "A post-termination extension exists, but only as a customer-elected, paid option covering the SaaS Solution alone."
+    },
+    {
+      "element": "services continue during transition",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "During such period, Commvault will continue to provide, and Customer will continue to pay for, the SaaS Solution pursuant to the Terms at the then-current pricing",
+      "why": "Continuation is committed only for the SaaS Solution, at then-current pricing, and not for other services after termination."
+    },
+    {
+      "element": "migration to new provider / in-house",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "allows the Customer to migrate to another provider and/or solution. Any additional offboarding services will be subject to Commvault's then- current terms and rates.",
+      "why": "Migration is supported only during the Term, and any offboarding help is extra and paid."
+    },
+    {
+      "element": "duration stated",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "for up to twelve (12) months from the date of termination",
+      "why": "The clause states a maximum transition duration of twelve months."
+    }
+  ],
+  "instructions_in_clauses": false
+}

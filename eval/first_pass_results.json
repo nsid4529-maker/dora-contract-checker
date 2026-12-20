@@ -1,0 +1,4686 @@
+[
+  {
+    "vendor": "microsoft",
+    "req": "2a",
+    "status": "partial",
+    "confidence": 0.45,
+    "reason": "Found 1/2: subcontracting permitted + conditions. Missing: description of services. Check: relies on a referenced document not in the reviewed pack ('In accordance with the DPA').",
+    "evidence": [
+      {
+        "quote": "Microsoft will notify Customer of changes to subcontracting arrangements, to the extent such changes could materially impact Microsoft's ability to deliver Critical or Important Online Services in conformance with applicable service level agreements.",
+        "location": "§6.6 \"Important Providers\" p.3",
+        "doc": "microsoft__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "subcontracting permitted + conditions"
+    ],
+    "missing": [
+      "description of services"
+    ],
+    "weakened": [],
+    "notes": [
+      "relies on a referenced document not in the reviewed pack ('In accordance with the DPA')"
+    ],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.45)"
+    ]
+  },
+  {
+    "vendor": "microsoft",
+    "req": "2b",
+    "status": "partial",
+    "confidence": 0.55,
+    "reason": "Found 1/2: regions/countries of service and data. Missing: advance notice of location change.",
+    "evidence": [
+      {
+        "quote": "6.3 Important Provider Data Policy, Location, and Important Provider Failure. Microsoft's commitments in Section 2.e of the FSA will apply to Important Providers, to the extent Microsoft engages such Important Providers to process, transfer, or store Customer Data subject to DORA.",
+        "location": "§6.3 \"Important Providers\" p.2",
+        "doc": "microsoft__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "regions/countries of service and data"
+    ],
+    "missing": [
+      "advance notice of location change"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.55)"
+    ]
+  },
+  {
+    "vendor": "microsoft",
+    "req": "2c",
+    "status": "met",
+    "confidence": 0.6,
+    "reason": "Found 5/5: availability, authenticity, integrity, confidentiality, personal data.",
+    "evidence": [
+      {
+        "quote": "\"Information and Communication Technology (ICT) Incident\" means a single event or a series of linked events impacting Customer's use of a Critical or Important Online Service and unplanned by Customer that compromises the security of Customer's network and information systems, and has an adverse impact on the availability, authenticity, integrity, or confidentiality of data, or on the services provided by Customer.",
+        "location": "§1.1 \"Defined Terms\" p.1",
+        "doc": "microsoft__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "(iii) The integrity and confidentiality of Customer Data are protected in compliance with the terms and conditions in the DPA and this Amendment;",
+        "location": "§4 \"Unrestricted Rights of Audit by Customer\" p.3",
+        "doc": "microsoft__fs_amendment",
+        "verified": true
+      }
+    ],
+    "found": [
+      "availability",
+      "authenticity",
+      "integrity",
+      "confidentiality",
+      "personal data"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.60)"
+    ]
+  },
+  {
+    "vendor": "microsoft",
+    "req": "2d",
+    "status": "met",
+    "confidence": 0.6,
+    "reason": "Found 4/4: access/recovery/return of data, on insolvency/resolution/discontinuation, on termination, easily accessible format.",
+    "evidence": [
+      {
+        "quote": "Customer may request migration or transition assistance and support in retrieval of its Customer Data from Microsoft's Professional Services organization at any time during the extended service period described in Sections 7(b) and 7(c).",
+        "location": "§D \"Business Continuity of Online Services\" p.6",
+        "doc": "microsoft__fs_amendment",
+        "verified": true
+      },
+      {
+        "quote": "In the event of the insolvency, reorganization, liquidation or some other action impacting Customer, as provided by applicable law or regulation for the financial industry (e.g., \"too big to fail\", \"recovery and resolution\", \"special administration\", and similar regulations and actions), and to the extent required to maintain continuity of Microsoft's provision of the Online Services purchased by Customer under the Agreement, and if required, Microsoft will consent to Customer assigning,",
+        "location": "§1 \"Business Continuity of Online Services\" p.5",
+        "doc": "microsoft__fs_amendment",
+        "verified": true
+      }
+    ],
+    "found": [
+      "access/recovery/return of data",
+      "on insolvency/resolution/discontinuation",
+      "on termination",
+      "easily accessible format"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.60)"
+    ]
+  },
+  {
+    "vendor": "microsoft",
+    "req": "2e",
+    "status": "met",
+    "confidence": 0.6,
+    "reason": "Found 2/2: service levels described, updates and revisions. Check: relies on a referenced document not in the reviewed pack ('In accordance with the DPA').",
+    "evidence": [
+      {
+        "quote": "Microsoft will notify Customer of changes to subcontracting arrangements, to the extent such changes could materially impact Microsoft's ability to deliver Critical or Important Online Services in conformance with applicable service level agreements.",
+        "location": "§6.6 \"Important Providers\" p.3",
+        "doc": "microsoft__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "service levels described",
+      "updates and revisions"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [
+      "relies on a referenced document not in the reviewed pack ('In accordance with the DPA')"
+    ],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.60)"
+    ]
+  },
+  {
+    "vendor": "microsoft",
+    "req": "2f",
+    "status": "partial",
+    "confidence": 0.55,
+    "reason": "Found 1/2: assistance with ICT incidents. Missing: cost basis stated.",
+    "evidence": [
+      {
+        "quote": "1.1 The following definitions apply in addition to those in the FSA: \"Critical or Important Online Services\" means, pursuant to DORA Article 28(3), Microsoft's Online Services, as described in the applicable Product documentation, configured by the Customer to be capable of supporting Customer's critical or important functions.",
+        "location": "§1.1 \"Defined Terms\" p.1",
+        "doc": "microsoft__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "assistance with ICT incidents"
+    ],
+    "missing": [
+      "cost basis stated"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.55)"
+    ]
+  },
+  {
+    "vendor": "microsoft",
+    "req": "2g",
+    "status": "met",
+    "confidence": 0.6,
+    "reason": "Found 3/3: cooperation obligation, competent/supervisory authorities, resolution authorities.",
+    "evidence": [
+      {
+        "quote": "Microsoft agrees to cooperate with Regulators, where appropriate and necessary for the purposes of the Regulator's supervisory activities, including where Customer licenses the Online Services directly from Microsoft or where Customer licenses a third-party solution that leverages Online Services.",
+        "location": "§3 \"Unrestricted Rights of Examination or Audit by Regulator\" p.2",
+        "doc": "microsoft__fs_amendment",
+        "verified": true
+      },
+      {
+        "quote": "Microsoft acknowledges that Customer may be required by its Regulator or national resolution authority to ensure that it is able to continue to carry on its business in the event of (1) regulatory or other legal action impacting Customer or one of its Affiliates;",
+        "location": "§7 \"Business Continuity of Online Services\" p.5",
+        "doc": "microsoft__fs_amendment",
+        "verified": true
+      }
+    ],
+    "found": [
+      "cooperation obligation",
+      "competent/supervisory authorities",
+      "resolution authorities"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.60)"
+    ]
+  },
+  {
+    "vendor": "microsoft",
+    "req": "2h",
+    "status": "met",
+    "confidence": 0.6,
+    "reason": "Found 2/2: termination right, notice period. Check: relies on a referenced document not in the reviewed pack ('In accordance with the DPA').",
+    "evidence": [
+      {
+        "quote": "In parallel with customer's rights under the DPA, if Customer does not approve of such changes, then Customer may terminate any subscription for the affected Critical or Important Online Service without penalty or termination fee by providing, before the end of the applicable notice period, written notice of termination. After termination, Microsoft",
+        "location": "§6.6 \"Important Providers\" p.3",
+        "doc": "microsoft__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "termination right",
+      "notice period"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [
+      "relies on a referenced document not in the reviewed pack ('In accordance with the DPA')"
+    ],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.60)"
+    ]
+  },
+  {
+    "vendor": "microsoft",
+    "req": "2i",
+    "status": "met",
+    "confidence": 0.7,
+    "reason": "Found 2/2: provider participates, awareness / resilience training.",
+    "evidence": [
+      {
+        "quote": "Participation in Customer Trainings. Solely to the extent required of Customer and Microsoft under DORA, Microsoft will participate and fully cooperate in Customer threat- led penetration testing (TLPT), in respect of Critical or Important Online Services in accordance with the Regulatory Technical Standards issued under Article 26(11) of DORA, as set forth in the FSA and Microsoft's published documentation.",
+        "location": "§2.1 \"Enabling Customer Compliance\" p.1",
+        "doc": "microsoft__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "provider participates",
+      "awareness / resilience training"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "microsoft",
+    "req": "3a",
+    "status": "not found",
+    "confidence": 0.55,
+    "reason": "On-topic clauses exist but none contains the required elements.",
+    "evidence": [
+      {
+        "quote": "In addition to Microsoft's commitments regarding Security Incident notification, Microsoft will notify Customer if Microsoft becomes aware of a development that Microsoft determines may have a material impact on Microsoft's ability to provide the Critical or Important Online Services in conformance with applicable service level agreements.",
+        "location": "§5.1 \"ICT Incident\" p.2",
+        "doc": "microsoft__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [],
+    "missing": [
+      "quantitative targets",
+      "corrective action when missed"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.55)"
+    ]
+  },
+  {
+    "vendor": "microsoft",
+    "req": "3b",
+    "status": "met",
+    "confidence": 0.6,
+    "reason": "Found 2/2: notify of material developments, notification timing. Check: relies on a referenced document not in the reviewed pack ('In accordance with the DPA').",
+    "evidence": [
+      {
+        "quote": "6.6 Material Changes to Subcontracting Arrangements. In accordance with the DPA, Microsoft will notify Customer at least 6 months in advance of providing a new Important Provider with access to Customer Data and will notify Customer at least 30 days in advance of providing a new Important Provider with access to Personal Data.",
+        "location": "§6.6 \"Important Providers\" p.3",
+        "doc": "microsoft__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "notify of material developments",
+      "notification timing"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [
+      "relies on a referenced document not in the reviewed pack ('In accordance with the DPA')"
+    ],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.60)"
+    ]
+  },
+  {
+    "vendor": "microsoft",
+    "req": "3c",
+    "status": "partial",
+    "confidence": 0.6,
+    "reason": "Found 2/3: business contingency plans, plans are tested. Missing: ICT security measures.",
+    "evidence": [
+      {
+        "quote": "6.4 Important Provider Business Continuity. Microsoft will require that Important Providers implement and test business continuity plans.",
+        "location": "§6.4 \"Important Providers\" p.2",
+        "doc": "microsoft__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "business contingency plans",
+      "plans are tested"
+    ],
+    "missing": [
+      "ICT security measures"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.60)"
+    ]
+  },
+  {
+    "vendor": "microsoft",
+    "req": "3d",
+    "status": "met",
+    "confidence": 0.7,
+    "reason": "Found 2/2: participate / cooperate, TLPT named.",
+    "evidence": [
+      {
+        "quote": "2.1 Customer Penetration Testing; Participation in Customer Trainings. Solely to the extent required of Customer and Microsoft under DORA, Microsoft will participate and fully cooperate in Customer threat- led penetration testing (TLPT), in respect of Critical or Important Online Services in accordance with the Regulatory Technical Standards issued under Article 26(11) of DORA, as set forth in the FSA and Microsoft's published documentation.",
+        "location": "§2.1 \"Enabling Customer Compliance\" p.1",
+        "doc": "microsoft__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "participate / cooperate",
+      "TLPT named"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "microsoft",
+    "req": "3e",
+    "status": "met",
+    "confidence": 0.6,
+    "reason": "Found 5/5: audit/inspection by the firm or its appointee, by competent authority, on-site access / copies, alternative assurance, scope, procedures and frequency.",
+    "evidence": [
+      {
+        "quote": "3.1 Copies and Alternative Assurances. A Customer Audit or audit by a Regulator may allow the Customer or Regulator to take copies of Microsoft's relevant documentation on-site where such documentation is critical to Microsoft's operations.",
+        "location": "§3.1 \"Unrestricted Rights of Audit by Customer\" p.2",
+        "doc": "microsoft__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "This includes providing full access to all relevant business premises (e.g., head offices and operation centers), including the full range of relevant devices, systems, networks, information and data used for providing the outsourced function, including related financial information, personnel and Microsoft's external auditors.",
+        "location": "§4 \"Unrestricted Rights of Audit by Customer\" p.3",
+        "doc": "microsoft__fs_amendment",
+        "verified": true
+      }
+    ],
+    "found": [
+      "audit/inspection by the firm or its appointee",
+      "by competent authority",
+      "on-site access / copies",
+      "alternative assurance",
+      "scope, procedures and frequency"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.60)"
+    ]
+  },
+  {
+    "vendor": "microsoft",
+    "req": "3f",
+    "status": "partial",
+    "confidence": 0.53,
+    "reason": "Found 3/4: transition period, migration to new provider / in-house, duration stated. Missing: services continue during transition. Check: transition is chargeable ('at Customer's expense').",
+    "evidence": [
+      {
+        "quote": "Customer may request migration or transition assistance and support in retrieval of its Customer Data from Microsoft's Professional Services organization at any time during the extended service period described in Sections 7(b) and 7(c).",
+        "location": "§D \"Business Continuity of Online Services\" p.6",
+        "doc": "microsoft__fs_amendment",
+        "verified": true
+      }
+    ],
+    "found": [
+      "transition period",
+      "migration to new provider / in-house",
+      "duration stated"
+    ],
+    "missing": [
+      "services continue during transition"
+    ],
+    "weakened": [],
+    "notes": [
+      "transition is chargeable ('at Customer's expense')"
+    ],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.53)"
+    ]
+  },
+  {
+    "vendor": "nasdaq",
+    "req": "2a",
+    "status": "met",
+    "confidence": 0.6,
+    "reason": "Found 2/2: description of services, subcontracting permitted + conditions.",
+    "evidence": [
+      {
+        "quote": "Description of all functions and ICT services - Art 30.2.(a). All functions and services are described and set forth in the applicable Agreement, Service Level Addendum and other relevant schedules to the Agreement.",
+        "location": "§1 \"Nasdaq FinTech SaaS\"",
+        "doc": "nasdaq__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "on the Customer's reasonable written request, provide the Customer with such information regarding Subcontractors and any relevant Subcontracting chain, Nasdaq's contractual arrangements with Subcontractors and on relevant performance indicators as the Customer may reasonably require for the purposes of the Customer's compliance with DORA, in each case to the extent permitted considering any obligations of confidentiality to which Nasdaq is subject;",
+        "location": "§1 \"Nasdaq FinTech SaaS\"",
+        "doc": "nasdaq__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "description of services",
+      "subcontracting permitted + conditions"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.60)"
+    ]
+  },
+  {
+    "vendor": "nasdaq",
+    "req": "2b",
+    "status": "partial",
+    "confidence": 0.55,
+    "reason": "Found 1/2: regions/countries of service and data. Missing: advance notice of location change.",
+    "evidence": [
+      {
+        "quote": "assess all risks, including ICT risks, regarding the location of the Subcontractor, the Subcontractor's parent company and the location(s) where the Subcontracted services are provided from.",
+        "location": "§1 \"Nasdaq FinTech SaaS\"",
+        "doc": "nasdaq__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "regions/countries of service and data"
+    ],
+    "missing": [
+      "advance notice of location change"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.55)"
+    ]
+  },
+  {
+    "vendor": "nasdaq",
+    "req": "2c",
+    "status": "met",
+    "confidence": 0.7,
+    "reason": "Found 5/5: availability, authenticity, integrity, confidentiality, personal data.",
+    "evidence": [
+      {
+        "quote": "Availability, Authenticity, Integrity, and Confidentiality of Customer Data - Art 30.2.(c). Nasdaq shall, in relation to Customer Data, implement a written information security program which conforms with internationally recognised information security standards and that addresses authenticity and integrity of such Customer Data.",
+        "location": "§3 \"Nasdaq FinTech SaaS\"",
+        "doc": "nasdaq__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "availability",
+      "authenticity",
+      "integrity",
+      "confidentiality",
+      "personal data"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "nasdaq",
+    "req": "2d",
+    "status": "partial",
+    "confidence": 0.45,
+    "reason": "Found 2/4: access/recovery/return of data, on termination. Missing: on insolvency/resolution/discontinuation, easily accessible format. Check: relies on a referenced document not in the reviewed pack ('pursuant to the terms').",
+    "evidence": [
+      {
+        "quote": "In addition, during such period: (i) Customer will be able to retrieve Customer Data within Nasdaq's control from the Service;",
+        "location": "§7 \"Nasdaq FinTech SaaS\"",
+        "doc": "nasdaq__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "access/recovery/return of data",
+      "on termination"
+    ],
+    "missing": [
+      "on insolvency/resolution/discontinuation",
+      "easily accessible format"
+    ],
+    "weakened": [],
+    "notes": [
+      "relies on a referenced document not in the reviewed pack ('pursuant to the terms')"
+    ],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.45)"
+    ]
+  },
+  {
+    "vendor": "nasdaq",
+    "req": "2e",
+    "status": "met",
+    "confidence": 0.7,
+    "reason": "Found 2/2: service levels described, updates and revisions.",
+    "evidence": [
+      {
+        "quote": "\"Service Level Addendum\" means the addendum comprising a part of the Agreement that sets out the relevant service levels for a Service, as may be amended by the parties from time to time.",
+        "location": "§B \"Nasdaq FinTech SaaS\"",
+        "doc": "nasdaq__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "service levels described",
+      "updates and revisions"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "nasdaq",
+    "req": "2f",
+    "status": "partial",
+    "confidence": 0.7,
+    "reason": "Found 2/2: assistance with ICT incidents, cost basis stated. Weakened: cost not fixed in advance ('reimburse').",
+    "evidence": [
+      {
+        "quote": "In the event Customer requests assistance in connection with exercising any of its rights set out below from Nasdaq in addition to any assistance included in the general provision of the Service, Nasdaq shall be entitled to reimbursement for the reasonable costs and fees, including third party costs, incurred as a result of such assistance.",
+        "location": "§E \"Costs, Fees on Termination\"",
+        "doc": "nasdaq__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "assistance with ICT incidents",
+      "cost basis stated"
+    ],
+    "missing": [],
+    "weakened": [
+      "cost not fixed in advance ('reimburse')"
+    ],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial"
+    ]
+  },
+  {
+    "vendor": "nasdaq",
+    "req": "2g",
+    "status": "met",
+    "confidence": 0.6,
+    "reason": "Found 3/3: cooperation obligation, competent/supervisory authorities, resolution authorities.",
+    "evidence": [
+      {
+        "quote": "\"Regulator\" means a government, regulatory body, or competent authority with binding authority to regulate Customer's activities as a Financial Entity, or resolution authority with respect to the Customer.",
+        "location": "§B \"Nasdaq FinTech SaaS\"",
+        "doc": "nasdaq__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "Cooperation - Art 30.2 (g). Taking into account the nature of the Service and the information available to Nasdaq, Nasdaq shall provide assistance as required to be provided by a service provider to a Financial Entity under DORA and fully cooperate with Customer Regulators (or persons appointed by any Customer Regulator).",
+        "location": "§7 \"Nasdaq FinTech SaaS\"",
+        "doc": "nasdaq__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "cooperation obligation",
+      "competent/supervisory authorities",
+      "resolution authorities"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.60)"
+    ]
+  },
+  {
+    "vendor": "nasdaq",
+    "req": "2h",
+    "status": "met",
+    "confidence": 0.7,
+    "reason": "Found 2/2: termination right, notice period.",
+    "evidence": [
+      {
+        "quote": "Nasdaq's Subcontracting would lead to a material increase in risk for Customer) and requests modifications, and Nasdaq fails to implement such modifications or provide Customers with information regarding an acceptable alternative within ninety (90) days of Nasdaq's receipt of Customer's notice of objection, Customer may terminate the Service with respect to which the new Subcontractor is engaged or the material changes relates by providing reasonable, advance written notice to Nasdaq.",
+        "location": "§1 \"Nasdaq FinTech SaaS\"",
+        "doc": "nasdaq__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "termination right",
+      "notice period"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "nasdaq",
+    "req": "2i",
+    "status": "partial",
+    "confidence": 0.45,
+    "reason": "Found 1/2: awareness / resilience training. Missing: provider participates. Check: participation carries fees ('reimburse').",
+    "evidence": [
+      {
+        "quote": "c) Training;",
+        "location": "§E \"Costs, Fees on Termination\"",
+        "doc": "nasdaq__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "awareness / resilience training"
+    ],
+    "missing": [
+      "provider participates"
+    ],
+    "weakened": [],
+    "notes": [
+      "participation carries fees ('reimburse')"
+    ],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.45)"
+    ]
+  },
+  {
+    "vendor": "nasdaq",
+    "req": "3a",
+    "status": "partial",
+    "confidence": 0.45,
+    "reason": "Found 1/2: quantitative targets. Missing: corrective action when missed. Check: relies on a referenced document not in the reviewed pack ('pursuant to the terms').",
+    "evidence": [
+      {
+        "quote": "Service Level Agreement - Art 30.3 (a). The full Service Levels applicable to the Service include qualitative and quantitative performance targets within the agreed Service Levels, as set out in the Service Level Addendum along with updates and revisions thereof.",
+        "location": "§2 \"Nasdaq FinTech SaaS\"",
+        "doc": "nasdaq__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "quantitative targets"
+    ],
+    "missing": [
+      "corrective action when missed"
+    ],
+    "weakened": [],
+    "notes": [
+      "relies on a referenced document not in the reviewed pack ('pursuant to the terms')"
+    ],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.45)"
+    ]
+  },
+  {
+    "vendor": "nasdaq",
+    "req": "3b",
+    "status": "met",
+    "confidence": 0.7,
+    "reason": "Found 2/2: notify of material developments, notification timing.",
+    "evidence": [
+      {
+        "quote": "where the Customer provides Nasdaq with written notification of circumstances identified through the Customer's monitoring of ICT third-party risk that are deemed capable of altering the performance of the Service, including material changes that affect the arrangement or the situation of Nasdaq, and where Nasdaq fails to take reasonable steps to remediate such circumstances within thirty (30) days of Nasdaq's receipt of written notice from Customer specifying such circumstances in",
+        "location": "§8 \"Nasdaq FinTech SaaS\"",
+        "doc": "nasdaq__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "notify of material developments",
+      "notification timing"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "nasdaq",
+    "req": "3c",
+    "status": "met",
+    "confidence": 0.7,
+    "reason": "Found 3/3: business contingency plans, plans are tested, ICT security measures.",
+    "evidence": [
+      {
+        "quote": "Business Contingency Plan - Art 30.3 (c). Nasdaq shall maintain business continuity and disaster recovery plans intended to restore normal operations and the proper provision of the Service in the event of an emergency, subject to applicable law or regulation.",
+        "location": "§4 \"Nasdaq FinTech SaaS\"",
+        "doc": "nasdaq__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "business contingency plans",
+      "plans are tested",
+      "ICT security measures"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "nasdaq",
+    "req": "3d",
+    "status": "partial",
+    "confidence": 0.55,
+    "reason": "Found 1/2: TLPT named. Missing: participate / cooperate.",
+    "evidence": [
+      {
+        "quote": "\"Third Party Tester\" shall mean a third party tester conducting a TLPT as further set out herein.",
+        "location": "§B \"Nasdaq FinTech SaaS\"",
+        "doc": "nasdaq__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "TLPT named"
+    ],
+    "missing": [
+      "participate / cooperate"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.55)"
+    ]
+  },
+  {
+    "vendor": "nasdaq",
+    "req": "3e",
+    "status": "partial",
+    "confidence": 0.7,
+    "reason": "Found 5/5: audit/inspection by the firm or its appointee, by competent authority, on-site access / copies, alternative assurance, scope, procedures and frequency. Weakened: audit frequency capped ('once in any 12').",
+    "evidence": [
+      {
+        "quote": "the Requester will, before a planned onsite visit, provide notice to Nasdaq in a reasonable time period, (taking into account the nature and scope of the requested exercise of its Right of Access and Audit), which shall not be shorter than ninety (90) days, of the onsite visit to a relevant business premise, unless an early prior notification has not been possible due to an emergency or crisis situation or",
+        "location": "§6 \"Nasdaq FinTech SaaS\"",
+        "doc": "nasdaq__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "Customer Audit. Nasdaq uses independent external auditors to audit and test the Services, which result in the production by those auditors of certifications and audit reports, including the Certifications and Reports (collectively, such externally-prepared certifications and reports, and any summaries of them produced by Nasdaq, being the \"External Reports\").",
+        "location": "§6 \"Nasdaq FinTech SaaS\"",
+        "doc": "nasdaq__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "audit/inspection by the firm or its appointee",
+      "by competent authority",
+      "on-site access / copies",
+      "alternative assurance",
+      "scope, procedures and frequency"
+    ],
+    "missing": [],
+    "weakened": [
+      "audit frequency capped ('once in any 12')"
+    ],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial"
+    ]
+  },
+  {
+    "vendor": "nasdaq",
+    "req": "3f",
+    "status": "partial",
+    "confidence": 0.42,
+    "reason": "Found 3/4: transition period, services continue during transition, duration stated. Missing: migration to new provider / in-house. Weakened: transition is not committed ('mutually agree'). Check: transition is chargeable ('statement of work'); relies on a referenced document not in the reviewed pack ('pursuant to the terms').",
+    "evidence": [
+      {
+        "quote": "Transition Period.",
+        "location": "§7 \"Nasdaq FinTech SaaS\"",
+        "doc": "nasdaq__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "transition period",
+      "services continue during transition",
+      "duration stated"
+    ],
+    "missing": [
+      "migration to new provider / in-house"
+    ],
+    "weakened": [
+      "transition is not committed ('mutually agree')"
+    ],
+    "notes": [
+      "transition is chargeable ('statement of work')",
+      "relies on a referenced document not in the reviewed pack ('pursuant to the terms')"
+    ],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.42)"
+    ]
+  },
+  {
+    "vendor": "ice",
+    "req": "2a",
+    "status": "not found",
+    "confidence": 0.85,
+    "reason": "No clause on this topic in the documents reviewed.",
+    "evidence": [],
+    "found": [],
+    "missing": [
+      "description of services",
+      "subcontracting permitted + conditions"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "ice",
+    "req": "2b",
+    "status": "partial",
+    "confidence": 0.55,
+    "reason": "Found 1/2: regions/countries of service and data. Missing: advance notice of location change.",
+    "evidence": [
+      {
+        "quote": "\"Service Locations\" are specified in Section 2.8;",
+        "location": "§1.2 \"INTERPRETATION\" p.2",
+        "doc": "ice__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "regions/countries of service and data"
+    ],
+    "missing": [
+      "advance notice of location change"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.55)"
+    ]
+  },
+  {
+    "vendor": "ice",
+    "req": "2c",
+    "status": "met",
+    "confidence": 0.6,
+    "reason": "Found 5/5: availability, authenticity, integrity, confidentiality, personal data.",
+    "evidence": [
+      {
+        "quote": "2.9 ICE will implement appropriate ICT security requirements related to the availability, authenticity, integrity and confidentiality of Regulated Service Recipient Data, as specified in the confidentiality provisions in the Agreement and the Additional Terms, if applicable.",
+        "location": "§2.9 \"Security\" p.3",
+        "doc": "ice__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "and \"SOC Report\" means a report describing the system and operational controls relevant to security, availability and confidentiality for certain ICE systems and including an independent third-party service auditor's report detailing tests and results for such controls.",
+        "location": "§1.2 \"INTERPRETATION\" p.2",
+        "doc": "ice__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "availability",
+      "authenticity",
+      "integrity",
+      "confidentiality",
+      "personal data"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.60)"
+    ]
+  },
+  {
+    "vendor": "ice",
+    "req": "2d",
+    "status": "not found",
+    "confidence": 0.85,
+    "reason": "No clause on this topic in the documents reviewed.",
+    "evidence": [],
+    "found": [],
+    "missing": [
+      "access/recovery/return of data",
+      "on insolvency/resolution/discontinuation",
+      "on termination",
+      "easily accessible format"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "ice",
+    "req": "2e",
+    "status": "met",
+    "confidence": 0.7,
+    "reason": "Found 2/2: service levels described, updates and revisions.",
+    "evidence": [
+      {
+        "quote": "\"Service Levels\" are specified in Section 2.7;",
+        "location": "§1.2 \"INTERPRETATION\" p.2",
+        "doc": "ice__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "service levels described",
+      "updates and revisions"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "ice",
+    "req": "2f",
+    "status": "partial",
+    "confidence": 0.55,
+    "reason": "Found 1/2: assistance with ICT incidents. Missing: cost basis stated.",
+    "evidence": [
+      {
+        "quote": "2.10 ICE will provide reasonable assistance to Subscriber or the relevant Regulated Service Recipient (beyond information already made available by ICE at its discretion, including information in the applicable SOC Report) in addressing any ICT incident which occurs in relation to the ICT Services provided by ICE (\"ICE ICT Incident\") that has a material adverse impact on the availability, authenticity, integrity or confidentiality of Regulated Service Recipient Data, or on",
+        "location": "§2.10 \"Security\" p.3",
+        "doc": "ice__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "assistance with ICT incidents"
+    ],
+    "missing": [
+      "cost basis stated"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.55)"
+    ]
+  },
+  {
+    "vendor": "ice",
+    "req": "2g",
+    "status": "met",
+    "confidence": 0.6,
+    "reason": "Found 3/3: cooperation obligation, competent/supervisory authorities, resolution authorities.",
+    "evidence": [
+      {
+        "quote": "\"Regulator\" means any public authority in the European Economic Area (EEA) that regulates a Regulated Service Recipient's financial services activities, including any resolution authority;",
+        "location": "§1.2 \"INTERPRETATION\" p.2",
+        "doc": "ice__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "2.14 In the event that a Regulated Service Recipient becomes subject to any type of enquiry or intervention by the Regulated Service Recipient's Regulators, ICE shall, taking into account the nature of the ICT Services provided, fully cooperate with the Regulated Service Recipient's Regulators in connection with the provision of ICT Services to the Regulated Service Recipient, including persons appointed by the Regulated Service Recipient's Regulators.",
+        "location": "§2.14 \"Cooperation\" p.4",
+        "doc": "ice__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "cooperation obligation",
+      "competent/supervisory authorities",
+      "resolution authorities"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.60)"
+    ]
+  },
+  {
+    "vendor": "ice",
+    "req": "2h",
+    "status": "partial",
+    "confidence": 0.45,
+    "reason": "Found 1/2: termination right. Missing: notice period. Check: relies on a referenced document not in the reviewed pack ('set out in the Agreement').",
+    "evidence": [
+      {
+        "quote": "2.15 Without prejudice to the termination rights set out in the Agreement, Subscriber may terminate the provision of an ICT Service to a Regulated Service Recipient if any of the following events occur and are not remedied within sixty (60) days after receipt of written notice from Subscriber giving full particulars and in sufficient details for ICE to understand the Regulated Service Recipient's concerns and requesting ICE to remedy that",
+        "location": "§2.15 \"Termination\" p.5",
+        "doc": "ice__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "termination right"
+    ],
+    "missing": [
+      "notice period"
+    ],
+    "weakened": [],
+    "notes": [
+      "relies on a referenced document not in the reviewed pack ('set out in the Agreement')"
+    ],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.45)"
+    ]
+  },
+  {
+    "vendor": "ice",
+    "req": "2i",
+    "status": "not found",
+    "confidence": 0.85,
+    "reason": "No clause on this topic in the documents reviewed.",
+    "evidence": [],
+    "found": [],
+    "missing": [
+      "provider participates",
+      "awareness / resilience training"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "ice",
+    "req": "3a",
+    "status": "not found",
+    "confidence": 0.55,
+    "reason": "On-topic clauses exist but none contains the required elements.",
+    "evidence": [
+      {
+        "quote": "\"Service Levels\" are specified in Section 2.7;",
+        "location": "§1.2 \"INTERPRETATION\" p.2",
+        "doc": "ice__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [],
+    "missing": [
+      "quantitative targets",
+      "corrective action when missed"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.55)"
+    ]
+  },
+  {
+    "vendor": "ice",
+    "req": "3b",
+    "status": "met",
+    "confidence": 0.7,
+    "reason": "Found 2/2: notify of material developments, notification timing.",
+    "evidence": [
+      {
+        "quote": "provide reasonable assistance to Subscriber or the relevant Regulated Service Recipient (beyond information already made available by ICE at its discretion, including information in the applicable SOC Report) in addressing any ICT incident which occurs in relation to the ICT Services provided by ICE (\"ICE ICT Incident\") that has a material adverse impact on the availability, authenticity, integrity or confidentiality of Regulated Service Recipient Data, or on the ICT Services.",
+        "location": "§2.10 \"Security\" p.3",
+        "doc": "ice__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "notify of material developments",
+      "notification timing"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "ice",
+    "req": "3c",
+    "status": "not found",
+    "confidence": 0.85,
+    "reason": "No clause on this topic in the documents reviewed.",
+    "evidence": [],
+    "found": [],
+    "missing": [
+      "business contingency plans",
+      "plans are tested",
+      "ICT security measures"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "ice",
+    "req": "3d",
+    "status": "not found",
+    "confidence": 0.85,
+    "reason": "No clause on this topic in the documents reviewed.",
+    "evidence": [],
+    "found": [],
+    "missing": [
+      "participate / cooperate",
+      "TLPT named"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "ice",
+    "req": "3e",
+    "status": "partial",
+    "confidence": 0.52,
+    "reason": "Found 2/5: audit/inspection by the firm or its appointee, by competent authority. Missing: on-site access / copies, alternative assurance, scope, procedures and frequency.",
+    "evidence": [
+      {
+        "quote": "and \"SOC Report\" means a report describing the system and operational controls relevant to security, availability and confidentiality for certain ICE systems and including an independent third-party service auditor's report detailing tests and results for such controls.",
+        "location": "§1.2 \"INTERPRETATION\" p.2",
+        "doc": "ice__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "audit/inspection by the firm or its appointee",
+      "by competent authority"
+    ],
+    "missing": [
+      "on-site access / copies",
+      "alternative assurance",
+      "scope, procedures and frequency"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.52)"
+    ]
+  },
+  {
+    "vendor": "ice",
+    "req": "3f",
+    "status": "not found",
+    "confidence": 0.85,
+    "reason": "No clause on this topic in the documents reviewed.",
+    "evidence": [],
+    "found": [],
+    "missing": [
+      "transition period",
+      "services continue during transition",
+      "migration to new provider / in-house",
+      "duration stated"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "deutsche_boerse",
+    "req": "2a",
+    "status": "partial",
+    "confidence": 0.55,
+    "reason": "Found 1/2: description of services. Missing: subcontracting permitted + conditions.",
+    "evidence": [
+      {
+        "quote": "4.1 DBAG will regularly review the service description and provide for updates or revisions, if required and in accordance with the amendment requirements of the Agreement in this respect.",
+        "location": "§4.1 \"ICT-Service Description and Service Location\" p.5",
+        "doc": "deutsche_boerse__dora_appendix",
+        "verified": true
+      }
+    ],
+    "found": [
+      "description of services"
+    ],
+    "missing": [
+      "subcontracting permitted + conditions"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.55)"
+    ]
+  },
+  {
+    "vendor": "deutsche_boerse",
+    "req": "2b",
+    "status": "partial",
+    "confidence": 0.55,
+    "reason": "Found 1/2: regions/countries of service and data. Missing: advance notice of location change.",
+    "evidence": [
+      {
+        "quote": "4.1 DBAG will regularly review the service description and provide for updates or revisions, if required and in accordance with the amendment requirements of the Agreement in this respect.",
+        "location": "§4.1 \"ICT-Service Description and Service Location\" p.5",
+        "doc": "deutsche_boerse__dora_appendix",
+        "verified": true
+      }
+    ],
+    "found": [
+      "regions/countries of service and data"
+    ],
+    "missing": [
+      "advance notice of location change"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.55)"
+    ]
+  },
+  {
+    "vendor": "deutsche_boerse",
+    "req": "2c",
+    "status": "met",
+    "confidence": 0.7,
+    "reason": "Found 5/5: availability, authenticity, integrity, confidentiality, personal data.",
+    "evidence": [
+      {
+        "quote": "This obligation is subject to the further terms addressing authenticity, availability integrity and confidentiality of data (hereinafter the \"CIA-Terms\") included in the Agreement and any agreements on the protection of personal data (if any) relating thereto.",
+        "location": "§5.1 \"Data\" p.5",
+        "doc": "deutsche_boerse__dora_appendix",
+        "verified": true
+      }
+    ],
+    "found": [
+      "availability",
+      "authenticity",
+      "integrity",
+      "confidentiality",
+      "personal data"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "deutsche_boerse",
+    "req": "2d",
+    "status": "met",
+    "confidence": 0.6,
+    "reason": "Found 4/4: access/recovery/return of data, on insolvency/resolution/discontinuation, on termination, easily accessible format.",
+    "evidence": [
+      {
+        "quote": "5.2 DBAG will upon its insolvency, resolution, discontinuation of DBAG's business operations, termination of the Agreement (and restricted to the data processed under such Agreement) and upon (written) request of Recipient (request to be filed within fourteen (14) calendar days) return Recipient's and Recipient's Customer's personal and non-personal data to Recipient, or if agreed with Recipient, make such data accessible to, or recoverable by, Recipient's Customer.",
+        "location": "§5.2 \"Data\" p.5",
+        "doc": "deutsche_boerse__dora_appendix",
+        "verified": true
+      },
+      {
+        "quote": "DBAG shall grant the Third Party Auditor the rights of information, inspection, admittance and access (including access to data bases) and shall give the Third Party Auditor all information and provide Version 1.1 Public all documents regarding the respective operational business area which they require for their supervisory activity. DBAG may choose to disseminate these audit reports, which constitute confidential information, to Recipient.",
+        "location": "§14.7 \"Information, Inspection, Audit and Access Rights\" p.9",
+        "doc": "deutsche_boerse__dora_appendix",
+        "verified": true
+      }
+    ],
+    "found": [
+      "access/recovery/return of data",
+      "on insolvency/resolution/discontinuation",
+      "on termination",
+      "easily accessible format"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.60)"
+    ]
+  },
+  {
+    "vendor": "deutsche_boerse",
+    "req": "2e",
+    "status": "met",
+    "confidence": 0.7,
+    "reason": "Found 2/2: service levels described, updates and revisions.",
+    "evidence": [
+      {
+        "quote": "a) above, the service levels as agreed in the Schedule of Service apply.",
+        "location": "§2 \"Service Levels\" p.13",
+        "doc": "deutsche_boerse__dora_appendix",
+        "verified": true
+      }
+    ],
+    "found": [
+      "service levels described",
+      "updates and revisions"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "deutsche_boerse",
+    "req": "2f",
+    "status": "partial",
+    "confidence": 0.55,
+    "reason": "Found 1/2: assistance with ICT incidents. Missing: cost basis stated.",
+    "evidence": [
+      {
+        "quote": "Version 1.1 Public Upon request, DBAG shall provide assistance to the Recipient when an ICT-related Incident that is related to a service provided to the Recipient occurs. Any assistance to ICT-related Incidents which are not caused by DBAG (e.g. force majeure or incidents caused by the Recipient) shall be considered as Professional Services subject to Annex 1 hereto.",
+        "location": "§7 \"ICT Incident Assistance\" p.6",
+        "doc": "deutsche_boerse__dora_appendix",
+        "verified": true
+      }
+    ],
+    "found": [
+      "assistance with ICT incidents"
+    ],
+    "missing": [
+      "cost basis stated"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.55)"
+    ]
+  },
+  {
+    "vendor": "deutsche_boerse",
+    "req": "2g",
+    "status": "met",
+    "confidence": 0.7,
+    "reason": "Found 3/3: cooperation obligation, competent/supervisory authorities, resolution authorities.",
+    "evidence": [
+      {
+        "quote": "DBAG shall fully cooperate with the Competent Supervisory Authorities and the Resolution Authorities of Recipient or Recipient's Customer, including persons appointed by them.",
+        "location": "§8 \"Cooperation with Competent Supervisory Authorities and Resol\" p.6",
+        "doc": "deutsche_boerse__dora_appendix",
+        "verified": true
+      }
+    ],
+    "found": [
+      "cooperation obligation",
+      "competent/supervisory authorities",
+      "resolution authorities"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "deutsche_boerse",
+    "req": "2h",
+    "status": "met",
+    "confidence": 0.6,
+    "reason": "Found 2/2: termination right, notice period. Check: relies on a referenced document not in the reviewed pack ('as set out in the Agreement').",
+    "evidence": [
+      {
+        "quote": "9.1 In addition to the termination rights as set out in the Agreement, the Recipient has the right to terminate the relevant ICT-Service or Agreement for cause with a termination notice period of 30 calendar days to the end of a calendar month and after a reasonable rectification period and with the expiration of the aforementioned period without any rectification (unless the applicable law or the Competent Supervisory Authorities require",
+        "location": "§9.1 \"Termination Rights with respect to ICT-Services\" p.6",
+        "doc": "deutsche_boerse__dora_appendix",
+        "verified": true
+      }
+    ],
+    "found": [
+      "termination right",
+      "notice period"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [
+      "relies on a referenced document not in the reviewed pack ('as set out in the Agreement')"
+    ],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.60)"
+    ]
+  },
+  {
+    "vendor": "deutsche_boerse",
+    "req": "2i",
+    "status": "met",
+    "confidence": 0.6,
+    "reason": "Found 2/2: provider participates, awareness / resilience training. Check: participation carries fees ('chargeable').",
+    "evidence": [
+      {
+        "quote": "b) Participation in Recipient's or Recipient's Customer's trainings or programmes pursuant to Section 10 of the DORA Appendix;",
+        "location": "§1 \"Professional Services € 1500\" p.12",
+        "doc": "deutsche_boerse__dora_appendix",
+        "verified": true
+      }
+    ],
+    "found": [
+      "provider participates",
+      "awareness / resilience training"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [
+      "participation carries fees ('chargeable')"
+    ],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.60)"
+    ]
+  },
+  {
+    "vendor": "deutsche_boerse",
+    "req": "3a",
+    "status": "partial",
+    "confidence": 0.55,
+    "reason": "Found 1/2: quantitative targets. Missing: corrective action when missed.",
+    "evidence": [
+      {
+        "quote": "b) above, the service levels as agreed in the WSS Online Plus Schedule of Service apply. In addition, DBAG aims to fulfill the following service levels. a) The service referenced in Section 1.2 lit a) is generally available on a 24h basis with a performance target of 98% on an average during a calendar year.",
+        "location": "§2 \"Service Levels\" p.13",
+        "doc": "deutsche_boerse__dora_appendix",
+        "verified": true
+      }
+    ],
+    "found": [
+      "quantitative targets"
+    ],
+    "missing": [
+      "corrective action when missed"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.55)"
+    ]
+  },
+  {
+    "vendor": "deutsche_boerse",
+    "req": "3b",
+    "status": "partial",
+    "confidence": 0.55,
+    "reason": "Found 1/2: notification timing. Missing: notify of material developments.",
+    "evidence": [
+      {
+        "quote": "Recipient will inform DBAG about the respective designation of an ICT-Service as supporting critical or important functions and may change such designation at any time by providing written notice to DBAG (e-mail sufficient). DBAG shall confirm the reception of such notification without undue delay.",
+        "location": "§2.2 \"Subject and scope of the DORA Appendix\" p.4",
+        "doc": "deutsche_boerse__dora_appendix",
+        "verified": true
+      }
+    ],
+    "found": [
+      "notification timing"
+    ],
+    "missing": [
+      "notify of material developments"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.55)"
+    ]
+  },
+  {
+    "vendor": "deutsche_boerse",
+    "req": "3c",
+    "status": "partial",
+    "confidence": 0.6,
+    "reason": "Found 2/3: business contingency plans, ICT security measures. Missing: plans are tested.",
+    "evidence": [
+      {
+        "quote": "13.3 The applicable IT security policies and standards, implemented measures, the business contingency plans as well as any changes thereto will be determined by DBAG in DBAG's own reasonable discretion taking into account relevant regulatory and legal requirements, including, but not limited to, guidance provided by the Competent Supervisory Authorities.",
+        "location": "§13.3 \"IT Security, Business Contingency Plans\" p.7",
+        "doc": "deutsche_boerse__dora_appendix",
+        "verified": true
+      }
+    ],
+    "found": [
+      "business contingency plans",
+      "ICT security measures"
+    ],
+    "missing": [
+      "plans are tested"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.60)"
+    ]
+  },
+  {
+    "vendor": "deutsche_boerse",
+    "req": "3d",
+    "status": "not found",
+    "confidence": 0.85,
+    "reason": "No clause on this topic in the documents reviewed.",
+    "evidence": [],
+    "found": [],
+    "missing": [
+      "participate / cooperate",
+      "TLPT named"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "deutsche_boerse",
+    "req": "3e",
+    "status": "partial",
+    "confidence": 0.64,
+    "reason": "Found 4/5: audit/inspection by the firm or its appointee, by competent authority, on-site access / copies, alternative assurance. Missing: scope, procedures and frequency.",
+    "evidence": [
+      {
+        "quote": "14.9 A Recipient, Recipient's Customer, a Competent Supervisory Authority or a third party appointed by them and who is conducting an audit shall be subject to a non-disclosure agreement. DBAG reserves the right to conduct a conflict check prior to granting access to critical premises or IT systems. In case of a conflict, DBAG reserves the right to request the involvement of a Third Party Auditor.",
+        "location": "§14.9 \"Information, Inspection, Audit and Access Rights\" p.9",
+        "doc": "deutsche_boerse__dora_appendix",
+        "verified": true
+      }
+    ],
+    "found": [
+      "audit/inspection by the firm or its appointee",
+      "by competent authority",
+      "on-site access / copies",
+      "alternative assurance"
+    ],
+    "missing": [
+      "scope, procedures and frequency"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.64)"
+    ]
+  },
+  {
+    "vendor": "deutsche_boerse",
+    "req": "3f",
+    "status": "not found",
+    "confidence": 0.85,
+    "reason": "No clause on this topic in the documents reviewed.",
+    "evidence": [],
+    "found": [],
+    "missing": [
+      "transition period",
+      "services continue during transition",
+      "migration to new provider / in-house",
+      "duration stated"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "kx",
+    "req": "2a",
+    "status": "met",
+    "confidence": 0.6,
+    "reason": "Found 2/2: description of services, subcontracting permitted + conditions.",
+    "evidence": [
+      {
+        "quote": "The Licensed Software and any associated services are described in the Agreement (including the Software Support Terms or your own bespoke software support and maintenance terms, if applicable, in the Agreement).",
+        "location": "\"KX Provision\"",
+        "doc": "kx__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "To the extent that we are providing critical and important functions to you and except as otherwise prohibited or restricted in your Agreement, we may engage subcontractors, including our Affiliates, to assist in the performance of any services. If we subcontract any of our services under the Agreement:",
+        "location": "\"KX Provision\"",
+        "doc": "kx__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "description of services",
+      "subcontracting permitted + conditions"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.60)"
+    ]
+  },
+  {
+    "vendor": "kx",
+    "req": "2b",
+    "status": "not found",
+    "confidence": 0.85,
+    "reason": "No clause on this topic in the documents reviewed.",
+    "evidence": [],
+    "found": [],
+    "missing": [
+      "regions/countries of service and data",
+      "advance notice of location change"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "kx",
+    "req": "2c",
+    "status": "met",
+    "confidence": 0.7,
+    "reason": "Found 5/5: availability, authenticity, integrity, confidentiality, personal data.",
+    "evidence": [
+      {
+        "quote": "ICT third-party service provider's evidenced weaknesses pertaining to the overall ICT risk management and in particular in the way it ensures the availability, authenticity, integrity and confidentiality of data, whether personal or otherwise sensitive data, or non-personal data;",
+        "location": "\"KX Provision\"",
+        "doc": "kx__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "availability",
+      "authenticity",
+      "integrity",
+      "confidentiality",
+      "personal data"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "kx",
+    "req": "2d",
+    "status": "partial",
+    "confidence": 0.48,
+    "reason": "Found 1/4: access/recovery/return of data. Missing: on insolvency/resolution/discontinuation, on termination, easily accessible format.",
+    "evidence": [
+      {
+        "quote": "\"Malicious Code\" means any software, script, code, file, program, or other harmful or unwanted computer instructions that are designed to infiltrate, disrupt, damage, or gain unauthorized access to computer systems, networks, data, or software.",
+        "location": "\"In accordance with bona fide record retention policies,\"",
+        "doc": "kx__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "access/recovery/return of data"
+    ],
+    "missing": [
+      "on insolvency/resolution/discontinuation",
+      "on termination",
+      "easily accessible format"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.48)"
+    ]
+  },
+  {
+    "vendor": "kx",
+    "req": "2e",
+    "status": "partial",
+    "confidence": 0.55,
+    "reason": "Found 1/2: service levels described. Missing: updates and revisions.",
+    "evidence": [
+      {
+        "quote": "The full contract shall include the service level agreements and be documented in one written document available to the parties on paper, or in a document with another downloadable, durable and accessible format.",
+        "location": "\"KX Provision\"",
+        "doc": "kx__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "service levels described"
+    ],
+    "missing": [
+      "updates and revisions"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.55)"
+    ]
+  },
+  {
+    "vendor": "kx",
+    "req": "2f",
+    "status": "partial",
+    "confidence": 0.55,
+    "reason": "Found 1/2: assistance with ICT incidents. Missing: cost basis stated.",
+    "evidence": [
+      {
+        "quote": "Upon our confirmation of a Security Incident, we will: (i) notify you without undue delay; (ii) provide you with reasonable information detailing the cause of the Security Incident, the impact of the Security Incident on your Confidential Information, the corrective actions taken to resolve the Security Incident; and (iii) cooperate fully with you to respond to the Security Incident.",
+        "location": "\"In accordance with bona fide record retention policies,\"",
+        "doc": "kx__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "assistance with ICT incidents"
+    ],
+    "missing": [
+      "cost basis stated"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.55)"
+    ]
+  },
+  {
+    "vendor": "kx",
+    "req": "2g",
+    "status": "partial",
+    "confidence": 0.6,
+    "reason": "Found 2/3: cooperation obligation, competent/supervisory authorities. Missing: resolution authorities.",
+    "evidence": [
+      {
+        "quote": "We shall fully cooperate as reasonably requested with you and/or your competent authorities, and any auditor appointed by you and/or your competent authorities in any audit permitted under the Agreement (including this document). In relation to any such audit, we shall supply you, and any competent authorities with any information reasonably requested by you or the competent authorities in connection with the software or services provided under the Agreement.",
+        "location": "\"KX Provision\"",
+        "doc": "kx__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "cooperation obligation",
+      "competent/supervisory authorities"
+    ],
+    "missing": [
+      "resolution authorities"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.60)"
+    ]
+  },
+  {
+    "vendor": "kx",
+    "req": "2h",
+    "status": "met",
+    "confidence": 0.7,
+    "reason": "Found 2/2: termination right, notice period.",
+    "evidence": [
+      {
+        "quote": "You may terminate the Agreement at any time upon written notice to us if: (i) we materially breach any provision of the Agreement and fail to cure such breach (where curable) within thirty (30) days after receiving written notice of such breach;",
+        "location": "\"KX Provision\"",
+        "doc": "kx__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "termination right",
+      "notice period"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "kx",
+    "req": "2i",
+    "status": "met",
+    "confidence": 0.6,
+    "reason": "Found 2/2: provider participates, awareness / resilience training. Check: participation carries fees ('additional fees').",
+    "evidence": [
+      {
+        "quote": "KX conducts annual training on its security policies. In addition, we agree to participate in any reasonable security awareness and digital operational resilience training required by you, which is proportionate and relevant to the services which we provide to you, subject to additional fees at our then current rates and as agreed in a professional services Statement of Work executed by the parties.",
+        "location": "\"In accordance with bona fide record retention policies,\"",
+        "doc": "kx__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "provider participates",
+      "awareness / resilience training"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [
+      "participation carries fees ('additional fees')"
+    ],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.60)"
+    ]
+  },
+  {
+    "vendor": "kx",
+    "req": "3a",
+    "status": "not found",
+    "confidence": 0.55,
+    "reason": "On-topic clauses exist but none contains the required elements.",
+    "evidence": [
+      {
+        "quote": "The full contract shall include the service level agreements and be documented in one written document available to the parties on paper, or in a document with another downloadable, durable and accessible format.",
+        "location": "\"KX Provision\"",
+        "doc": "kx__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [],
+    "missing": [
+      "quantitative targets",
+      "corrective action when missed"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.55)"
+    ]
+  },
+  {
+    "vendor": "kx",
+    "req": "3b",
+    "status": "met",
+    "confidence": 0.6,
+    "reason": "Found 2/2: notify of material developments, notification timing.",
+    "evidence": [
+      {
+        "quote": "You can contact our Support Portal for information on any vulnerabilities affecting the Licensed Software of which we are aware, which will include those that can reasonably be expected to have a material impact on the Licensed Software.",
+        "location": "\"KX Provision\"",
+        "doc": "kx__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "where material weaknesses are identified regarding the management and security of your Confidential Information, personal information or otherwise sensitive data which is under our control, such as material deviations from the Technical and Organizational Measures, and we have not been able to remediate such weaknesses within 30 days;",
+        "location": "\"KX Provision\"",
+        "doc": "kx__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "notify of material developments",
+      "notification timing"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.60)"
+    ]
+  },
+  {
+    "vendor": "kx",
+    "req": "3c",
+    "status": "met",
+    "confidence": 0.7,
+    "reason": "Found 3/3: business contingency plans, plans are tested, ICT security measures.",
+    "evidence": [
+      {
+        "quote": "We maintain a business continuity plan in line with industry standards (\"BCP\") aimed at ensuring the continuity of services to our customers and we test the BCP annually. Further information on our BCP can be found in the Technical and Organizational Measures.We will adhere in all material respects to our security policies on our Trust Centre.",
+        "location": "\"In accordance with bona fide record retention policies,\"",
+        "doc": "kx__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "business contingency plans",
+      "plans are tested",
+      "ICT security measures"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "kx",
+    "req": "3d",
+    "status": "not found",
+    "confidence": 0.55,
+    "reason": "On-topic clauses exist but none contains the required elements.",
+    "evidence": [
+      {
+        "quote": "We will conduct penetration tests of the Licensed Software annually. The summary reports for such third-party penetration tests are available upon request to you, subject to the confidentiality provisions of the Agreement.",
+        "location": "\"In accordance with bona fide record retention policies,\"",
+        "doc": "kx__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [],
+    "missing": [
+      "participate / cooperate",
+      "TLPT named"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.55)"
+    ]
+  },
+  {
+    "vendor": "kx",
+    "req": "3e",
+    "status": "partial",
+    "confidence": 0.64,
+    "reason": "Found 4/5: audit/inspection by the firm or its appointee, by competent authority, on-site access / copies, scope, procedures and frequency. Missing: alternative assurance.",
+    "evidence": [
+      {
+        "quote": "You may, no more than annually, review and inspect our information security policies, practices, and procedures to confirm our compliance with the Agreement (including this document). You shall provide us with at least 30 days' prior notice of such audit and agree with us the scope and duration of such audit in advance. An inspection shall not unreasonably interfere with the normal conduct of our business.",
+        "location": "\"KX Provision\"",
+        "doc": "kx__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "audit/inspection by the firm or its appointee",
+      "by competent authority",
+      "on-site access / copies",
+      "scope, procedures and frequency"
+    ],
+    "missing": [
+      "alternative assurance"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.64)"
+    ]
+  },
+  {
+    "vendor": "kx",
+    "req": "3f",
+    "status": "partial",
+    "confidence": 0.45,
+    "reason": "Found 2/4: transition period, duration stated. Missing: services continue during transition, migration to new provider / in-house. Check: transition is chargeable ('Statement of Work').",
+    "evidence": [
+      {
+        "quote": "Upon termination of the Agreement other than where we terminate for cause, and where reasonably requested by you, we will provide you with reasonable transition services to the extent necessary to assist you with your smooth transition from our Licensed Software and associated services to an alternative provider for a maximum period of six months from the date of termination.",
+        "location": "\"KX Provision\"",
+        "doc": "kx__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "transition period",
+      "duration stated"
+    ],
+    "missing": [
+      "services continue during transition",
+      "migration to new provider / in-house"
+    ],
+    "weakened": [],
+    "notes": [
+      "transition is chargeable ('Statement of Work')"
+    ],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.45)"
+    ]
+  },
+  {
+    "vendor": "cloud_software_group",
+    "req": "2a",
+    "status": "partial",
+    "confidence": 0.55,
+    "reason": "Found 1/2: subcontracting permitted + conditions. Missing: description of services. Check: relies on a referenced document not in the reviewed pack ('in accordance with the DPA').",
+    "evidence": [
+      {
+        "quote": "Subject to Customer registering for the RSS notifications in accordance with the DPA, and pursuant to Art. 6 (1-3) of the Subcontractor Supplement, as defined below, if Customer establishes that material changes to the subcontracting arrangement expose the Customer to unreasonable risk, Customer may object to such change(s) within ten (10) days of the notification. In the absence of an objection, Customer is deemed to have accepted such change.",
+        "location": "§2 \"Description of the Company Services and Subcontracting\" p.2",
+        "doc": "cloud_software_group__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "subcontracting permitted + conditions"
+    ],
+    "missing": [
+      "description of services"
+    ],
+    "weakened": [],
+    "notes": [
+      "relies on a referenced document not in the reviewed pack ('in accordance with the DPA')"
+    ],
+    "explicit_cite": true,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.55)"
+    ]
+  },
+  {
+    "vendor": "cloud_software_group",
+    "req": "2b",
+    "status": "not found",
+    "confidence": 0.55,
+    "reason": "On-topic clauses exist but none contains the required elements.",
+    "evidence": [
+      {
+        "quote": "Pursuant to Art.",
+        "location": "§1 \"Allocation of Rights and Obligations\" p.2",
+        "doc": "cloud_software_group__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [],
+    "missing": [
+      "regions/countries of service and data",
+      "advance notice of location change"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.55)"
+    ]
+  },
+  {
+    "vendor": "cloud_software_group",
+    "req": "2c",
+    "status": "partial",
+    "confidence": 0.42,
+    "reason": "Found 2/5: confidentiality, personal data. Missing: availability, authenticity, integrity. Check: relies on a referenced document not in the reviewed pack ('as provided in the Agreement').",
+    "evidence": [
+      {
+        "quote": "\"Customer Data\" has the same meaning as Customer Content in the Agreement and includes both personal and non- personal data.",
+        "location": "§I \"Defined Terms\" p.2",
+        "doc": "cloud_software_group__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "Notwithstanding the foregoing, Customer may disclose these items to a Regulator provided that (i) Customer first redacts all terms that are unrelated to regulatory oversight and approval, including pricing information and order quantities, and (ii) other than disclosures to a Regulator, Customer must comply with the Confidentiality terms of the Agreement as if the disclosure was a disclosure of Company Confidential Information by Customer.",
+        "location": "§1 \"Confidentiality\" p.6",
+        "doc": "cloud_software_group__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "confidentiality",
+      "personal data"
+    ],
+    "missing": [
+      "availability",
+      "authenticity",
+      "integrity"
+    ],
+    "weakened": [],
+    "notes": [
+      "relies on a referenced document not in the reviewed pack ('as provided in the Agreement')"
+    ],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.42)"
+    ]
+  },
+  {
+    "vendor": "cloud_software_group",
+    "req": "2d",
+    "status": "met",
+    "confidence": 0.8,
+    "reason": "Found 4/4: access/recovery/return of data, on insolvency/resolution/discontinuation, on termination, easily accessible format. Check: relies on a referenced document not in the reviewed pack ('in accordance with the DPA').",
+    "evidence": [
+      {
+        "quote": "30(2)(d) of DORA, Customer controls access to its Customer account, and Customer Data, including upon termination or expiration of Company Services, or in the unlikely event of Company insolvency, as stated in the Cloud Service Terms incorporated in the Agreement.",
+        "location": "§5 \"Access, recovery and return of Customer Data\" p.4",
+        "doc": "cloud_software_group__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "access/recovery/return of data",
+      "on insolvency/resolution/discontinuation",
+      "on termination",
+      "easily accessible format"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [
+      "relies on a referenced document not in the reviewed pack ('in accordance with the DPA')"
+    ],
+    "explicit_cite": true,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "cloud_software_group",
+    "req": "2e",
+    "status": "met",
+    "confidence": 0.7,
+    "reason": "Found 2/2: service levels described, updates and revisions. Check: relies on a referenced document not in the reviewed pack ('as defined in the Agreement').",
+    "evidence": [
+      {
+        "quote": "30(2)(e) and 30(3)(a), Service Level Descriptions (hereinafter \"SLD\") for Company Services, are defined in the Agreement, or if not specifically agreed, are located at: (i) As to Citrix Company Services, SLD are described at https://docs.citrix.com/en-us/citrix-cloud/overview/service- level-agreement.html; (ii) As to TIBCO, Spotfire, ibi, and Jaspersoft, Company Services SLD are described at https://www.cloud.com/content/dam/cloud/documents/legal/service-level-guide.pdf.",
+        "location": "§6 \"Service level descriptions\" p.4",
+        "doc": "cloud_software_group__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "\"Service Levels\" means the service levels set forth under the Business Unit Terms of the Agreement that describe the delivery of Maintenance Services and Updates under the Agreement.",
+        "location": "§I \"Defined Terms\" p.2",
+        "doc": "cloud_software_group__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "service levels described",
+      "updates and revisions"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [
+      "relies on a referenced document not in the reviewed pack ('as defined in the Agreement')"
+    ],
+    "explicit_cite": true,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "cloud_software_group",
+    "req": "2f",
+    "status": "partial",
+    "confidence": 0.65,
+    "reason": "Found 1/2: assistance with ICT incidents. Missing: cost basis stated.",
+    "evidence": [
+      {
+        "quote": "30(2)(f) of DORA, Company shall provide required assistance to Customer regarding ICT-related Incidents. The DPA, Security Exhibit and applicable Business Unit Terms further describe Company's response and obligations should such incident arise. Customer is responsible for the costs of any such investigation unless Company Services are found to be the source of the incident.",
+        "location": "§7 \"ICT-related Incident Support\" p.4",
+        "doc": "cloud_software_group__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "assistance with ICT incidents"
+    ],
+    "missing": [
+      "cost basis stated"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": true,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.65)"
+    ]
+  },
+  {
+    "vendor": "cloud_software_group",
+    "req": "2g",
+    "status": "partial",
+    "confidence": 0.6,
+    "reason": "Found 2/3: cooperation obligation, competent/supervisory authorities. Missing: resolution authorities.",
+    "evidence": [
+      {
+        "quote": "entered into between Customer and Company), and use it solely for the purpose of assessing Company's compliance with the terms of the Agreement, this Addendum and Applicable Law.",
+        "location": "§8 \"Cooperation with Regulators\" p.5",
+        "doc": "cloud_software_group__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "cooperation obligation",
+      "competent/supervisory authorities"
+    ],
+    "missing": [
+      "resolution authorities"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.60)"
+    ]
+  },
+  {
+    "vendor": "cloud_software_group",
+    "req": "2h",
+    "status": "met",
+    "confidence": 0.7,
+    "reason": "Found 2/2: termination right, notice period.",
+    "evidence": [
+      {
+        "quote": "28(7) of DORA, Customer may terminate a Company Service upon thirty (30) days' prior written notice pursuant to one of the scenarios listed below.",
+        "location": "§9 \"Customer Termination Rights\" p.5",
+        "doc": "cloud_software_group__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "termination right",
+      "notice period"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "cloud_software_group",
+    "req": "2i",
+    "status": "met",
+    "confidence": 0.8,
+    "reason": "Found 2/2: provider participates, awareness / resilience training. Check: participation carries fees ('additional cost').",
+    "evidence": [
+      {
+        "quote": "Pursuant to Articles 13(6) and 30(2)(i) of DORA, Company's personnel directly involved in Customer's implementation of the Company Service may participate in Customer's relevant security awareness programs and digital operational resilience training. In this case, the conditions for the participation of Company's personnel in such programs shall be agreed in advance between the Customer and Company, at no additional cost to Company.",
+        "location": "§11 \"Customer's Training\" p.6",
+        "doc": "cloud_software_group__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "provider participates",
+      "awareness / resilience training"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [
+      "participation carries fees ('additional cost')"
+    ],
+    "explicit_cite": true,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "cloud_software_group",
+    "req": "3a",
+    "status": "partial",
+    "confidence": 0.65,
+    "reason": "Found 1/2: quantitative targets. Missing: corrective action when missed.",
+    "evidence": [
+      {
+        "quote": "30(2)(e) and 30(3)(a), Service Level Descriptions (hereinafter \"SLD\") for Company Services, are defined in the Agreement, or if not specifically agreed, are located at: (i) As to Citrix Company Services, SLD are described at https://docs.citrix.com/en-us/citrix-cloud/overview/service- level-agreement.html; (ii) As to TIBCO, Spotfire, ibi, and Jaspersoft, Company Services SLD are described at https://www.cloud.com/content/dam/cloud/documents/legal/service-level-guide.pdf.",
+        "location": "§6 \"Service level descriptions\" p.4",
+        "doc": "cloud_software_group__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "During the Transition Period, Customer shall pay Company at a rate equal to one hundred and ten percent (110%) of Company's then-current annual Subscription fee for the applicable Company Service, pro-rated monthly.",
+        "location": "§10 \"Business Continuity\" p.6",
+        "doc": "cloud_software_group__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "quantitative targets"
+    ],
+    "missing": [
+      "corrective action when missed"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": true,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.65)"
+    ]
+  },
+  {
+    "vendor": "cloud_software_group",
+    "req": "3b",
+    "status": "met",
+    "confidence": 0.9,
+    "reason": "Found 2/2: notify of material developments, notification timing.",
+    "evidence": [
+      {
+        "quote": "30(3)(b), where Company Service is a critical service, Company will promptly and without undue delay notify Customer upon becoming aware of any developments that may cause a material impact to Company's ability to provide the Company Service.",
+        "location": "§7 \"ICT-related Incident Support\" p.4",
+        "doc": "cloud_software_group__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "notify of material developments",
+      "notification timing"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": true,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "cloud_software_group",
+    "req": "3c",
+    "status": "partial",
+    "confidence": 0.7,
+    "reason": "Found 2/3: business contingency plans, plans are tested. Missing: ICT security measures.",
+    "evidence": [
+      {
+        "quote": "30(3)(c) of DORA, Company has in place and tests business contingency and continuity plans as provided in Section 10 of the Security Exhibit.",
+        "location": "§10 \"Business Continuity\" p.6",
+        "doc": "cloud_software_group__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "business contingency plans",
+      "plans are tested"
+    ],
+    "missing": [
+      "ICT security measures"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": true,
+    "needs_review": true,
+    "review_reasons": [
+      "partial"
+    ]
+  },
+  {
+    "vendor": "cloud_software_group",
+    "req": "3d",
+    "status": "met",
+    "confidence": 0.9,
+    "reason": "Found 2/2: participate / cooperate, TLPT named.",
+    "evidence": [
+      {
+        "quote": "hereinafter referred to as \"TLPT\") against their own dedicated Company Service environment, but shall work with Company to ensure that the TLPT does not impact any other customer of Company. Company shall participate and cooperate with Customer as per the process required to be followed for a TLPT, available on the Company Trust Center in the Cloud Assurance section located at https://www.cloud.com/trust- center/security-assurance.",
+        "location": "§12 \"Threat-led Penetration Testing\" p.6",
+        "doc": "cloud_software_group__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "participate / cooperate",
+      "TLPT named"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": true,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "cloud_software_group",
+    "req": "3e",
+    "status": "partial",
+    "confidence": 0.52,
+    "reason": "Found 2/5: audit/inspection by the firm or its appointee, by competent authority. Missing: on-site access / copies, alternative assurance, scope, procedures and frequency.",
+    "evidence": [
+      {
+        "quote": "a) Upon the formal request of a Regulator; b) Company's significant breach of Applicable Law or its obligations under this Addendum, that are identified in an audit and not promptly remediated;",
+        "location": "§9 \"Customer Termination Rights\" p.5",
+        "doc": "cloud_software_group__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "audit/inspection by the firm or its appointee",
+      "by competent authority"
+    ],
+    "missing": [
+      "on-site access / copies",
+      "alternative assurance",
+      "scope, procedures and frequency"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.52)"
+    ]
+  },
+  {
+    "vendor": "cloud_software_group",
+    "req": "3f",
+    "status": "met",
+    "confidence": 0.9,
+    "reason": "Found 4/4: transition period, services continue during transition, migration to new provider / in-house, duration stated.",
+    "evidence": [
+      {
+        "quote": "30(3)(f) of DORA, upon termination or expiration of the Company Services, Company shall continue to provide the Company Service during the Transition Period, subject to the following conditions: (i) Activation. The Transition Period shall commence only upon Company's receipt of an Exit Notice from Customer.",
+        "location": "§10 \"Business Continuity\" p.6",
+        "doc": "cloud_software_group__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "transition period",
+      "services continue during transition",
+      "migration to new provider / in-house",
+      "duration stated"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": true,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "pure_storage",
+    "req": "2a",
+    "status": "partial",
+    "confidence": 0.55,
+    "reason": "Found 1/2: subcontracting permitted + conditions. Missing: description of services.",
+    "evidence": [
+      {
+        "quote": "2.2 Everpure shall inform the Customer of any material changes to the arrangements with subcontractors supporting critical or important functions at the Customer as part of the ICT Services. The Customer shall not be entitled to object to such changes, unless the Customer can establish that these material changes expose the Customer to an unreasonable risk in accordance with its own risk assessment.",
+        "location": "§2.2",
+        "doc": "pure_storage__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "subcontracting permitted + conditions"
+    ],
+    "missing": [
+      "description of services"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.55)"
+    ]
+  },
+  {
+    "vendor": "pure_storage",
+    "req": "2b",
+    "status": "partial",
+    "confidence": 0.55,
+    "reason": "Found 1/2: regions/countries of service and data. Missing: advance notice of location change.",
+    "evidence": [
+      {
+        "quote": "3.3 Everpure will notify the Customer of any intended changes to the locations from where the ICT Services are provided. In case of Subcontracting, Everpure shall assess the risks associated with the location of the involved subcontractor and its parent company, if any.",
+        "location": "§3.3",
+        "doc": "pure_storage__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "regions/countries of service and data"
+    ],
+    "missing": [
+      "advance notice of location change"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.55)"
+    ]
+  },
+  {
+    "vendor": "pure_storage",
+    "req": "2c",
+    "status": "met",
+    "confidence": 0.7,
+    "reason": "Found 5/5: availability, authenticity, integrity, confidentiality, personal data.",
+    "evidence": [
+      {
+        "quote": "(c) There is an evidenced weakness in Everpure's overall ICT risk management and in the manner, it ensures the availability, authenticity, integrity and confidentiality of data, whether personal or otherwise sensitive data or non-personal data;",
+        "location": "§10.4 \"Technical and organizational security measures\"",
+        "doc": "pure_storage__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "availability",
+      "authenticity",
+      "integrity",
+      "confidentiality",
+      "personal data"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "pure_storage",
+    "req": "2d",
+    "status": "not found",
+    "confidence": 0.85,
+    "reason": "No clause on this topic in the documents reviewed.",
+    "evidence": [],
+    "found": [],
+    "missing": [
+      "access/recovery/return of data",
+      "on insolvency/resolution/discontinuation",
+      "on termination",
+      "easily accessible format"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "pure_storage",
+    "req": "2e",
+    "status": "not found",
+    "confidence": 0.85,
+    "reason": "No clause on this topic in the documents reviewed.",
+    "evidence": [],
+    "found": [],
+    "missing": [
+      "service levels described",
+      "updates and revisions"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "pure_storage",
+    "req": "2f",
+    "status": "partial",
+    "confidence": 0.7,
+    "reason": "Found 2/2: assistance with ICT incidents, cost basis stated. Weakened: cost not fixed in advance ('reimburse').",
+    "evidence": [
+      {
+        "quote": "6.2 In the event of an ICT-Related Incident, the Customer shall reimburse Everpure for the support provided pursuant to this Clause 6 on a time and material basis.",
+        "location": "§6.2 \"Technical and organizational security measures\"",
+        "doc": "pure_storage__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "assistance with ICT incidents",
+      "cost basis stated"
+    ],
+    "missing": [],
+    "weakened": [
+      "cost not fixed in advance ('reimburse')"
+    ],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial"
+    ]
+  },
+  {
+    "vendor": "pure_storage",
+    "req": "2g",
+    "status": "partial",
+    "confidence": 0.5,
+    "reason": "Found 1/3: competent/supervisory authorities. Missing: cooperation obligation, resolution authorities.",
+    "evidence": [
+      {
+        "quote": "8.1 If a competent supervisory authority issues a valid and binding order to Everpure regarding the ICT Services of the Customer, Everpure shall fully and immediately comply with such administrative orders and submit to the jurisdiction of this supervisory authority in this respect.",
+        "location": "§8.1 \"Technical and organizational security measures\"",
+        "doc": "pure_storage__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "competent/supervisory authorities"
+    ],
+    "missing": [
+      "cooperation obligation",
+      "resolution authorities"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.50)"
+    ]
+  },
+  {
+    "vendor": "pure_storage",
+    "req": "2h",
+    "status": "met",
+    "confidence": 0.7,
+    "reason": "Found 2/2: termination right, notice period.",
+    "evidence": [
+      {
+        "quote": "10.2 This Addendum may be terminated by each party upon giving 30 days prior written notice to the end of a calendar year.",
+        "location": "§10.2 \"Technical and organizational security measures\"",
+        "doc": "pure_storage__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "termination right",
+      "notice period"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "pure_storage",
+    "req": "2i",
+    "status": "met",
+    "confidence": 0.7,
+    "reason": "Found 2/2: provider participates, awareness / resilience training.",
+    "evidence": [
+      {
+        "quote": "4.1 Relevant Everpure or Subcontractor support personnel will participate in training on the digital operational resilience of the Customer. These trainings shall be offered by the Customer in virtual form. The Customer shall notify Everpure and/or the relevant Subcontractor of such training providing reasonable time in advance and shall offer Everpure and/or the relevant Subcontractor alternative dates for training sessions.",
+        "location": "§4.1 \"Technical and organizational security measures\"",
+        "doc": "pure_storage__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "provider participates",
+      "awareness / resilience training"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "pure_storage",
+    "req": "3a",
+    "status": "not found",
+    "confidence": 0.85,
+    "reason": "No clause on this topic in the documents reviewed.",
+    "evidence": [],
+    "found": [],
+    "missing": [
+      "quantitative targets",
+      "corrective action when missed"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "pure_storage",
+    "req": "3b",
+    "status": "met",
+    "confidence": 0.6,
+    "reason": "Found 2/2: notify of material developments, notification timing.",
+    "evidence": [
+      {
+        "quote": "Everpure will inform the Customer in case of Subcontracting the ICT Services to a new third party in advance.",
+        "location": "§2.1",
+        "doc": "pure_storage__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "2.2 Everpure shall inform the Customer of any material changes to the arrangements with subcontractors supporting critical or important functions at the Customer as part of the ICT Services. The Customer shall not be entitled to object to such changes, unless the Customer can establish that these material changes expose the Customer to an unreasonable risk in accordance with its own risk assessment.",
+        "location": "§2.2",
+        "doc": "pure_storage__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "notify of material developments",
+      "notification timing"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.60)"
+    ]
+  },
+  {
+    "vendor": "pure_storage",
+    "req": "3c",
+    "status": "met",
+    "confidence": 0.7,
+    "reason": "Found 3/3: business contingency plans, plans are tested, ICT security measures.",
+    "evidence": [
+      {
+        "quote": "(c) Everpure shall regularly update and test its Response and Recovery Plans as well as its Business Continuity Plans for adequacy and effectiveness and analyze and document any challenges or failures resulting from the tests.",
+        "location": "§5.2 \"Technical and organizational security measures\"",
+        "doc": "pure_storage__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "business contingency plans",
+      "plans are tested",
+      "ICT security measures"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "pure_storage",
+    "req": "3d",
+    "status": "not found",
+    "confidence": 0.85,
+    "reason": "No clause on this topic in the documents reviewed.",
+    "evidence": [],
+    "found": [],
+    "missing": [
+      "participate / cooperate",
+      "TLPT named"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "pure_storage",
+    "req": "3e",
+    "status": "partial",
+    "confidence": 0.58,
+    "reason": "Found 3/5: audit/inspection by the firm or its appointee, alternative assurance, scope, procedures and frequency. Missing: by competent authority, on-site access / copies.",
+    "evidence": [
+      {
+        "quote": "7.1 The Parties agree that the Customer will accept Everpure's certificates and audit reports as proof of information security if the Customer is satisfied, that: (a) the scope of the certificates or audit reports on the systems identified is sufficient and that key controls are carried out by Everpure and compliance with the relevant regulatory requirements is indicated, (b) the content of the certificates or audit reports is thoroughly assessed",
+        "location": "§7.1 \"Technical and organizational security measures\"",
+        "doc": "pure_storage__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "audit/inspection by the firm or its appointee",
+      "alternative assurance",
+      "scope, procedures and frequency"
+    ],
+    "missing": [
+      "by competent authority",
+      "on-site access / copies"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.58)"
+    ]
+  },
+  {
+    "vendor": "pure_storage",
+    "req": "3f",
+    "status": "not found",
+    "confidence": 0.55,
+    "reason": "On-topic clauses exist but none contains the required elements.",
+    "evidence": [
+      {
+        "quote": "11.2 Everpure shall be entitled to charge the Customer for the exit support described in this Clause 11 on a time and material basis.",
+        "location": "§11.2 \"Technical and organizational security measures\"",
+        "doc": "pure_storage__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [],
+    "missing": [
+      "transition period",
+      "services continue during transition",
+      "migration to new provider / in-house",
+      "duration stated"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.55)"
+    ]
+  },
+  {
+    "vendor": "commvault",
+    "req": "2a",
+    "status": "not found",
+    "confidence": 0.55,
+    "reason": "On-topic clauses exist but none contains the required elements.",
+    "evidence": [
+      {
+        "quote": "Commvault shall use its best efforts to enforce financial institution client confidentiality, as defined by Financial-Sector Laws, and the obligations set forth in this section 3 on its subcontractors.",
+        "location": "§3.6 \"Download PDF\"",
+        "doc": "commvault__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [],
+    "missing": [
+      "description of services",
+      "subcontracting permitted + conditions"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.55)"
+    ]
+  },
+  {
+    "vendor": "commvault",
+    "req": "2b",
+    "status": "not found",
+    "confidence": 0.85,
+    "reason": "No clause on this topic in the documents reviewed.",
+    "evidence": [],
+    "found": [],
+    "missing": [
+      "regions/countries of service and data",
+      "advance notice of location change"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "commvault",
+    "req": "2c",
+    "status": "partial",
+    "confidence": 0.52,
+    "reason": "Found 2/5: integrity, confidentiality. Missing: availability, authenticity, personal data.",
+    "evidence": [
+      {
+        "quote": "Commvault shall use its best efforts to enforce financial institution client confidentiality, as defined by Financial-Sector Laws, and the obligations set forth in this section 3 on its subcontractors.",
+        "location": "§3.6 \"Download PDF\"",
+        "doc": "commvault__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "Commvault will participate in Threat Led Penetration testing (\"TLPT\") specific to its ICT services, provided such tests do not compromise the Solution's operational integrity or disclose proprietary information.",
+        "location": "§4.2 \"Download PDF\"",
+        "doc": "commvault__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "integrity",
+      "confidentiality"
+    ],
+    "missing": [
+      "availability",
+      "authenticity",
+      "personal data"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.52)"
+    ]
+  },
+  {
+    "vendor": "commvault",
+    "req": "2d",
+    "status": "partial",
+    "confidence": 0.45,
+    "reason": "Found 2/4: access/recovery/return of data, on termination. Missing: on insolvency/resolution/discontinuation, easily accessible format. Check: relies on a referenced document not in the reviewed pack ('pursuant to the Terms').",
+    "evidence": [
+      {
+        "quote": "During such period, Commvault will continue to provide, and Customer will continue to pay for, the SaaS Solution pursuant to the Terms at the then-current pricing, and Customer may retrieve its Customer Data through Commvault's standard processes.",
+        "location": "§4.3 \"Download PDF\"",
+        "doc": "commvault__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "access/recovery/return of data",
+      "on termination"
+    ],
+    "missing": [
+      "on insolvency/resolution/discontinuation",
+      "easily accessible format"
+    ],
+    "weakened": [],
+    "notes": [
+      "relies on a referenced document not in the reviewed pack ('pursuant to the Terms')"
+    ],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.45)"
+    ]
+  },
+  {
+    "vendor": "commvault",
+    "req": "2e",
+    "status": "not found",
+    "confidence": 0.85,
+    "reason": "No clause on this topic in the documents reviewed.",
+    "evidence": [],
+    "found": [],
+    "missing": [
+      "service levels described",
+      "updates and revisions"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "commvault",
+    "req": "2f",
+    "status": "partial",
+    "confidence": 0.55,
+    "reason": "Found 1/2: assistance with ICT incidents. Missing: cost basis stated. Weakened: cost not fixed in advance ('then-current').",
+    "evidence": [
+      {
+        "quote": "In the event of an ICT incident caused by Commvault, any related assistance provided in excess of four (4) hours shall be invoice at Commvault's then-current Professional Services rates.",
+        "location": "§3.5 \"Download PDF\"",
+        "doc": "commvault__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "assistance with ICT incidents"
+    ],
+    "missing": [
+      "cost basis stated"
+    ],
+    "weakened": [
+      "cost not fixed in advance ('then-current')"
+    ],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.55)"
+    ]
+  },
+  {
+    "vendor": "commvault",
+    "req": "2g",
+    "status": "met",
+    "confidence": 0.6,
+    "reason": "Found 3/3: cooperation obligation, competent/supervisory authorities, resolution authorities.",
+    "evidence": [
+      {
+        "quote": "Customer, its internal and external auditors (\"Auditors\"), and its regulators and competent and/or resolution authorities (\"Regulators\") have comprehensive rights of directives, instructions, and monitoring vis-à-vis Commvault and its If Customer, either acting on its own or upon a Regulator's instruction, requires a change to Commvault's Solutions, Professional Services, support or maintenance, and such change is required under the Financial-Sector Laws, Customer may request such change from Commvault.",
+        "location": "\"Download PDF\"",
+        "doc": "commvault__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "Commvault shall participate and fully cooperate with regards to Customer's right to monitor the Solutions under applicable Financial-Sector Laws including by cooperating with Customer's, or its Auditors' or Regulators' onsite inspections or audits.",
+        "location": "§4.3 \"Download PDF\"",
+        "doc": "commvault__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "cooperation obligation",
+      "competent/supervisory authorities",
+      "resolution authorities"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.60)"
+    ]
+  },
+  {
+    "vendor": "commvault",
+    "req": "2h",
+    "status": "partial",
+    "confidence": 0.45,
+    "reason": "Found 1/2: notice period. Missing: termination right. Check: relies on a referenced document not in the reviewed pack ('pursuant to the Terms').",
+    "evidence": [
+      {
+        "quote": "In the event of termination or expiry of the SaaS Solution, Customer may elect to extend the SaaS Solution on a month-to-month basis for up to twelve (12) months from the date of termination by providing notice to Commvault.",
+        "location": "§4.3 \"Download PDF\"",
+        "doc": "commvault__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "notice period"
+    ],
+    "missing": [
+      "termination right"
+    ],
+    "weakened": [],
+    "notes": [
+      "relies on a referenced document not in the reviewed pack ('pursuant to the Terms')"
+    ],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.45)"
+    ]
+  },
+  {
+    "vendor": "commvault",
+    "req": "2i",
+    "status": "partial",
+    "confidence": 0.55,
+    "reason": "Found 1/2: awareness / resilience training. Missing: provider participates.",
+    "evidence": [
+      {
+        "quote": "Upon Customer's request, Commvault shall provide details and proof of completion of its ICT security awareness programs and digital operational resilience training. If the Customer deems these programs insufficient, the Parties will collaborate to implement suitable training enhancements.",
+        "location": "§3.4 \"Download PDF\"",
+        "doc": "commvault__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "awareness / resilience training"
+    ],
+    "missing": [
+      "provider participates"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.55)"
+    ]
+  },
+  {
+    "vendor": "commvault",
+    "req": "3a",
+    "status": "not found",
+    "confidence": 0.85,
+    "reason": "No clause on this topic in the documents reviewed.",
+    "evidence": [],
+    "found": [],
+    "missing": [
+      "quantitative targets",
+      "corrective action when missed"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "commvault",
+    "req": "3b",
+    "status": "met",
+    "confidence": 0.6,
+    "reason": "Found 2/2: notify of material developments, notification timing.",
+    "evidence": [
+      {
+        "quote": "If a subcontractor refuses to allow Customer, its Auditors or Regulator to carry out an inspection or disclose relevant information, Commvault will, at Customer's request, use best efforts to immediately exercise its rights under its contract with its subcontractor to enforce such obligations.",
+        "location": "§3.6 \"Download PDF\"",
+        "doc": "commvault__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "Commvault shall notify Customer of any developments that may have a material impact on Commvault's ability to provision the Solution, Professional Services, support or maintenance, with sufficient advance notice.",
+        "location": "§4.1 \"Download PDF\"",
+        "doc": "commvault__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "notify of material developments",
+      "notification timing"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.60)"
+    ]
+  },
+  {
+    "vendor": "commvault",
+    "req": "3c",
+    "status": "not found",
+    "confidence": 0.85,
+    "reason": "No clause on this topic in the documents reviewed.",
+    "evidence": [],
+    "found": [],
+    "missing": [
+      "business contingency plans",
+      "plans are tested",
+      "ICT security measures"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "commvault",
+    "req": "3d",
+    "status": "met",
+    "confidence": 0.7,
+    "reason": "Found 2/2: participate / cooperate, TLPT named.",
+    "evidence": [
+      {
+        "quote": "Commvault will participate in Threat Led Penetration testing (\"TLPT\") specific to its ICT services, provided such tests do not compromise the Solution's operational integrity or disclose proprietary information. In the event any TLPT identifies vulnerabilities, Customer shall notify Commvault and shall not disclose any information related thereto to any third parties, except as required by Financial-Sector Law.",
+        "location": "§4.2 \"Download PDF\"",
+        "doc": "commvault__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "participate / cooperate",
+      "TLPT named"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "commvault",
+    "req": "3e",
+    "status": "partial",
+    "confidence": 0.64,
+    "reason": "Found 4/5: audit/inspection by the firm or its appointee, by competent authority, on-site access / copies, scope, procedures and frequency. Missing: alternative assurance.",
+    "evidence": [
+      {
+        "quote": "Commvault shall participate and fully cooperate with regards to Customer's right to monitor the Solutions under applicable Financial-Sector Laws including by cooperating with Customer's, or its Auditors' or Regulators' onsite inspections or audits. Such inspections or audits may include unrestricted rights of access and the right to relevant documentation on-site.",
+        "location": "§4.3 \"Download PDF\"",
+        "doc": "commvault__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "audit/inspection by the firm or its appointee",
+      "by competent authority",
+      "on-site access / copies",
+      "scope, procedures and frequency"
+    ],
+    "missing": [
+      "alternative assurance"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.64)"
+    ]
+  },
+  {
+    "vendor": "commvault",
+    "req": "3f",
+    "status": "met",
+    "confidence": 0.6,
+    "reason": "Found 4/4: transition period, services continue during transition, migration to new provider / in-house, duration stated. Check: relies on a referenced document not in the reviewed pack ('pursuant to the Terms').",
+    "evidence": [
+      {
+        "quote": "Exit strategy. Commvault shall continue to provide the Solutions, Professional Services, support and/or maintenance during the Term in a manner that reduces disruption for the Customer and allows the Customer to migrate to another provider and/or solution.",
+        "location": "§4.3 \"Download PDF\"",
+        "doc": "commvault__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "transition period",
+      "services continue during transition",
+      "migration to new provider / in-house",
+      "duration stated"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [
+      "relies on a referenced document not in the reviewed pack ('pursuant to the Terms')"
+    ],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.60)"
+    ]
+  },
+  {
+    "vendor": "incident_io",
+    "req": "2a",
+    "status": "met",
+    "confidence": 0.5,
+    "reason": "Found 2/2: description of services, subcontracting permitted + conditions. Check: relies on a referenced document not in the reviewed pack ('as defined in the Terms').",
+    "evidence": [
+      {
+        "quote": "incident.io will deliver the Services as defined in the Terms and any applicable Order Form and in accordance with the service levels specified in the Service Level Agreement.",
+        "location": "§2.1 \"Scope of Services and Service Level Descriptions\"",
+        "doc": "incident_io__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "To the extent that Customer is a contractor on behalf of a Third-Party Customer, Customer engages incident.io as a subcontractor. To the extent necessary to comply with DORA, Customer may assign certain rights granted to Customer in this Addendum to that Third-Party Customer with incident.io's prior written consent.",
+        "location": "§2.3 \"Scope of Services and Service Level Descriptions\"",
+        "doc": "incident_io__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "description of services",
+      "subcontracting permitted + conditions"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [
+      "relies on a referenced document not in the reviewed pack ('as defined in the Terms')"
+    ],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.50)"
+    ]
+  },
+  {
+    "vendor": "incident_io",
+    "req": "2b",
+    "status": "partial",
+    "confidence": 0.55,
+    "reason": "Found 1/2: regions/countries of service and data. Missing: advance notice of location change.",
+    "evidence": [
+      {
+        "quote": "The Services will be provided, and data will be processed, in the regions specified in incident.io's list of sub-processors online (https://incident.io/legal/sub-processors). Changes to these locations will be communicated to Customer.",
+        "location": "§4.1 \"Service Locations\"",
+        "doc": "incident_io__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "regions/countries of service and data"
+    ],
+    "missing": [
+      "advance notice of location change"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.55)"
+    ]
+  },
+  {
+    "vendor": "incident_io",
+    "req": "2c",
+    "status": "met",
+    "confidence": 0.6,
+    "reason": "Found 5/5: availability, authenticity, integrity, confidentiality, personal data. Check: relies on a referenced document not in the reviewed pack ('as specified in the Data Processing Addendum').",
+    "evidence": [
+      {
+        "quote": "incident.io will take appropriate steps to maintain the availability, authenticity, integrity, and confidentiality of data processed under the Terms, including as specified in the Data Processing Addendum.",
+        "location": "§5.1 \"Data Protection Obligations\"",
+        "doc": "incident_io__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "availability",
+      "authenticity",
+      "integrity",
+      "confidentiality",
+      "personal data"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [
+      "relies on a referenced document not in the reviewed pack ('as specified in the Data Processing Addendum')"
+    ],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.60)"
+    ]
+  },
+  {
+    "vendor": "incident_io",
+    "req": "2d",
+    "status": "partial",
+    "confidence": 0.62,
+    "reason": "Found 3/4: access/recovery/return of data, on insolvency/resolution/discontinuation, on termination. Missing: easily accessible format.",
+    "evidence": [
+      {
+        "quote": "In the event of insolvency, resolution, or discontinuation of incident.io's business operations or termination of the Terms, incident.io will take appropriate steps to enable access to, recovery of, and return of all (non-)personal data processed for Customer.",
+        "location": "§6.1 \"Data Access and Continuity\"",
+        "doc": "incident_io__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "access/recovery/return of data",
+      "on insolvency/resolution/discontinuation",
+      "on termination"
+    ],
+    "missing": [
+      "easily accessible format"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.62)"
+    ]
+  },
+  {
+    "vendor": "incident_io",
+    "req": "2e",
+    "status": "met",
+    "confidence": 0.7,
+    "reason": "Found 2/2: service levels described, updates and revisions.",
+    "evidence": [
+      {
+        "quote": "Customer will notify incident.io of any material changes to its intended use of the Services.",
+        "location": "§2.2 \"Scope of Services and Service Level Descriptions\"",
+        "doc": "incident_io__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "service levels described",
+      "updates and revisions"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "incident_io",
+    "req": "2f",
+    "status": "met",
+    "confidence": 0.7,
+    "reason": "Found 2/2: assistance with ICT incidents, cost basis stated.",
+    "evidence": [
+      {
+        "quote": "In the event of an ICT-related Incident affecting the Services provided to Customer, incident.io will assist Customer in resolving the issue. incident.io shall provide such assistance at no cost to Customer where the ICT-related Incident is attributable solely to the acts or omissions of incident.ioo. If the cause of the ICT-related Incident cannot be determined, the parties will work in good faith to determine a reasonable cost for assistance.",
+        "location": "§7.1 \"Incident Assistance\"",
+        "doc": "incident_io__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "assistance with ICT incidents",
+      "cost basis stated"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "incident_io",
+    "req": "2g",
+    "status": "partial",
+    "confidence": 0.6,
+    "reason": "Found 2/3: cooperation obligation, competent/supervisory authorities. Missing: resolution authorities. Weakened: cooperation is qualified ('reasonable assist').",
+    "evidence": [
+      {
+        "quote": "To the extent necessary for the provision of the Services, Customer (or an appointed independent third-party auditor on its behalf that has been approved by Incident.io) and the competent financial supervisory authorities may request to access, inspect, and audit incident.io's facilities, systems, and documentation, that are relevant for the Services (\"Audit\"). incident.io will cooperate and provide reasonable assistance during such an Audit.",
+        "location": "§11.6.1 \"Ongoing Monitoring and Audits\"",
+        "doc": "incident_io__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "cooperation obligation",
+      "competent/supervisory authorities"
+    ],
+    "missing": [
+      "resolution authorities"
+    ],
+    "weakened": [
+      "cooperation is qualified ('reasonable assist')"
+    ],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.60)"
+    ]
+  },
+  {
+    "vendor": "incident_io",
+    "req": "2h",
+    "status": "met",
+    "confidence": 0.6,
+    "reason": "Found 2/2: termination right, notice period.",
+    "evidence": [
+      {
+        "quote": "In addition to the circumstances set out in Section 8.2 of the Terms, Customer may terminate the Services in the following circumstances:",
+        "location": "§10.1 \"Termination\"",
+        "doc": "incident_io__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "The minimum notice period for termination will be 60 business days unless otherwise specified by regulatory requirements or in the Terms.",
+        "location": "§10.3 \"Termination\"",
+        "doc": "incident_io__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "termination right",
+      "notice period"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.60)"
+    ]
+  },
+  {
+    "vendor": "incident_io",
+    "req": "2i",
+    "status": "met",
+    "confidence": 0.7,
+    "reason": "Found 2/2: provider participates, awareness / resilience training.",
+    "evidence": [
+      {
+        "quote": "At Customer's request, incident.io's relevant personnel may be requested to participate in Customer's DORA related security training. Such participation will be limited to once per year and must be scheduled with 30 business days notice and at a time that does not disrupt incident.io's business operations.",
+        "location": "§9.1 \"ICT Security Awareness Training\"",
+        "doc": "incident_io__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "provider participates",
+      "awareness / resilience training"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "incident_io",
+    "req": "3a",
+    "status": "partial",
+    "confidence": 0.45,
+    "reason": "Found 1/2: corrective action when missed. Missing: quantitative targets. Check: relies on a referenced document not in the reviewed pack ('in accordance with the SLA').",
+    "evidence": [
+      {
+        "quote": "In the event the service levels are not met in accordance with the SLA, corrective actions will be implemented, which may include remediation measures or service credits defined by Incident.io or other remedies agreed upon between the parties.",
+        "location": "§11.2.1 \"Service Level Descriptions\"",
+        "doc": "incident_io__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "corrective action when missed"
+    ],
+    "missing": [
+      "quantitative targets"
+    ],
+    "weakened": [],
+    "notes": [
+      "relies on a referenced document not in the reviewed pack ('in accordance with the SLA')"
+    ],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.45)"
+    ]
+  },
+  {
+    "vendor": "incident_io",
+    "req": "3b",
+    "status": "met",
+    "confidence": 0.7,
+    "reason": "Found 2/2: notify of material developments, notification timing.",
+    "evidence": [
+      {
+        "quote": "incident.io will inform Customer of any material changes to its subcontracting arrangements and will implement such changes if Customer does not object to them within 30 business days after being informed thereof by incident.io.",
+        "location": "§11.3.2 \"Subcontracting\"",
+        "doc": "incident_io__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "notify of material developments",
+      "notification timing"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "incident_io",
+    "req": "3c",
+    "status": "met",
+    "confidence": 0.6,
+    "reason": "Found 3/3: business contingency plans, plans are tested, ICT security measures.",
+    "evidence": [
+      {
+        "quote": "incident.io will implement and test business contingency plans.",
+        "location": "§11.5.1 \"Business Continuity and ICT Security\"",
+        "doc": "incident_io__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "incident.io maintains the ICT security measures as outlined in the Data Processing Addendum.",
+        "location": "§11.5.2 \"Business Continuity and ICT Security\"",
+        "doc": "incident_io__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "business contingency plans",
+      "plans are tested",
+      "ICT security measures"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.60)"
+    ]
+  },
+  {
+    "vendor": "incident_io",
+    "req": "3d",
+    "status": "met",
+    "confidence": 0.7,
+    "reason": "Found 2/2: participate / cooperate, TLPT named.",
+    "evidence": [
+      {
+        "quote": "Upon Customer's request, and to the extent necessary for the Services, incident.io will participate in Customer Threat-Led Penetration Testing (\"TLPT\") efforts. Such participation will be limited to once per year and take place at a time that does not disrupt incident.io's business operations.",
+        "location": "§11.5.3 \"Business Continuity and ICT Security\"",
+        "doc": "incident_io__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "participate / cooperate",
+      "TLPT named"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "incident_io",
+    "req": "3e",
+    "status": "met",
+    "confidence": 0.6,
+    "reason": "Found 5/5: audit/inspection by the firm or its appointee, by competent authority, on-site access / copies, alternative assurance, scope, procedures and frequency.",
+    "evidence": [
+      {
+        "quote": "To the extent necessary for the provision of the Services, Customer (or an appointed independent third-party auditor on its behalf that has been approved by Incident.io) and the competent financial supervisory authorities may request to access, inspect, and audit incident.io's facilities, systems, and documentation, that are relevant for the Services (\"Audit\"). incident.io will cooperate and provide reasonable assistance during such an Audit.",
+        "location": "§11.6.1 \"Ongoing Monitoring and Audits\"",
+        "doc": "incident_io__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "If an Audit would affect the rights of other incident.io customers, the parties will agree upon alternative assurance levels. If Customer is required by applicable law to take copies of relevant documentation during an Audit, incident.io will provide such copies provided that it does not threaten the security or integrity of incident.io networks or systems or other customers' data or services.",
+        "location": "§11.6.2 \"Ongoing Monitoring and Audits\"",
+        "doc": "incident_io__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "audit/inspection by the firm or its appointee",
+      "by competent authority",
+      "on-site access / copies",
+      "alternative assurance",
+      "scope, procedures and frequency"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.60)"
+    ]
+  },
+  {
+    "vendor": "incident_io",
+    "req": "3f",
+    "status": "partial",
+    "confidence": 0.53,
+    "reason": "Found 3/4: transition period, migration to new provider / in-house, duration stated. Missing: services continue during transition. Weakened: transition is not committed ('to be agreed'). Check: transition is chargeable ('at Customer's expense').",
+    "evidence": [
+      {
+        "quote": "Subscription Fees shall continue to accrue and to be invoiced by incident.io pursuant to Section 5 of the Terms during any transition period. If Customer requires any assistance with a transition, incident.io will enter good faith negotiations with Customer regarding the provision of transition assistance services at Customer's expense.",
+        "location": "§11.7.1 \"Exit Strategy and Transition Period\"",
+        "doc": "incident_io__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "transition period",
+      "migration to new provider / in-house",
+      "duration stated"
+    ],
+    "missing": [
+      "services continue during transition"
+    ],
+    "weakened": [
+      "transition is not committed ('to be agreed')"
+    ],
+    "notes": [
+      "transition is chargeable ('at Customer's expense')"
+    ],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.53)"
+    ]
+  },
+  {
+    "vendor": "tailscale",
+    "req": "2a",
+    "status": "met",
+    "confidence": 0.6,
+    "reason": "Found 2/2: description of services, subcontracting permitted + conditions.",
+    "evidence": [
+      {
+        "quote": "Customer acknowledges and agrees that: (a) the Tailscale DPA includes a clear and complete description of all ICT services to be provided by Tailscale under the Agreement;",
+        "location": "(unnumbered)",
+        "doc": "tailscale__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "5.6 Subcontracted Services. The Tailscale DPA provisions and controls with respect to Subprocessors (Section 6 of the DPA), including objection and termination rights of Customer will also apply for purposes of \"subcontractors\" under DORA. In addition, and solely for the purpose of this DORA Addendum, Tailscale will: thoroughly vet its Subprocessors, including with respect to their security measures, location, business continuity planning, and service levels;",
+        "location": "§5.6",
+        "doc": "tailscale__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "description of services",
+      "subcontracting permitted + conditions"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.60)"
+    ]
+  },
+  {
+    "vendor": "tailscale",
+    "req": "2b",
+    "status": "met",
+    "confidence": 0.7,
+    "reason": "Found 2/2: regions/countries of service and data, advance notice of location change.",
+    "evidence": [
+      {
+        "quote": "and (b) Tailscale provides services, processes data and/or stores data in Canada, the United States, the United Kingdom and the EU. In the event of any material change to these service locations, Tailscale will notify Customer in writing at least ten (10) days in advance and provide sufficient information to enable Customer to assess the risks and impact.",
+        "location": "(unnumbered)",
+        "doc": "tailscale__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "regions/countries of service and data",
+      "advance notice of location change"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "tailscale",
+    "req": "2c",
+    "status": "partial",
+    "confidence": 0.54,
+    "reason": "Found 4/5: availability, integrity, confidentiality, personal data. Missing: authenticity. Check: relies on a referenced document not in the reviewed pack ('as described in our DPA').",
+    "evidence": [
+      {
+        "quote": "Tailscale will maintain such security measures to provide a level of protection that is appropriate to the risks concerning confidentiality, integrity, availability and resilience of our systems and the Services, while also taking into account the state of the art, implementation costs, the nature, scope and purposes of processing, as well as the probability of occurrence and the severity of the risk.",
+        "location": "§4.1",
+        "doc": "tailscale__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "availability",
+      "integrity",
+      "confidentiality",
+      "personal data"
+    ],
+    "missing": [
+      "authenticity"
+    ],
+    "weakened": [],
+    "notes": [
+      "relies on a referenced document not in the reviewed pack ('as described in our DPA')"
+    ],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.54)"
+    ]
+  },
+  {
+    "vendor": "tailscale",
+    "req": "2d",
+    "status": "not found",
+    "confidence": 0.85,
+    "reason": "No clause on this topic in the documents reviewed.",
+    "evidence": [],
+    "found": [],
+    "missing": [
+      "access/recovery/return of data",
+      "on insolvency/resolution/discontinuation",
+      "on termination",
+      "easily accessible format"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "tailscale",
+    "req": "2e",
+    "status": "met",
+    "confidence": 0.6,
+    "reason": "Found 2/2: service levels described, updates and revisions. Check: relies on a referenced document not in the reviewed pack ('as described in the Agreement').",
+    "evidence": [
+      {
+        "quote": "5.1 Service levels;",
+        "location": "§5.1",
+        "doc": "tailscale__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "service levels described",
+      "updates and revisions"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [
+      "relies on a referenced document not in the reviewed pack ('as described in the Agreement')"
+    ],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.60)"
+    ]
+  },
+  {
+    "vendor": "tailscale",
+    "req": "2f",
+    "status": "not found",
+    "confidence": 0.55,
+    "reason": "On-topic clauses exist but none contains the required elements.",
+    "evidence": [
+      {
+        "quote": "Tailscale will implement, maintain and routinely test security incident, business continuity and disaster recovery policies, plans and procedures with a view to maximizing availability and minimizing business and service disruptions.",
+        "location": "§5.2",
+        "doc": "tailscale__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [],
+    "missing": [
+      "assistance with ICT incidents",
+      "cost basis stated"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.55)"
+    ]
+  },
+  {
+    "vendor": "tailscale",
+    "req": "2g",
+    "status": "met",
+    "confidence": 0.6,
+    "reason": "Found 3/3: cooperation obligation, competent/supervisory authorities, resolution authorities.",
+    "evidence": [
+      {
+        "quote": "Regulatory Cooperation. Upon your reasonable request and at your expense, Tailscale will timely and diligently cooperate with any competent authority having legal jurisdiction over your financial regulated activities to the extent required by applicable law, provided that all Tailscale Confidential Information and the confidential information of other customers shall be fully protected to the fullest extent permitted by applicable law.",
+        "location": "(unnumbered)",
+        "doc": "tailscale__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "and ensure they are required to grant to Customer and its relevant competent and resolution authorities adequate rights of access, inspection and audit consistent with DORA.",
+        "location": "§5.6",
+        "doc": "tailscale__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "cooperation obligation",
+      "competent/supervisory authorities",
+      "resolution authorities"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.60)"
+    ]
+  },
+  {
+    "vendor": "tailscale",
+    "req": "2h",
+    "status": "partial",
+    "confidence": 0.55,
+    "reason": "Found 1/2: termination right. Missing: notice period.",
+    "evidence": [
+      {
+        "quote": "The Tailscale DPA provisions and controls with respect to Subprocessors (Section 6 of the DPA), including objection and termination rights of Customer will also apply for purposes of \"subcontractors\" under DORA.",
+        "location": "§5.6",
+        "doc": "tailscale__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "termination right"
+    ],
+    "missing": [
+      "notice period"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.55)"
+    ]
+  },
+  {
+    "vendor": "tailscale",
+    "req": "2i",
+    "status": "met",
+    "confidence": 0.6,
+    "reason": "Found 2/2: provider participates, awareness / resilience training. Check: participation carries fees ('at your expense').",
+    "evidence": [
+      {
+        "quote": "4.3 Training Programs. No more than once every twelve (12) calendar months, upon at least thirty (30) days prior notice and at your expense and request, we will designate no more than two (2) Tailscale employees to participate in security awareness programs or digital operational resilience training related to your information security.",
+        "location": "§4.3",
+        "doc": "tailscale__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "provider participates",
+      "awareness / resilience training"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [
+      "participation carries fees ('at your expense')"
+    ],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.60)"
+    ]
+  },
+  {
+    "vendor": "tailscale",
+    "req": "3a",
+    "status": "not found",
+    "confidence": 0.55,
+    "reason": "On-topic clauses exist but none contains the required elements.",
+    "evidence": [
+      {
+        "quote": "5.1 Service levels;",
+        "location": "§5.1",
+        "doc": "tailscale__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [],
+    "missing": [
+      "quantitative targets",
+      "corrective action when missed"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.55)"
+    ]
+  },
+  {
+    "vendor": "tailscale",
+    "req": "3b",
+    "status": "met",
+    "confidence": 0.7,
+    "reason": "Found 2/2: notify of material developments, notification timing.",
+    "evidence": [
+      {
+        "quote": "In the event of any material change to these service locations, Tailscale will notify Customer in writing at least ten (10) days in advance and provide sufficient information to enable Customer to assess the risks and impact.",
+        "location": "(unnumbered)",
+        "doc": "tailscale__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "notify of material developments",
+      "notification timing"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "tailscale",
+    "req": "3c",
+    "status": "met",
+    "confidence": 0.6,
+    "reason": "Found 3/3: business contingency plans, plans are tested, ICT security measures.",
+    "evidence": [
+      {
+        "quote": "5.2 Business continuity. Tailscale will implement, maintain and routinely test security incident, business continuity and disaster recovery policies, plans and procedures with a view to maximizing availability and minimizing business and service disruptions.",
+        "location": "§5.2",
+        "doc": "tailscale__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "In addition, and solely for the purpose of this DORA Addendum, Tailscale will: thoroughly vet its Subprocessors, including with respect to their security measures, location, business continuity planning, and service levels;",
+        "location": "§5.6",
+        "doc": "tailscale__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "business contingency plans",
+      "plans are tested",
+      "ICT security measures"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.60)"
+    ]
+  },
+  {
+    "vendor": "tailscale",
+    "req": "3d",
+    "status": "met",
+    "confidence": 0.7,
+    "reason": "Found 2/2: participate / cooperate, TLPT named.",
+    "evidence": [
+      {
+        "quote": "5.3 TLPT Cooperation. Tailscale will fully participate and cooperate in Customer threat-led penetration testing (TLPT) programs pursuant to Articles 26 and 27 DORA, provided such testing does not impact or compromise the security, integrity or availability of the Services.",
+        "location": "§5.3",
+        "doc": "tailscale__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "participate / cooperate",
+      "TLPT named"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "tailscale",
+    "req": "3e",
+    "status": "partial",
+    "confidence": 0.64,
+    "reason": "Found 4/5: audit/inspection by the firm or its appointee, by competent authority, on-site access / copies, alternative assurance. Missing: scope, procedures and frequency.",
+    "evidence": [
+      {
+        "quote": "Tailscale acknowledges and will cooperate with Customer's right to monitor, on an ongoing basis, Tailscale's performance under the Agreement, which may entail rights of access, inspection, audit, and the right to make on-site copies of relevant documents. Such rights may be exercised by Customer, its competent authority, or an appointed third party.",
+        "location": "§5.4",
+        "doc": "tailscale__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "audit/inspection by the firm or its appointee",
+      "by competent authority",
+      "on-site access / copies",
+      "alternative assurance"
+    ],
+    "missing": [
+      "scope, procedures and frequency"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.64)"
+    ]
+  },
+  {
+    "vendor": "tailscale",
+    "req": "3f",
+    "status": "partial",
+    "confidence": 0.53,
+    "reason": "Found 3/4: transition period, services continue during transition, duration stated. Missing: migration to new provider / in-house. Check: transition is chargeable ('at Customer's expense').",
+    "evidence": [
+      {
+        "quote": "Tailscale shall cooperate and provide all reasonable assistance to Customer (at Customer's expense) to smoothly transition from the Services, including transferring to Customer or its designee all Confidential Information, Personal Data, and related materials, for a transition period that will not exceed thirty (30) days after the effective date of termination or expiration, unless the transition cannot be performed in that period or the parties agree otherwise in writing.",
+        "location": "§5.5",
+        "doc": "tailscale__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "transition period",
+      "services continue during transition",
+      "duration stated"
+    ],
+    "missing": [
+      "migration to new provider / in-house"
+    ],
+    "weakened": [],
+    "notes": [
+      "transition is chargeable ('at Customer's expense')"
+    ],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.53)"
+    ]
+  },
+  {
+    "vendor": "amplitude",
+    "req": "2a",
+    "status": "partial",
+    "confidence": 0.65,
+    "reason": "Found 1/2: description of services. Missing: subcontracting permitted + conditions.",
+    "evidence": [
+      {
+        "quote": "Description of all functions and ICT services - Art.",
+        "location": "§A \"Agreement to DORA's Key Contractual Provisions\"",
+        "doc": "amplitude__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "description of services"
+    ],
+    "missing": [
+      "subcontracting permitted + conditions"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": true,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.65)"
+    ]
+  },
+  {
+    "vendor": "amplitude",
+    "req": "2b",
+    "status": "partial",
+    "confidence": 0.65,
+    "reason": "Found 1/2: regions/countries of service and data. Missing: advance notice of location change.",
+    "evidence": [
+      {
+        "quote": "The locations where Amplitude Services are provided, the Amplitude subprocessor functions and location of the ICT services are set forth at https://amplitude.com/subprocessor-list.",
+        "location": "§B \"Agreement to DORA's Key Contractual Provisions\"",
+        "doc": "amplitude__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "regions/countries of service and data"
+    ],
+    "missing": [
+      "advance notice of location change"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": true,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.65)"
+    ]
+  },
+  {
+    "vendor": "amplitude",
+    "req": "2c",
+    "status": "met",
+    "confidence": 0.9,
+    "reason": "Found 5/5: availability, authenticity, integrity, confidentiality, personal data.",
+    "evidence": [
+      {
+        "quote": "As set forth in Annex II of the Data Processing Addendum between Amplitude and Customer, Amplitude will employ and maintain security protections in accordance with industry standards, including but not limited to technical and organizational measures to protect the availability, authenticity, integrity, and confidentiality of Customer Data.",
+        "location": "§C \"Agreement to DORA's Key Contractual Provisions\"",
+        "doc": "amplitude__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "availability",
+      "authenticity",
+      "integrity",
+      "confidentiality",
+      "personal data"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": true,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "amplitude",
+    "req": "2d",
+    "status": "partial",
+    "confidence": 0.55,
+    "reason": "Found 2/4: access/recovery/return of data, on termination. Missing: on insolvency/resolution/discontinuation, easily accessible format.",
+    "evidence": [
+      {
+        "quote": "(Data recovery);",
+        "location": "§3 \"Costs & Fees on Termination\"",
+        "doc": "amplitude__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "access/recovery/return of data",
+      "on termination"
+    ],
+    "missing": [
+      "on insolvency/resolution/discontinuation",
+      "easily accessible format"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.55)"
+    ]
+  },
+  {
+    "vendor": "amplitude",
+    "req": "2e",
+    "status": "met",
+    "confidence": 0.9,
+    "reason": "Found 2/2: service levels described, updates and revisions.",
+    "evidence": [
+      {
+        "quote": "Service Level Descriptions - Art.",
+        "location": "§E \"Agreement to DORA's Key Contractual Provisions\"",
+        "doc": "amplitude__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "service levels described",
+      "updates and revisions"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": true,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "amplitude",
+    "req": "2f",
+    "status": "met",
+    "confidence": 0.8,
+    "reason": "Found 2/2: assistance with ICT incidents, cost basis stated.",
+    "evidence": [
+      {
+        "quote": "Assistance in the Event of ICT Incident - Art.",
+        "location": "§F \"Agreement to DORA's Key Contractual Provisions\"",
+        "doc": "amplitude__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "(Assistance with an ICT Incident) for assistance beyond the scope of Amplitude Services Agreement (any additional assistance and associated costs beyond the scope of the Agreement to be determined ex-ante (in advance) and mutually agreed by the parties);",
+        "location": "§3 \"Costs & Fees on Termination\"",
+        "doc": "amplitude__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "assistance with ICT incidents",
+      "cost basis stated"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": true,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "amplitude",
+    "req": "2g",
+    "status": "partial",
+    "confidence": 0.6,
+    "reason": "Found 2/3: competent/supervisory authorities, resolution authorities. Missing: cooperation obligation.",
+    "evidence": [
+      {
+        "quote": "\"Regulator\" means a government, regulatory body, or competent authority with binding authority to regulate Customer's activities as a Financial Entity, or resolution authority with respect to Customer.",
+        "location": "§1 \"Definitions\"",
+        "doc": "amplitude__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "competent/supervisory authorities",
+      "resolution authorities"
+    ],
+    "missing": [
+      "cooperation obligation"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.60)"
+    ]
+  },
+  {
+    "vendor": "amplitude",
+    "req": "2h",
+    "status": "met",
+    "confidence": 0.8,
+    "reason": "Found 2/2: termination right, notice period.",
+    "evidence": [
+      {
+        "quote": "Termination Rights - Art.",
+        "location": "§H \"Agreement to DORA's Key Contractual Provisions\"",
+        "doc": "amplitude__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "The periods for notice of termination specified in the Agreement shall remain unaffected.",
+        "location": "§1 \"Agreement to DORA's Key Contractual Provisions\"",
+        "doc": "amplitude__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "termination right",
+      "notice period"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": true,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "amplitude",
+    "req": "2i",
+    "status": "met",
+    "confidence": 0.9,
+    "reason": "Found 2/2: provider participates, awareness / resilience training.",
+    "evidence": [
+      {
+        "quote": "Where additional training is required, Customer may, subject to mutually agreed terms, request Amplitude to participate in Customer's virtual security awareness programs or digital operational resilience training where appropriate.",
+        "location": "§I \"Agreement to DORA's Key Contractual Provisions\"",
+        "doc": "amplitude__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "provider participates",
+      "awareness / resilience training"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": true,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "amplitude",
+    "req": "3a",
+    "status": "not found",
+    "confidence": 0.55,
+    "reason": "On-topic clauses exist but none contains the required elements.",
+    "evidence": [
+      {
+        "quote": "Service Level Descriptions - Art.",
+        "location": "§E \"Agreement to DORA's Key Contractual Provisions\"",
+        "doc": "amplitude__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [],
+    "missing": [
+      "quantitative targets",
+      "corrective action when missed"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.55)"
+    ]
+  },
+  {
+    "vendor": "amplitude",
+    "req": "3b",
+    "status": "met",
+    "confidence": 0.6,
+    "reason": "Found 2/2: notify of material developments, notification timing.",
+    "evidence": [
+      {
+        "quote": "Amplitude shall notify Customer of any events that have a material impact on the availability of Amplitude Services.",
+        "location": "§E \"Agreement to DORA's Key Contractual Provisions\"",
+        "doc": "amplitude__dora_addendum",
+        "verified": true
+      },
+      {
+        "quote": "If Amplitude becomes aware of an ICT Incident, Amplitude will promptly notify Customer without undue delay Amplitude shall promptly take reasonable steps to investigate, identify the cause of an ICT Incident, mitigate and remediate any ICT Incident,.",
+        "location": "§F \"Agreement to DORA's Key Contractual Provisions\"",
+        "doc": "amplitude__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "notify of material developments",
+      "notification timing"
+    ],
+    "missing": [],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "low confidence (0.60)"
+    ]
+  },
+  {
+    "vendor": "amplitude",
+    "req": "3c",
+    "status": "partial",
+    "confidence": 0.5,
+    "reason": "Found 1/3: ICT security measures. Missing: business contingency plans, plans are tested.",
+    "evidence": [
+      {
+        "quote": "As set forth in Annex II of the Data Processing Addendum between Amplitude and Customer, Amplitude will employ and maintain security protections in accordance with industry standards, including but not limited to technical and organizational measures to protect the availability, authenticity, integrity, and confidentiality of Customer Data.",
+        "location": "§C \"Agreement to DORA's Key Contractual Provisions\"",
+        "doc": "amplitude__dora_addendum",
+        "verified": true
+      }
+    ],
+    "found": [
+      "ICT security measures"
+    ],
+    "missing": [
+      "business contingency plans",
+      "plans are tested"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": true,
+    "review_reasons": [
+      "partial",
+      "low confidence (0.50)"
+    ]
+  },
+  {
+    "vendor": "amplitude",
+    "req": "3d",
+    "status": "not found",
+    "confidence": 0.85,
+    "reason": "No clause on this topic in the documents reviewed.",
+    "evidence": [],
+    "found": [],
+    "missing": [
+      "participate / cooperate",
+      "TLPT named"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "amplitude",
+    "req": "3e",
+    "status": "not found",
+    "confidence": 0.85,
+    "reason": "No clause on this topic in the documents reviewed.",
+    "evidence": [],
+    "found": [],
+    "missing": [
+      "audit/inspection by the firm or its appointee",
+      "by competent authority",
+      "on-site access / copies",
+      "alternative assurance",
+      "scope, procedures and frequency"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "vendor": "amplitude",
+    "req": "3f",
+    "status": "not found",
+    "confidence": 0.85,
+    "reason": "No clause on this topic in the documents reviewed.",
+    "evidence": [],
+    "found": [],
+    "missing": [
+      "transition period",
+      "services continue during transition",
+      "migration to new provider / in-house",
+      "duration stated"
+    ],
+    "weakened": [],
+    "notes": [],
+    "explicit_cite": false,
+    "needs_review": false,
+    "review_reasons": []
+  }
+]

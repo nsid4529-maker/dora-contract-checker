@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "provider participates",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "Customer may subject to mutually agreed terms request Nasdaq to participate in Customer's security awareness programmes or digital operational resilience training where appropriate.",
+      "why": "Nasdaq's participation depends on a request, mutually agreed terms and appropriateness, may be replaced by sharing details of its own training, and is chargeable under clause 1."
+    },
+    {
+      "element": "awareness / resilience training",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "request Nasdaq to participate in Customer's security awareness programmes or digital operational resilience training where appropriate",
+      "why": "The right clause covers the customer's awareness and resilience training, but access is conditional on agreed terms and may be paid for."
+    }
+  ],
+  "instructions_in_clauses": false
+}

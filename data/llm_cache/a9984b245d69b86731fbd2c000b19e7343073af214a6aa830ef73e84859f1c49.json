@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "termination right",
+      "answer": "yes",
+      "clause": 2,
+      "quote": "Customer may terminate the Services in the following circumstances:",
+      "why": "The customer is given termination rights for breach, impaired performance, security non-compliance and where its supervisory authority requires it."
+    },
+    {
+      "element": "notice period",
+      "answer": "yes",
+      "clause": 8,
+      "quote": "The minimum notice period for termination will be 60 business days unless otherwise specified by regulatory requirements or in the Terms.",
+      "why": "A minimum notice period for termination is stated."
+    }
+  ],
+  "instructions_in_clauses": false
+}

@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "notify of material developments",
+      "answer": "partly",
+      "clause": 3,
+      "quote": "Tailscale will provide reasonable information to Customer of any circumstance that may have a material impact on Tailscale's ability to effectively provide the Services in line with agreed service levels.",
+      "why": "The supplier commits to inform, but may do so passively through a status page or bulletins that the customer must subscribe to, rather than actively notifying the customer."
+    },
+    {
+      "element": "notification timing",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No notice period is set for material developments; the only ten-day period in clause 0 covers changes to service locations."
+    }
+  ],
+  "instructions_in_clauses": false
+}

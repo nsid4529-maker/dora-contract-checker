@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "description of services",
+      "answer": "partly",
+      "clause": 3,
+      "quote": "Pursuant to Art. 30(2)(a) of DORA, a description of the Company Services is included in the Contract Documents. See specifically the Order and Business Unit Terms.",
+      "why": "The addendum only points to the Order and Business Unit Terms, so whether the description is clear and complete cannot be checked here."
+    },
+    {
+      "element": "subcontracting permitted + conditions",
+      "answer": "yes",
+      "clause": 4,
+      "quote": "(i) Pursuant to Art. 4(1)(a) of the Subcontractor Supplement, Company is responsible for the provision of Company Services by the subcontractors; (ii) Pursuant to Art. 4(1)(b) of the Subcontractor Supplement, Company shall monitor all subcontracted ICT services supporting a critical or important function to ensure compliance with the Agreement,",
+      "why": "Subcontracting is allowed, and the supplier commits to detailed conditions on responsibility, monitoring, location, continuity and audit for subcontracted critical services."
+    }
+  ],
+  "instructions_in_clauses": false
+}

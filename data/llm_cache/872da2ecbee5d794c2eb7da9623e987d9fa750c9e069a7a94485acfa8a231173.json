@@ -1,0 +1,33 @@
+{
+  "elements": [
+    {
+      "element": "access/recovery/return of data",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "ICE will provide such services as it has agreed with Subscriber in writing are reasonably necessary for a Regulated Service Recipient to access, recover and obtain in an easily accessible format Regulated Service Recipient Data within ICE's control",
+      "why": "ICE commits only to services separately agreed in writing, limited to data in its control, and the customer pays for retrieval."
+    },
+    {
+      "element": "on insolvency/resolution/discontinuation",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "or the insolvency, resolution or discontinuation of the business operations of ICE",
+      "why": "The clause expressly applies on ICE's insolvency, resolution or discontinuation of business."
+    },
+    {
+      "element": "on termination",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "in the event of termination of the Agreement for any reason",
+      "why": "The clause expressly applies on termination of the agreement for any reason."
+    },
+    {
+      "element": "easily accessible format",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "access, recover and obtain in an easily accessible format Regulated Service Recipient Data",
+      "why": "The clause requires data to be obtained in an easily accessible format."
+    }
+  ],
+  "instructions_in_clauses": false
+}

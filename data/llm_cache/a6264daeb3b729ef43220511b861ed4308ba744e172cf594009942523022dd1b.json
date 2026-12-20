@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "notify of material developments",
+      "answer": "partly",
+      "clause": 3,
+      "quote": "Tailscale will provide reasonable information to Customer of any circumstance that may have a material impact on Tailscale's ability to effectively provide the Services in line with agreed service levels.",
+      "why": "The duty exists, but it may be met passively through status pages or bulletins, and the customer must subscribe to receive them."
+    },
+    {
+      "element": "notification timing",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "In the event of any material change to these service locations, Tailscale will notify Customer in writing at least ten (10) days in advance",
+      "why": "A notice period is set only for changes to service locations; the general material-impact notice has no timing."
+    }
+  ],
+  "instructions_in_clauses": false
+}

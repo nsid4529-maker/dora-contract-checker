@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "participate / cooperate",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "Upon written request from Customer Everpure shall participate in and cooperate with the Customer on their 'threat-led penetration testing'",
+      "why": "The supplier commits to participate and cooperate, but only on written request and only if the customer pays on a time and material basis, without promising full cooperation."
+    },
+    {
+      "element": "TLPT named",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "'threat-led penetration testing' (\"TLTP\")",
+      "why": "The clause names threat-led penetration testing and defines it in line with the TLPT framework."
+    }
+  ],
+  "instructions_in_clauses": false
+}

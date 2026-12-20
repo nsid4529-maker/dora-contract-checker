@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "termination right",
+      "answer": "yes",
+      "clause": 7,
+      "quote": "Customer may terminate, with reasonable notice, an Online Service under the following scenarios: a. At the express direction of a Regulator; b. Upon Microsoft's breach of applicable law, regulations or its obligations under this Amendment;",
+      "why": "The customer has an express right to terminate in several scenarios, including at a regulator's direction and on Microsoft's breach."
+    },
+    {
+      "element": "notice period",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "\"Reasonable written notice\" as used in Section 6 of the FSA will be interpreted in accordance with the guidance and expectations of Regulators.",
+      "why": "Notice is tied to regulators' expectations but no minimum period is stated, and Microsoft's own termination rights (clauses 10, 14 and 25) set no minimum notice."
+    }
+  ],
+  "instructions_in_clauses": false
+}

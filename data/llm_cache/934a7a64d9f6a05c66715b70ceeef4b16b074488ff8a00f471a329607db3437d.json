@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "regions/countries of service and data",
+      "answer": "yes",
+      "clause": 2,
+      "quote": "The locations (i.e., the regions or countries) where the Company Services will be provided and where Customer Content is to be processed, including the storage location, are set out in the sub-processor list",
+      "why": "The supplier commits to stating the service, processing and storage regions or countries in a referenced sub-processor list."
+    },
+    {
+      "element": "advance notice of location change",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "Customer shall be notified of material changes to subcontracting arrangement subject to Customer registering for the RSS notifications in accordance with the DPA.",
+      "why": "Notice covers only material subcontracting changes, depends on RSS registration, and is not stated to be given in advance of location changes."
+    }
+  ],
+  "instructions_in_clauses": false
+}

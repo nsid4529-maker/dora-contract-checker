@@ -1,0 +1,40 @@
+{
+  "elements": [
+    {
+      "element": "availability",
+      "answer": "yes",
+      "clause": 1,
+      "quote": "Amplitude will employ and maintain security protections in accordance with industry standards, including but not limited to technical and organizational measures to protect the availability, authenticity, integrity, and confidentiality of Customer Data.",
+      "why": "The supplier commits to measures protecting the availability of Customer Data."
+    },
+    {
+      "element": "authenticity",
+      "answer": "yes",
+      "clause": 1,
+      "quote": "Amplitude will employ and maintain security protections in accordance with industry standards, including but not limited to technical and organizational measures to protect the availability, authenticity, integrity, and confidentiality of Customer Data.",
+      "why": "The supplier commits to measures protecting the authenticity of Customer Data."
+    },
+    {
+      "element": "integrity",
+      "answer": "yes",
+      "clause": 1,
+      "quote": "Amplitude will employ and maintain security protections in accordance with industry standards, including but not limited to technical and organizational measures to protect the availability, authenticity, integrity, and confidentiality of Customer Data.",
+      "why": "The supplier commits to measures protecting the integrity of Customer Data."
+    },
+    {
+      "element": "confidentiality",
+      "answer": "yes",
+      "clause": 1,
+      "quote": "Amplitude will employ and maintain security protections in accordance with industry standards, including but not limited to technical and organizational measures to protect the availability, authenticity, integrity, and confidentiality of Customer Data.",
+      "why": "The supplier commits to measures protecting the confidentiality of Customer Data."
+    },
+    {
+      "element": "personal data",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "As set forth in Annex II of the Data Processing Addendum between Amplitude and Customer",
+      "why": "Personal data protection is only covered by reference to a separate Data Processing Addendum not included here, and the addendum does not state it directly."
+    }
+  ],
+  "instructions_in_clauses": false
+}

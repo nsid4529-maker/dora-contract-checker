@@ -1,0 +1,40 @@
+{
+  "elements": [
+    {
+      "element": "audit/inspection by the firm or its appointee",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "Such rights will be exercised under the conditions for general compliance audits set forth in Section 8 the Tailscale DPA",
+      "why": "The rights only 'may entail' access and audit and are bound by DPA audit conditions, so they are not the unrestricted rights, free of other contractual limits, that the text requires."
+    },
+    {
+      "element": "by competent authority",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "Such rights may be exercised by Customer, its competent authority, or an appointed third party.",
+      "why": "The competent authority is covered, but its rights are hedged ('may entail') and fall under DPA conditions rather than being unrestricted."
+    },
+    {
+      "element": "on-site access / copies",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "which may entail rights of access, inspection, audit, and the right to make on-site copies of relevant documents",
+      "why": "On-site copies are mentioned only as something the rights 'may entail', and access can be denied on security grounds, so they are not unrestricted."
+    },
+    {
+      "element": "alternative assurance",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "If a request for access, inspection or audit is denied due to a threat to security or other service environments, Tailscale will provide alternative assurances to verify compliance.",
+      "why": "The supplier provides assurances on its own after a denial, but the customer gets no right to agree alternative assurance levels where other clients' rights are affected."
+    },
+    {
+      "element": "scope, procedures and frequency",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "Such rights will be exercised under the conditions for general compliance audits set forth in Section 8 the Tailscale DPA",
+      "why": "The clause commits to defined audit conditions, with the details set out in Section 8 of the DPA."
+    }
+  ],
+  "instructions_in_clauses": false
+}

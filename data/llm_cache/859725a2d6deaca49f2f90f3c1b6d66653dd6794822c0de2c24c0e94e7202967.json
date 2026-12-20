@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "termination right",
+      "answer": "partly",
+      "clause": 2,
+      "quote": "Customer may terminate only if the deficiency remains uncured at the expiration of the Cure Period.",
+      "why": "The customer can terminate in listed scenarios, including all Art. 28(7) cases, but breach termination requires an audit finding and is cancelled if the supplier cures within 30 days."
+    },
+    {
+      "element": "notice period",
+      "answer": "yes",
+      "clause": 2,
+      "quote": "Customer may terminate a Company Service upon thirty (30) days' prior written notice pursuant to one of the scenarios listed below.",
+      "why": "The clause sets a defined 30-day minimum notice period for termination."
+    }
+  ],
+  "instructions_in_clauses": false
+}

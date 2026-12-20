@@ -1,0 +1,40 @@
+{
+  "elements": [
+    {
+      "element": "availability",
+      "answer": "partly",
+      "clause": 2,
+      "quote": "Company's obligations with regard to the availability, authenticity, integrity, and confidentiality in relation to the protection of data, including personal data",
+      "why": "The clause only points to the DPA and Agreement for this obligation, and those terms are not included here."
+    },
+    {
+      "element": "authenticity",
+      "answer": "partly",
+      "clause": 2,
+      "quote": "Company's obligations with regard to the availability, authenticity, integrity, and confidentiality in relation to the protection of data, including personal data",
+      "why": "Authenticity is covered only by a cross-reference to outside documents, not by a stated commitment."
+    },
+    {
+      "element": "integrity",
+      "answer": "partly",
+      "clause": 2,
+      "quote": "Company's obligations with regard to the availability, authenticity, integrity, and confidentiality in relation to the protection of data, including personal data",
+      "why": "Integrity obligations are deferred to the DPA and Agreement rather than set out in these clauses."
+    },
+    {
+      "element": "confidentiality",
+      "answer": "partly",
+      "clause": 2,
+      "quote": "Company's obligations with regard to the availability, authenticity, integrity, and confidentiality in relation to the protection of data, including personal data",
+      "why": "Data confidentiality appears only as a cross-reference to outside documents, plus a narrow audit-time protection."
+    },
+    {
+      "element": "personal data",
+      "answer": "partly",
+      "clause": 2,
+      "quote": "Company's obligations with regard to the availability, authenticity, integrity, and confidentiality in relation to the protection of data, including personal data",
+      "why": "Personal data protection is referenced but its terms sit in the DPA, which is not included here."
+    }
+  ],
+  "instructions_in_clauses": false
+}

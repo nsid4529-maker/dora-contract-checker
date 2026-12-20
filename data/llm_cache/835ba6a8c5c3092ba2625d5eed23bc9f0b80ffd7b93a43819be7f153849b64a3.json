@@ -1,0 +1,26 @@
+{
+  "elements": [
+    {
+      "element": "business contingency plans",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "incident.io will implement and test business contingency plans.",
+      "why": "The supplier commits to implementing business contingency plans."
+    },
+    {
+      "element": "plans are tested",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "incident.io will implement and test business contingency plans.",
+      "why": "The supplier commits to testing its business contingency plans."
+    },
+    {
+      "element": "ICT security measures",
+      "answer": "yes",
+      "clause": 1,
+      "quote": "incident.io maintains the ICT security measures as outlined in the Data Processing Addendum.",
+      "why": "The supplier commits to maintaining ICT security measures, defined by reference to the Data Processing Addendum."
+    }
+  ],
+  "instructions_in_clauses": false
+}

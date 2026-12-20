@@ -1,0 +1,40 @@
+{
+  "elements": [
+    {
+      "element": "availability",
+      "answer": "yes",
+      "clause": 1,
+      "quote": "keep them available for Recipient's and Recipient's Customer",
+      "why": "DBAG commits to keeping the customer's data available."
+    },
+    {
+      "element": "authenticity",
+      "answer": "yes",
+      "clause": 1,
+      "quote": "DBAG has implemented and maintains technical and operational measures directed at maintaining the authenticity, integrity and confidentiality of Recipient's and Recipient's Customer data",
+      "why": "DBAG commits to maintaining measures that protect data authenticity."
+    },
+    {
+      "element": "integrity",
+      "answer": "yes",
+      "clause": 1,
+      "quote": "DBAG has implemented and maintains technical and operational measures directed at maintaining the authenticity, integrity and confidentiality of Recipient's and Recipient's Customer data",
+      "why": "DBAG commits to maintaining measures that protect data integrity."
+    },
+    {
+      "element": "confidentiality",
+      "answer": "yes",
+      "clause": 1,
+      "quote": "DBAG has implemented and maintains technical and operational measures directed at maintaining the authenticity, integrity and confidentiality of Recipient's and Recipient's Customer data",
+      "why": "DBAG commits to maintaining measures that protect data confidentiality."
+    },
+    {
+      "element": "personal data",
+      "answer": "yes",
+      "clause": 1,
+      "quote": "including personal data (if any)",
+      "why": "The data protection commitment expressly extends to personal data."
+    }
+  ],
+  "instructions_in_clauses": false
+}

@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "quantitative targets",
+      "answer": "partly",
+      "clause": 4,
+      "quote": "Service level response times for responding to errors in the Licensed Software are clearly set out in the Software Support Terms",
+      "why": "Only error response times are covered, by reference to other terms, and they depend on the support level selected, so no precise targets appear here."
+    },
+    {
+      "element": "corrective action when missed",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause provides remedies or corrective actions when service levels are not met."
+    }
+  ],
+  "instructions_in_clauses": false
+}

@@ -1,0 +1,26 @@
+{
+  "elements": [
+    {
+      "element": "cooperation obligation",
+      "answer": "partly",
+      "clause": 3,
+      "quote": "Commvault shall participate and fully cooperate with regards to Customer's right to monitor the Solutions under applicable Financial-Sector Laws including by cooperating with Customer's, or its Auditors' or Regulators' onsite inspections or audits.",
+      "why": "Commvault promises full cooperation only for monitoring, inspections and audits, and those are subject to conditions such as notice, agreed scope and no undue disruption."
+    },
+    {
+      "element": "competent/supervisory authorities",
+      "answer": "partly",
+      "clause": 3,
+      "quote": "including by cooperating with Customer's, or its Auditors' or Regulators' onsite inspections or audits.",
+      "why": "Regulators, defined to include competent authorities, are covered, but only for inspections and audits."
+    },
+    {
+      "element": "resolution authorities",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "its regulators and competent and/or resolution authorities (\"Regulators\") have comprehensive rights of directives, instructions, and monitoring vis-à-vis Commvault",
+      "why": "Resolution authorities are included as Regulators, but the cooperation duty owed to them is limited to monitoring and inspections."
+    }
+  ],
+  "instructions_in_clauses": false
+}

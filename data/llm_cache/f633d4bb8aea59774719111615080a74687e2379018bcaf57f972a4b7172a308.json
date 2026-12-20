@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "termination right",
+      "answer": "yes",
+      "clause": 2,
+      "quote": "Customer may also terminate the Agreement immediately upon written notice if: it is necessary to comply with applicable law, including any of the circumstances set out in Article 28(7) of DORA; directed by a competent authority of Customer",
+      "why": "The customer gets termination rights for regulatory grounds, including when a competent authority directs it, on top of the Agreement's other termination rights."
+    },
+    {
+      "element": "notice period",
+      "answer": "partly",
+      "clause": 2,
+      "quote": "Customer may also terminate the Agreement immediately upon written notice",
+      "why": "Only immediate notice for the customer's regulatory termination is stated; no minimum notice periods are set for other termination, such as termination by the supplier."
+    }
+  ],
+  "instructions_in_clauses": false
+}

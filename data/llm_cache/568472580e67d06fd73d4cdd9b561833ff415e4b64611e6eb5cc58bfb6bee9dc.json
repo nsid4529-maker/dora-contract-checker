@@ -1,0 +1,33 @@
+{
+  "elements": [
+    {
+      "element": "transition period",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "Upon termination of the Agreement other than where we terminate for cause, and where reasonably requested by you, we will provide you with reasonable transition services",
+      "why": "A transition period exists, but it applies only on request, not when the supplier terminates for cause, and it is paid for."
+    },
+    {
+      "element": "services continue during transition",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "we will provide you with reasonable transition services to the extent necessary to assist you with your smooth transition",
+      "why": "The supplier offers limited transition assistance but does not clearly commit to keep providing the existing services."
+    },
+    {
+      "element": "migration to new provider / in-house",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "to assist you with your smooth transition from our Licensed Software and associated services to an alternative provider",
+      "why": "Migration to another provider is supported, but in-house solutions are not mentioned and the help is conditional and charged."
+    },
+    {
+      "element": "duration stated",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "for a maximum period of six months from the date of termination",
+      "why": "Only a six-month maximum is set, with the actual duration left to a future Statement of Work, so no minimum period is guaranteed."
+    }
+  ],
+  "instructions_in_clauses": false
+}

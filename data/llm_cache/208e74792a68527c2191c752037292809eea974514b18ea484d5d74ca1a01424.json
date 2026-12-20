@@ -1,0 +1,26 @@
+{
+  "elements": [
+    {
+      "element": "business contingency plans",
+      "answer": "yes",
+      "clause": 3,
+      "quote": "Company has in place and tests business contingency and continuity plans as provided in Section 10 of the Security Exhibit.",
+      "why": "The supplier states that it has business contingency and continuity plans in place."
+    },
+    {
+      "element": "plans are tested",
+      "answer": "yes",
+      "clause": 3,
+      "quote": "Company has in place and tests business contingency and continuity plans as provided in Section 10 of the Security Exhibit.",
+      "why": "The supplier states that it tests these plans."
+    },
+    {
+      "element": "ICT security measures",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "Pursuant to Art. 30(3)(c) of DORA, a list of certifications for the Cloud Services are available in the Trust Center",
+      "why": "The clause only points to a list of certifications and does not commit the supplier to maintain appropriate ICT security measures, tools and policies."
+    }
+  ],
+  "instructions_in_clauses": false
+}

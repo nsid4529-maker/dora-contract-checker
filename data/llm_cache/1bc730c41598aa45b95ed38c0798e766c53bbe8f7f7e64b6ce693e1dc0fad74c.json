@@ -1,0 +1,33 @@
+{
+  "elements": [
+    {
+      "element": "access/recovery/return of data",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "upon (written) request of Recipient (request to be filed within fourteen (14) calendar days) return Recipient's and Recipient's Customer's personal and non-personal data to Recipient",
+      "why": "DBAG commits to return data, but only on a written request filed within 14 days, and access or recovery applies only if separately agreed."
+    },
+    {
+      "element": "on insolvency/resolution/discontinuation",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "DBAG will upon its insolvency, resolution, discontinuation of DBAG's business operations",
+      "why": "Return is triggered by insolvency, resolution or discontinuation, but it still depends on a request made within the short 14-day window."
+    },
+    {
+      "element": "on termination",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "termination of the Agreement (and restricted to the data processed under such Agreement) and upon (written) request of Recipient (request to be filed within fourteen (14) calendar days)",
+      "why": "Termination triggers the return of data, but only if the customer requests it within 14 days."
+    },
+    {
+      "element": "easily accessible format",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause says what format the returned data will be in."
+    }
+  ],
+  "instructions_in_clauses": false
+}

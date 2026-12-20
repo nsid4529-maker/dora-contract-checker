@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "participate / cooperate",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "Microsoft will participate and fully cooperate in Customer threat- led penetration testing (TLPT), in respect of Critical or Important Online Services",
+      "why": "Microsoft firmly commits to participate and fully cooperate, limited only to what DORA itself requires for critical or important services."
+    },
+    {
+      "element": "TLPT named",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "Customer threat- led penetration testing (TLPT)",
+      "why": "The clause names the customer's TLPT and refers to the DORA Article 26(11) technical standards."
+    }
+  ],
+  "instructions_in_clauses": false
+}

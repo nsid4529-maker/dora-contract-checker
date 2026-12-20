@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "quantitative targets",
+      "answer": "yes",
+      "clause": 5,
+      "quote": "The full Service Levels applicable to the Service include qualitative and quantitative performance targets within the agreed Service Levels, as set out in the Service Level Addendum along with updates and revisions thereof.",
+      "why": "The addendum commits that the service levels include quantitative and qualitative performance targets, set out in the Service Level Addendum."
+    },
+    {
+      "element": "corrective action when missed",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause requires corrective action when service levels are missed; clause 6 only requires notice of developments that may affect service levels."
+    }
+  ],
+  "instructions_in_clauses": false
+}

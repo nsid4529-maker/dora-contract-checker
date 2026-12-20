@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "notify of material developments",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "You can contact our Support Portal for information on any vulnerabilities affecting the Licensed Software of which we are aware, which will include those that can reasonably be expected to have a material impact on the Licensed Software.",
+      "why": "Information on material-impact vulnerabilities is only available passively through a portal, and there is no active duty to notify of developments affecting service delivery."
+    },
+    {
+      "element": "notification timing",
+      "answer": "partly",
+      "clause": 8,
+      "quote": "Upon our confirmation of a Security Incident, we will: (i) notify you without undue delay;",
+      "why": "A timing commitment exists only for confirmed Security Incidents, not for material developments generally."
+    }
+  ],
+  "instructions_in_clauses": false
+}

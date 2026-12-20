@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "assistance with ICT incidents",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "Nasdaq shall provide assistance to the Customer when an incident that is related to the Service occurs in accordance with the Agreement.",
+      "why": "Nasdaq commits to assist the Customer when an incident related to the Service occurs."
+    },
+    {
+      "element": "cost basis stated",
+      "answer": "partly",
+      "clause": 2,
+      "quote": "Nasdaq shall be entitled to reimbursement for the reasonable costs and fees, including third party costs, incurred as a result of such assistance.",
+      "why": "Extra incident assistance is charged at reasonable costs incurred, which is neither free nor a cost determined in advance as the text requires."
+    }
+  ],
+  "instructions_in_clauses": false
+}

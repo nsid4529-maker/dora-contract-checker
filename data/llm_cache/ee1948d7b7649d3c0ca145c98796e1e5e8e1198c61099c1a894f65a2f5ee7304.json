@@ -1,0 +1,40 @@
+{
+  "elements": [
+    {
+      "element": "audit/inspection by the firm or its appointee",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "The only clause is a definitions section and grants no audit or inspection right to the firm or its appointee."
+    },
+    {
+      "element": "by competent authority",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "The clause only defines \"Regulator\" and gives no authority any right of access or audit."
+    },
+    {
+      "element": "on-site access / copies",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause provides on-site access or the right to take copies of documentation."
+    },
+    {
+      "element": "alternative assurance",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "The SOC Report is only defined, with no right to agree alternative assurance levels."
+    },
+    {
+      "element": "scope, procedures and frequency",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause sets out the scope, procedures or frequency of inspections and audits."
+    }
+  ],
+  "instructions_in_clauses": false
+}

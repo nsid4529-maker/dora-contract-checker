@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "assistance with ICT incidents",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "In the event of an ICT-related incident (as defined in DORA) with respect to the Services, Tailscale will provide assistance to Customer",
+      "why": "Tailscale commits to assist the customer when an ICT incident affects the services."
+    },
+    {
+      "element": "cost basis stated",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "at no additional cost, or at a cost that is determined by the parties ex-ante",
+      "why": "The clause states the assistance is free or at a cost fixed in advance."
+    }
+  ],
+  "instructions_in_clauses": false
+}

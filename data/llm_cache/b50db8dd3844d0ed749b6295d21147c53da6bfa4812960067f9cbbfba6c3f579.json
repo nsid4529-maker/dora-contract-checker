@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "assistance with ICT incidents",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "(iii) cooperate fully with you to respond to the Security Incident",
+      "why": "The supplier commits to cooperate on incidents, but only on Security Incidents it confirms, which are narrowly defined rather than covering all ICT incidents related to the service."
+    },
+    {
+      "element": "cost basis stated",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause says the incident assistance is free or sets its cost in advance."
+    }
+  ],
+  "instructions_in_clauses": false
+}

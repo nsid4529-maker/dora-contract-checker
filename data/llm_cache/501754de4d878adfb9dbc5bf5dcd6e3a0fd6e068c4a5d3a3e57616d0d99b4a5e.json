@@ -1,0 +1,26 @@
+{
+  "elements": [
+    {
+      "element": "cooperation obligation",
+      "answer": "yes",
+      "clause": 2,
+      "quote": "DBAG shall fully cooperate with the Competent Supervisory Authorities and the Resolution Authorities of Recipient or Recipient's Customer, including persons appointed by them.",
+      "why": "The supplier makes an unqualified commitment to fully cooperate, including with persons the authorities appoint."
+    },
+    {
+      "element": "competent/supervisory authorities",
+      "answer": "yes",
+      "clause": 2,
+      "quote": "DBAG shall fully cooperate with the Competent Supervisory Authorities",
+      "why": "The full cooperation duty expressly covers the competent supervisory authorities."
+    },
+    {
+      "element": "resolution authorities",
+      "answer": "yes",
+      "clause": 2,
+      "quote": "DBAG shall fully cooperate with the Competent Supervisory Authorities and the Resolution Authorities of Recipient or Recipient's Customer",
+      "why": "The full cooperation duty expressly covers the resolution authorities."
+    }
+  ],
+  "instructions_in_clauses": false
+}

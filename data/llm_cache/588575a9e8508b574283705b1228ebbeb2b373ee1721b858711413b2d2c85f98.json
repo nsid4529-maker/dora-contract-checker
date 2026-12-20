@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "service levels described",
+      "answer": "partly",
+      "clause": 4,
+      "quote": "Service level response times for responding to errors in the Licensed Software are clearly set out in the Software Support Terms (or your own bespoke software support and maintenance terms in the Agreement, where applicable) and will depend on the support level you have selected (where relevant).",
+      "why": "Service levels are only described by reference, cover only error response times, and depend on the support level purchased."
+    },
+    {
+      "element": "updates and revisions",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause covers updating or revising the service level descriptions; new software versions are a different matter."
+    }
+  ],
+  "instructions_in_clauses": false
+}

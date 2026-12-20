@@ -1,0 +1,40 @@
+{
+  "elements": [
+    {
+      "element": "availability",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "measures to ensure the appropriate security of Everpure's IT systems involved in the provision of ICT Services, as well as the confidentiality, integrity and availability of data received by Everpure from the Customer, if any",
+      "why": "Everpure commits to an ISMS covering data availability, but the measures are at its sole discretion."
+    },
+    {
+      "element": "authenticity",
+      "answer": "partly",
+      "clause": 25,
+      "quote": "There is an evidenced weakness in Everpure's overall ICT risk management and in the manner, it ensures the availability, authenticity, integrity and confidentiality of data, whether personal or otherwise sensitive data or non-personal data",
+      "why": "Authenticity appears only as a termination trigger, with no positive commitment to protect it."
+    },
+    {
+      "element": "integrity",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "measures to ensure the appropriate security of Everpure's IT systems involved in the provision of ICT Services, as well as the confidentiality, integrity and availability of data received by Everpure from the Customer, if any",
+      "why": "Everpure commits to an ISMS covering data integrity, but the measures are at its sole discretion."
+    },
+    {
+      "element": "confidentiality",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "measures to ensure the appropriate security of Everpure's IT systems involved in the provision of ICT Services, as well as the confidentiality, integrity and availability of data received by Everpure from the Customer, if any",
+      "why": "Everpure commits to an ISMS covering data confidentiality, but the measures are at its sole discretion."
+    },
+    {
+      "element": "personal data",
+      "answer": "partly",
+      "clause": 25,
+      "quote": "There is an evidenced weakness in Everpure's overall ICT risk management and in the manner, it ensures the availability, authenticity, integrity and confidentiality of data, whether personal or otherwise sensitive data or non-personal data",
+      "why": "Personal data is named only in a termination trigger, with no specific protection commitment."
+    }
+  ],
+  "instructions_in_clauses": false
+}

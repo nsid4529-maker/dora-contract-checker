@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "assistance with ICT incidents",
+      "answer": "yes",
+      "clause": 1,
+      "quote": "Upon request, DBAG shall provide assistance to the Recipient when an ICT-related Incident that is related to a service provided to the Recipient occurs.",
+      "why": "DBAG commits to help the customer with incidents related to its services."
+    },
+    {
+      "element": "cost basis stated",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "Any assistance to ICT-related Incidents which are not caused by DBAG (e.g. force majeure or incidents caused by the Recipient) shall be considered as Professional Services subject to Annex 1 hereto.",
+      "why": "Incidents not caused by DBAG are billed as Professional Services under Annex 1, and the clause never says assistance for other incidents is free or priced in advance."
+    }
+  ],
+  "instructions_in_clauses": false
+}

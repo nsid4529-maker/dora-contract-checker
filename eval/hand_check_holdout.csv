@@ -1,0 +1,13 @@
+vendor,req,tool_status,tool_reviewed,my_status,status_correct,reason_and_evidence_ok,what I found in the source
+ice,2h,partial,yes,partial,yes,yes,"§2.15 adds DORA termination triggers (60-day cure period); general notice periods are left to the Agreement, which was not reviewed."
+pure_storage,2d,not found,no,not found,yes,yes,"No data access/return clause. Plausible: the addendum covers support services for on-premise hardware."
+tailscale,3b,met,no,partial,no,no,"Quote was a location-change notice (10 days), which is not a material-developments notice. The real clause (§5.1) promises only 'reasonable information' of circumstances with material impact, possibly via a status page the customer must subscribe to. Missed because 'information to Customer' did not match the notify pattern."
+tailscale,3e,partial,yes,partial,yes,yes,"§5.4: rights 'may entail' access, inspection, audit, on-site copies, for customer, competent authority or appointee. No scope/frequency details."
+ice,2c,met,yes,met,yes,partly,"§2.9: 'appropriate ICT security requirements related to the availability, authenticity, integrity and confidentiality of Regulated Service Recipient Data' (defined to include Personal Data), by reference to the Agreement. Second quote (SOC Report definition) is noise."
+kx,2i,met,yes,met,yes,yes,"KX will participate in 'reasonable' training 'subject to additional fees at our then current rates'. Conditions are set, which is what 30(2)(i) asks."
+amplitude,3c,partial,yes,partial,yes,yes,"Security measures via the DPA; no business continuity plans (Amplitude says its services do not support critical functions)."
+incident_io,2c,met,yes,met,yes,yes,"§5.1: 'maintain the availability, authenticity, integrity, and confidentiality of data', plus the DPA."
+amplitude,2i,met,yes,met,yes,yes,"§I: details of Amplitude's own programmes on request; participation 'subject to mutually agreed terms'."
+tailscale,2h,partial,yes,partial,yes,partly,"Additional DORA termination rights 'immediately upon written notice'; ordinary notice periods sit in the Agreement. Status right, but the quote came from §5.6 (subprocessor termination) instead."
+incident_io,2h,met,yes,met,yes,yes,"§10.1 termination grounds; §10.3 'minimum notice period for termination will be 60 business days'."
+kx,3d,not found,yes,not found,yes,yes,"KX only restates the TLPT requirement and commits to its own annual penetration tests. No commitment to join the firm's TLPT."

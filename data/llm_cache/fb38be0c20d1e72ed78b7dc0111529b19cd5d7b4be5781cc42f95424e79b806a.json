@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "termination right",
+      "answer": "partly",
+      "clause": 2,
+      "quote": "Customer may terminate the Services in the following circumstances:",
+      "why": "The customer gets termination rights for breach, impaired performance, security failures and regulator demand, but clause 10.2 makes every ground wait for a 30-business-day cure period, even when the regulator requires termination."
+    },
+    {
+      "element": "notice period",
+      "answer": "yes",
+      "clause": 8,
+      "quote": "The minimum notice period for termination will be 60 business days unless otherwise specified by regulatory requirements or in the Terms.",
+      "why": "The clause sets a minimum termination notice period of 60 business days."
+    }
+  ],
+  "instructions_in_clauses": false
+}

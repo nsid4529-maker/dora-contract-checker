@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "provider participates",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "No more than once every twelve (12) calendar months, upon at least thirty (30) days prior notice and at your expense and request, we will designate no more than two (2) Tailscale employees to participate",
+      "why": "The supplier commits to participate, but only once a year, with at most two employees, on notice and at the customer's expense."
+    },
+    {
+      "element": "awareness / resilience training",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "participate in security awareness programs or digital operational resilience training related to your information security",
+      "why": "The clause covers both the customer's security awareness programmes and its digital operational resilience training."
+    }
+  ],
+  "instructions_in_clauses": false
+}

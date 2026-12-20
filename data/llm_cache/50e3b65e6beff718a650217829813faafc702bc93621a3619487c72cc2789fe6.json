@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "provider participates",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "If the Customer deems these programs insufficient, the Parties will collaborate to implement suitable training enhancements.",
+      "why": "Commvault does not commit to take part in the customer's programmes; it only agrees to collaborate on enhancements to training if the customer finds its own programmes insufficient."
+    },
+    {
+      "element": "awareness / resilience training",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "Commvault shall provide details and proof of completion of its ICT security awareness programs and digital operational resilience training.",
+      "why": "The clause covers Commvault's own awareness and resilience training, not the financial entity's programmes, and only on request."
+    }
+  ],
+  "instructions_in_clauses": false
+}

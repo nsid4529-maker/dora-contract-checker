@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "assistance with ICT incidents",
+      "answer": "yes",
+      "clause": 13,
+      "quote": "In the event of an ICT-related Incident affecting the Services provided to Customer, incident.io will assist Customer in resolving the issue.",
+      "why": "The supplier commits to help resolve ICT incidents affecting the services."
+    },
+    {
+      "element": "cost basis stated",
+      "answer": "partly",
+      "clause": 13,
+      "quote": "incident.io shall provide such assistance at no cost to Customer where the ICT-related Incident is attributable solely to the acts or omissions of incident.ioo.",
+      "why": "Assistance is free only when the supplier alone caused the incident; otherwise the cost is negotiated later rather than fixed in advance."
+    }
+  ],
+  "instructions_in_clauses": false
+}

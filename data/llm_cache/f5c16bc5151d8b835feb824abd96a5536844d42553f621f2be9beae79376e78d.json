@@ -1,0 +1,40 @@
+{
+  "elements": [
+    {
+      "element": "audit/inspection by the firm or its appointee",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "You may, no more than annually, review and inspect our information security policies, practices, and procedures to confirm our compliance with the Agreement",
+      "why": "The customer and its appointed auditor can audit, but only once a year, with 30 days' notice, and limited to security policies."
+    },
+    {
+      "element": "by competent authority",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "We shall fully cooperate as reasonably requested with you and/or your competent authorities, and any auditor appointed by you and/or your competent authorities in any audit permitted under the Agreement",
+      "why": "The supplier will cooperate with authorities, but only as reasonably requested and in audits the agreement already permits, with no standalone audit right for the authority."
+    },
+    {
+      "element": "on-site access / copies",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "we shall supply you, and any competent authorities with any information reasonably requested by you or the competent authorities",
+      "why": "Information must be supplied on reasonable request, but there is no explicit right to on-site access or to take copies of documents on site."
+    },
+    {
+      "element": "alternative assurance",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause provides for agreeing alternative assurance levels when other clients' rights are affected."
+    },
+    {
+      "element": "scope, procedures and frequency",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "agree with us the scope and duration of such audit in advance",
+      "why": "Scope is agreed in advance and frequency is capped, but procedures are not set out, and clause 0 only restates the requirement without saying who owes it."
+    }
+  ],
+  "instructions_in_clauses": false
+}

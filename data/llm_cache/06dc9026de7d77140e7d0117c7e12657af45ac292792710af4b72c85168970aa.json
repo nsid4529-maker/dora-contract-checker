@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "assistance with ICT incidents",
+      "answer": "yes",
+      "clause": 1,
+      "quote": "Microsoft will provide Customer with reasonable assistance with respect to an ICT Incident",
+      "why": "Microsoft commits to assist the customer when an ICT incident affecting the services occurs."
+    },
+    {
+      "element": "cost basis stated",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "at a cost determined pursuant to Microsoft's published support offerings current as of the date of the ICT Incident",
+      "why": "A cost basis is stated, but it follows price lists current at the time of the incident, so the cost is not fixed in advance or free."
+    }
+  ],
+  "instructions_in_clauses": false
+}

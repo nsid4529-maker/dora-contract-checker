@@ -1,0 +1,40 @@
+{
+  "elements": [
+    {
+      "element": "availability",
+      "answer": "yes",
+      "clause": 85,
+      "quote": "Customer and Microsoft shall implement appropriate technical and organisational measures to ensure a level of security appropriate to the risk, including inter alia as appropriate: the pseudonymisation and encryption of Personal Data; the ability to ensure the ongoing confidentiality, integrity, availability and resilience of processing systems and services; the ability to restore the availability and access to Personal Data in a timely manner",
+      "why": "Microsoft commits to measures ensuring availability and timely restoration of data; clause 37 also protects all customer data against destruction and loss."
+    },
+    {
+      "element": "authenticity",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "in the event of Microsoft's evidenced weakness pertaining to its overall ICT risk management, with respect to the way Microsoft ensures the availability, authenticity, integrity, and confidentiality of Customer Data.",
+      "why": "Authenticity appears only as a ground for customer termination; there is no direct supplier commitment to ensure data authenticity."
+    },
+    {
+      "element": "integrity",
+      "answer": "yes",
+      "clause": 37,
+      "quote": "Microsoft will implement and maintain appropriate technical and organizational measures to protect Customer Data, Professional Services Data, and Personal Data against accidental or unlawful destruction, loss, alteration, unauthorized disclosure of, or access to, personal data transmitted, stored or otherwise processed.",
+      "why": "Microsoft commits to measures protecting all customer data against alteration, which covers integrity."
+    },
+    {
+      "element": "confidentiality",
+      "answer": "yes",
+      "clause": 29,
+      "quote": "Microsoft will not disclose or provide access to any Processed Data except: (1) as Customer directs; (2) as described in this DPA; or (3) as required by law.",
+      "why": "Microsoft commits to keeping customer and personal data confidential, and its personnel are also bound to confidentiality."
+    },
+    {
+      "element": "personal data",
+      "answer": "yes",
+      "clause": 39,
+      "quote": "Microsoft implements and maintains the security measures set forth in Annex II of the 2021 Standard Contractual Clauses for the protection of Personal Data within the scope of the GDPR.",
+      "why": "Microsoft commits to specific security measures protecting personal data, although some products are carved out of the DPA."
+    }
+  ],
+  "instructions_in_clauses": false
+}

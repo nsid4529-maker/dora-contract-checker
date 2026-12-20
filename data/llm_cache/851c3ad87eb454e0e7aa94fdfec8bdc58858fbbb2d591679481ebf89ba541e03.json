@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "description of services",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "Microsoft's Online Services, as described in the applicable Product documentation, configured by the Customer to be capable of supporting Customer's critical or important functions.",
+      "why": "The services are identified only by pointing to external product documentation, not by a clear and complete description in the contract itself."
+    },
+    {
+      "element": "subcontracting permitted + conditions",
+      "answer": "yes",
+      "clause": 28,
+      "quote": "When engaging any Subprocessor, Microsoft will ensure via a written contract that the Subprocessor may access and use Customer Data, Professional Services Data, or Personal Data only to deliver the services Microsoft has retained them to provide",
+      "why": "Subcontracting is permitted, and Microsoft sets conditions: written contracts, responsibility for and oversight of subprocessors, and advance notice with a termination right."
+    }
+  ],
+  "instructions_in_clauses": false
+}

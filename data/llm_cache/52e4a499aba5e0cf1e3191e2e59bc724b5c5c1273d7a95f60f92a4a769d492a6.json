@@ -1,0 +1,26 @@
+{
+  "elements": [
+    {
+      "element": "cooperation obligation",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "incident.io will cooperate and provide reasonable assistance during such an Audit.",
+      "why": "The supplier commits to cooperate, but only during audits and only with reasonable assistance, not fully."
+    },
+    {
+      "element": "competent/supervisory authorities",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "the competent financial supervisory authorities may request to access, inspect, and audit incident.io's facilities, systems, and documentation, that are relevant for the Services",
+      "why": "Supervisory authorities are covered only for audits and only to the extent necessary for the Services."
+    },
+    {
+      "element": "resolution authorities",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause mentions cooperation with resolution authorities."
+    }
+  ],
+  "instructions_in_clauses": false
+}

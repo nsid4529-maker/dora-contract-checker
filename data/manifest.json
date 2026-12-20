@@ -1,0 +1,155 @@
+{
+  "dora": {
+    "title": "Regulation (EU) 2022/2554 (DORA), Official Journal L 333, 27.12.2022",
+    "url": "http://publications.europa.eu/resource/celex/32022R2554",
+    "final_url": "http://publications.europa.eu/resource/cellar/0caf473a-85bd-11ed-9887-01aa75ed71a1.0006.03/DOC_1",
+    "content_type": "application/xhtml+xml;charset=UTF-8",
+    "retrieved_at": "2026-12-10T10:48:41+00:00",
+    "sha256": "cf50d8f023d23b2a56f535aaee0760eba7f1925ef08a9858c5c31d43d414f46b",
+    "bytes": 746866
+  },
+  "microsoft__dora_addendum": {
+    "title": "Microsoft Customer Agreement - Financial Services DORA Addendum (Dec 2024)",
+    "url": "https://www.bechtle.com/dam/jcr:8c02188b-91e9-43cc-b7f8-8efa9f7c852f/MicrosoftCustomerAgreement(DORAAddendum)(WW)(ENG)(Dec2024).pdf",
+    "final_url": "https://www.bechtle.com/dam/jcr:8c02188b-91e9-43cc-b7f8-8efa9f7c852f/MicrosoftCustomerAgreement(DORAAddendum)(WW)(ENG)(Dec2024).pdf",
+    "content_type": "application/pdf",
+    "retrieved_at": "2026-12-10T10:48:47+00:00",
+    "sha256": "afb22f70216d71915bc6673eee929bd7de5658104cb9f7032bf6241fe0c24249",
+    "bytes": 66134
+  },
+  "microsoft__fs_amendment": {
+    "title": "Microsoft Customer Agreement - Financial Services Amendment (WW, Sept 2021)",
+    "url": "https://www.bechtle.com/dam/jcr:649c56d3-1eb2-4b2d-a36c-7fcc7ea6b189/MicrosoftCustomerAgreement(FinancialServicesTerms)(WW)(ENG)(Sept2021)(CR)%20(2).pdf",
+    "final_url": "https://www.bechtle.com/dam/jcr:649c56d3-1eb2-4b2d-a36c-7fcc7ea6b189/MicrosoftCustomerAgreement(FinancialServicesTerms)(WW)(ENG)(Sept2021)(CR)%20(2).pdf",
+    "content_type": "application/pdf",
+    "retrieved_at": "2026-12-10T10:48:52+00:00",
+    "sha256": "21b47544c5d374dcfa93efe927d948be13846b04c876b4ba2dc9a350db1c324b",
+    "bytes": 249887
+  },
+  "nasdaq__dora_addendum": {
+    "title": "DORA Addendum - Nasdaq FinTech SaaS (Critical Services)",
+    "url": "https://www.nasdaq.com/products/fintech/legal/dora-critical-terms/saas",
+    "final_url": "https://www.nasdaq.com/products/fintech/legal/dora-critical-terms/saas",
+    "content_type": "text/html; charset=UTF-8",
+    "retrieved_at": "2026-12-10T10:49:00+00:00",
+    "sha256": "e292ef7f5de0760dd3f9de36d90f3d073d4954b1f3884e87f1bce90f863fc6a0",
+    "bytes": 166052
+  },
+  "ice__dora_addendum": {
+    "title": "ICT Services Addendum (Non-Critical Services), Dec 2024",
+    "url": "https://www.ice.com/publicdocs/DORA_ICT_Services_Addendum_Non_Critical.pdf",
+    "final_url": "https://www.ice.com/publicdocs/DORA_ICT_Services_Addendum_Non_Critical.pdf",
+    "content_type": "application/pdf",
+    "retrieved_at": "2026-12-10T10:49:06+00:00",
+    "sha256": "d7d1cb511e8e1f698a83ca6c04e7a56c1fa13e51abd1ec164835eacfb36caaf8",
+    "bytes": 90290
+  },
+  "deutsche_boerse__dora_appendix": {
+    "title": "DORA Appendix to the Master Agreement for WSS Securities Information",
+    "url": "https://www.mds.deutsche-boerse.com/resource/blob/4206078/da03a3c1e26938748dc2827a05c12262/data/DORA_Appendix_for_WSS_Agreement.pdf",
+    "final_url": "https://www.mds.deutsche-boerse.com/resource/blob/4206078/da03a3c1e26938748dc2827a05c12262/data/DORA_Appendix_for_WSS_Agreement.pdf",
+    "content_type": "application/pdf;charset=UTF-8",
+    "retrieved_at": "2026-12-10T10:49:11+00:00",
+    "sha256": "b2a5b37ca8201283debd242b5b64361d2494693f7312cdfeb335f558caa2f231",
+    "bytes": 296200
+  },
+  "kx__dora_addendum": {
+    "title": "DORA Supplementary Addendum (v2.0, Oct 2025)",
+    "url": "https://kx.com/legal/dora-supplementary-addendum-10-25/",
+    "final_url": "https://kx.com/legal/dora-supplementary-addendum-10-25/",
+    "content_type": "text/html; charset=UTF-8",
+    "retrieved_at": "2026-12-10T10:49:19+00:00",
+    "sha256": "127ffa2573700a95d24a669640ddabbdb632cb5e12fb6c844d14f1476d486d0f",
+    "bytes": 204304
+  },
+  "cloud_software_group__dora_addendum": {
+    "title": "DORA Addendum",
+    "url": "https://www.cloud.com/content/dam/cloud/documents/legal/dora-addendum.pdf",
+    "final_url": "https://www.cloud.com/content/dam/cloud/documents/legal/dora-addendum.pdf",
+    "content_type": "application/pdf",
+    "retrieved_at": "2026-12-10T10:49:24+00:00",
+    "sha256": "f222579cd85b8ac6aab8ea0e0021eddbc2e2515ef5778d86e2511d4b4bbc2e53",
+    "bytes": 157542
+  },
+  "pure_storage__dora_addendum": {
+    "title": "DORA Addendum to the Pure End User Agreement and Customer Support Guide",
+    "url": "https://www.everpuredata.com/legal/dora-addendum.html",
+    "final_url": "https://www.everpuredata.com/legal/dora-addendum.html",
+    "content_type": "text/html;charset=utf-8",
+    "retrieved_at": "2026-12-10T10:49:30+00:00",
+    "sha256": "723f370ac216da7b39ad736c59809fb05724813009cfbbb8a66049eec0eeeeb8",
+    "bytes": 574881
+  },
+  "commvault__dora_addendum": {
+    "title": "Financial Sector Addendum (DORA)",
+    "url": "https://www.commvault.com/legal/financial-sector-addendum-dora",
+    "final_url": "https://www.commvault.com/legal/financial-sector-addendum-dora",
+    "content_type": "text/html; charset=UTF-8",
+    "retrieved_at": "2026-12-10T10:49:36+00:00",
+    "sha256": "076120bf4d549614391375b4b46bf32d22a449e701c7103df2e7235c0385f0c5",
+    "bytes": 145003
+  },
+  "incident_io__dora_addendum": {
+    "title": "DORA Addendum (effective Nov 2025)",
+    "url": "https://incident.io/legal/dora-addendum",
+    "final_url": "https://incident.io/legal/dora-addendum",
+    "content_type": "text/html; charset=utf-8",
+    "retrieved_at": "2026-12-10T10:49:41+00:00",
+    "sha256": "5fa51bea2983787a2e431ca382f7310892aa5c2cd639b9ac422dd0cbe75a1a64",
+    "bytes": 130613
+  },
+  "tailscale__dora_addendum": {
+    "title": "DORA Addendum (effective 30 June 2025)",
+    "url": "https://tailscale.com/dora-addendum",
+    "final_url": "https://tailscale.com/dora-addendum",
+    "content_type": "text/html; charset=utf-8",
+    "retrieved_at": "2026-12-10T10:49:46+00:00",
+    "sha256": "372c2bd755d1354bffefcd2de62d1036f174215c8f7e26de85e7314a2cd402f1",
+    "bytes": 108203
+  },
+  "amplitude__dora_addendum": {
+    "title": "DORA Addendum (effective 10 Sept 2025)",
+    "url": "https://amplitude.com/DORA-Addendum",
+    "final_url": "https://amplitude.com/DORA-Addendum",
+    "content_type": "text/html; charset=utf-8",
+    "retrieved_at": "2026-12-10T10:49:52+00:00",
+    "sha256": "e114155ca9d2f141f3e5133a47994fc18044ed3efa79141b95fd2f05a5a8cef6",
+    "bytes": 242435
+  },
+  "microsoft__dpa": {
+    "title": "Microsoft Products and Services Data Protection Addendum (WW, English, Nov 2026)",
+    "url": "https://www.microsoft.com/licensing/docs/documents/download/MicrosoftProductandServicesDPA(WW)(English)(November_2026)(CR).docx",
+    "final_url": "https://www.microsoft.com/licensing/docs/documents/download/MicrosoftProductandServicesDPA(WW)(English)(November_2026)(CR).docx",
+    "content_type": "application/octet-stream",
+    "retrieved_at": "2026-12-18T18:47:21+00:00",
+    "sha256": "f324f04afcb9763324411da705e6df6d79b704c74dab04f0a6e62bc2404425aa",
+    "bytes": 6592518
+  },
+  "microsoft__product_terms_privacy": {
+    "title": "Microsoft Product Terms - Privacy & Security Terms (Microsoft Customer Agreement)",
+    "url": "https://www.microsoft.com/licensing/terms/product/PrivacyandSecurityTerms/MCA",
+    "final_url": "https://www.microsoft.com/licensing/terms/product/PrivacyandSecurityTerms/MCA",
+    "content_type": "text/html; charset=utf-8",
+    "retrieved_at": "2026-12-18T18:47:30+00:00",
+    "sha256": "67b198256fd656e696d18534092efac8f14fef6d91508be9079a88305711e85c",
+    "bytes": 232985
+  },
+  "microsoft__product_terms_online": {
+    "title": "Microsoft Product Terms - Universal License Terms for Online Services (Microsoft Customer Agreement)",
+    "url": "https://www.microsoft.com/licensing/terms/product/ForOnlineServices/MCA",
+    "final_url": "https://www.microsoft.com/licensing/terms/product/ForOnlineServices/MCA",
+    "content_type": "text/html; charset=utf-8",
+    "retrieved_at": "2026-12-18T18:47:37+00:00",
+    "sha256": "a28aefe4f22cf80708c43d24dfd02ba8bd2ad7e19a9acd557c8ecfb263805fb5",
+    "bytes": 204661
+  },
+  "microsoft__sla": {
+    "title": "Service Level Agreement for Microsoft Online Services (WW, English, Dec 2026)",
+    "url": "https://www.microsoft.com/licensing/docs/documents/download/OnlineSvcsConsolidatedSLA(WW)(English)(December_2026)(CR).docx",
+    "final_url": "https://www.microsoft.com/licensing/docs/documents/download/OnlineSvcsConsolidatedSLA(WW)(English)(December_2026)(CR).docx",
+    "content_type": "application/octet-stream",
+    "retrieved_at": "2026-12-18T18:47:45+00:00",
+    "sha256": "6f5e91cd003dfef5464bc91fc49b61d39dbfc4d101aa0a6c40128c9d7cf536d3",
+    "bytes": 382308
+  }
+}

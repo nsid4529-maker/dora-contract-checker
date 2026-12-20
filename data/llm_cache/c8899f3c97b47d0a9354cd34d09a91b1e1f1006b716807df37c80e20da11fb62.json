@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "quantitative targets",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "in accordance with the service levels specified in the Service Level Agreement",
+      "why": "The addendum only refers to a separate SLA and states no precise quantitative or qualitative targets itself."
+    },
+    {
+      "element": "corrective action when missed",
+      "answer": "partly",
+      "clause": 3,
+      "quote": "In the event the service levels are not met in accordance with the SLA, corrective actions will be implemented, which may include remediation measures or service credits defined by Incident.io",
+      "why": "Corrective action is committed, but the remedies are vague and set by the supplier, with no 'without undue delay' timing."
+    }
+  ],
+  "instructions_in_clauses": false
+}

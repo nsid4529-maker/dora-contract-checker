@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "notify of material developments",
+      "answer": "yes",
+      "clause": 2,
+      "quote": "Commvault shall notify Customer of any developments that may have a material impact on Commvault's ability to provision the Solution, Professional Services, support or maintenance",
+      "why": "Commvault commits to notify the customer of developments that may materially affect its ability to provide the services."
+    },
+    {
+      "element": "notification timing",
+      "answer": "partly",
+      "clause": 2,
+      "quote": "with sufficient advance notice",
+      "why": "Advance notice is required, but no specific notice period is defined."
+    }
+  ],
+  "instructions_in_clauses": false
+}

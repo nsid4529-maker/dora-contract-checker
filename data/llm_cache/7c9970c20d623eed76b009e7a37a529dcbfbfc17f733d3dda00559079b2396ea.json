@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "regions/countries of service and data",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause names the regions or countries where services are provided or data is processed and stored."
+    },
+    {
+      "element": "advance notice of location change",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "Everpure will notify the Customer of any intended changes to the locations from where the ICT Services are provided.",
+      "why": "The supplier commits to notice of intended changes to service locations, but this does not cover data processing or storage locations."
+    }
+  ],
+  "instructions_in_clauses": false
+}

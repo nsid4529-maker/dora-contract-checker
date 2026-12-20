@@ -1,0 +1,26 @@
+{
+  "elements": [
+    {
+      "element": "business contingency plans",
+      "answer": "yes",
+      "clause": 1,
+      "quote": "DBAG has implemented and periodically tests business contingency plans taking into account regulatory requirements.",
+      "why": "The supplier states it has implemented business contingency plans for the services."
+    },
+    {
+      "element": "plans are tested",
+      "answer": "yes",
+      "clause": 1,
+      "quote": "DBAG has implemented and periodically tests business contingency plans",
+      "why": "The supplier commits that it periodically tests its business contingency plans."
+    },
+    {
+      "element": "ICT security measures",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "DBAG's security measures, tools and policies are intended to provide an appropriate level of security for the provision of the critical or important function of the Recipient",
+      "why": "Security measures exist, but an appropriate level is only 'intended' and is left to DBAG's own discretion under clause 2."
+    }
+  ],
+  "instructions_in_clauses": false
+}

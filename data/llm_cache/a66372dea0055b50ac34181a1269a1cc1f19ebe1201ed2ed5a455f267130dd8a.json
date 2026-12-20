@@ -1,0 +1,33 @@
+{
+  "elements": [
+    {
+      "element": "transition period",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "except if Nasdaq terminates the Service as a result of an uncured material breach of the Agreement by Customer, then Customer may elect to extend the term of the Service on a month-to-month basis for up to twelve (12) months",
+      "why": "The customer has a right to a transition period, but it does not apply when Nasdaq terminates for the customer's uncured material breach."
+    },
+    {
+      "element": "services continue during transition",
+      "answer": "yes",
+      "clause": 1,
+      "quote": "During such period, Nasdaq shall continue to provide, and Customer shall continue to receive and pay for, the Service pursuant to the terms and conditions of the Agreement",
+      "why": "Nasdaq commits to keep providing the service on existing terms during the transition period."
+    },
+    {
+      "element": "migration to new provider / in-house",
+      "answer": "partly",
+      "clause": 2,
+      "quote": "Nasdaq will cooperate with the Customer in good faith in order to allow Customer to migrate to another ICT third-party service provider or change to in-house solutions consistent with the complexity of the service provided.",
+      "why": "Migration support is only good-faith cooperation, and clause 3 lets Nasdaq charge for exit assistance."
+    },
+    {
+      "element": "duration stated",
+      "answer": "yes",
+      "clause": 1,
+      "quote": "for up to twelve (12) months, or longer if expressly required by a Regulator in writing",
+      "why": "The clause states a transition duration of up to twelve months, extendable if a regulator requires it."
+    }
+  ],
+  "instructions_in_clauses": false
+}

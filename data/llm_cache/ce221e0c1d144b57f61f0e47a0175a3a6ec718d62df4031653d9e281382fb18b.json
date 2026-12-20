@@ -1,0 +1,40 @@
+{
+  "elements": [
+    {
+      "element": "audit/inspection by the firm or its appointee",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "which may entail rights of access, inspection, audit, and the right to make on-site copies of relevant documents. Such rights may be exercised by Customer, its competent authority, or an appointed third party.",
+      "why": "The rights are framed as what monitoring \"may\" entail and are limited by the DPA's general audit conditions, so they are not unrestricted."
+    },
+    {
+      "element": "by competent authority",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "Such rights may be exercised by Customer, its competent authority, or an appointed third party.",
+      "why": "Competent authority access is mentioned, but only in permissive \"may\" wording and subject to the DPA audit conditions."
+    },
+    {
+      "element": "on-site access / copies",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "which may entail rights of access, inspection, audit, and the right to make on-site copies of relevant documents.",
+      "why": "On-site copies are mentioned only as something monitoring \"may\" entail, under the DPA's conditions."
+    },
+    {
+      "element": "alternative assurance",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "If a request for access, inspection or audit is denied due to a threat to security or other service environments, Tailscale will provide alternative assurances to verify compliance.",
+      "why": "Alternative assurance is committed, but only after the supplier denies access, not as an agreed option when other clients' rights are affected."
+    },
+    {
+      "element": "scope, procedures and frequency",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "Such rights will be exercised under the conditions for general compliance audits set forth in Section 8 the Tailscale DPA",
+      "why": "Audit conditions are only cross-referenced to the DPA, and no scope, procedure or frequency details are given in the clauses."
+    }
+  ],
+  "instructions_in_clauses": false
+}

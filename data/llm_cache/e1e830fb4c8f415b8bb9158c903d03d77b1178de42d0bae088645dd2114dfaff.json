@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "provider participates",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "incident.io's relevant personnel may be requested to participate in Customer's DORA related security training. Such participation will be limited to once per year",
+      "why": "Participation happens only on request, is weakly worded as 'may', is capped at once a year, needs 30 business days' notice and must not disrupt the supplier."
+    },
+    {
+      "element": "awareness / resilience training",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "training must be directly relevant to the Services, (ii) all costs will be borne by Customer",
+      "why": "It covers the customer's DORA security training, but only training directly relevant to the Services, and the customer pays all costs."
+    }
+  ],
+  "instructions_in_clauses": false
+}

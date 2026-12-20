@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "assistance with ICT incidents",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "ICE will provide reasonable assistance to Subscriber or the relevant Regulated Service Recipient",
+      "why": "ICE commits only to reasonable assistance, limited to incidents with a material adverse impact and excluding customer-caused incidents."
+    },
+    {
+      "element": "cost basis stated",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "shall be at a cost pre-approved by the Regulated Service Recipient in writing prior to ICE delivering the relevant assistance",
+      "why": "The cost of additional assistance must be agreed in writing before it is delivered, so it is set in advance."
+    }
+  ],
+  "instructions_in_clauses": false
+}

@@ -1,0 +1,26 @@
+{
+  "elements": [
+    {
+      "element": "business contingency plans",
+      "answer": "yes",
+      "clause": 4,
+      "quote": "Everpure shall implement and test reasonable business contingency plans with respect to the ICT Services.",
+      "why": "The supplier commits to implementing business contingency plans for the ICT Services."
+    },
+    {
+      "element": "plans are tested",
+      "answer": "yes",
+      "clause": 5,
+      "quote": "Everpure shall regularly update and test its Response and Recovery Plans as well as its Business Continuity Plans for adequacy and effectiveness",
+      "why": "The supplier commits to regularly testing its continuity plans and documenting the results."
+    },
+    {
+      "element": "ICT security measures",
+      "answer": "partly",
+      "clause": 4,
+      "quote": "Everpure shall have in place security measures, tools and policies that provide an appropriate level of security for the provision of services to the Customer.",
+      "why": "Security measures are not tied to the customer's regulatory framework, and the supplier may change them without consent to suit other customers."
+    }
+  ],
+  "instructions_in_clauses": false
+}

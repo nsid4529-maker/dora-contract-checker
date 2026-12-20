@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "service levels described",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "specified in the Agreement for the particular ICT Service, if applicable; and (b) where no Service Levels are specified in the Agreement for a particular ICT Service, the levels of service currently provided to the Regulated Service Recipient",
+      "why": "Service levels are described only 'if applicable', with a fallback to whatever levels are currently provided, so a written description is not guaranteed."
+    },
+    {
+      "element": "updates and revisions",
+      "answer": "partly",
+      "clause": 1,
+      "quote": "or as otherwise provided in writing by ICE from time to time",
+      "why": "Written updates apply only to the fallback case and are at ICE's discretion, with no commitment to document revisions of service levels set in the Agreement."
+    }
+  ],
+  "instructions_in_clauses": false
+}

@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "notify of material developments",
+      "answer": "yes",
+      "clause": 8,
+      "quote": "Everpure shall notify the Customer in textform without undue delay of any development that might have a material impact on Everpure's ability to effectively provide the ICT Services supporting critical or important functions of the Customer in line with agreed ICT Service levels.",
+      "why": "The supplier must notify the customer of any development that might materially affect its ability to provide the services."
+    },
+    {
+      "element": "notification timing",
+      "answer": "yes",
+      "clause": 8,
+      "quote": "Everpure shall notify the Customer in textform without undue delay",
+      "why": "The supplier commits to notify without undue delay, which sets a timing standard."
+    }
+  ],
+  "instructions_in_clauses": false
+}

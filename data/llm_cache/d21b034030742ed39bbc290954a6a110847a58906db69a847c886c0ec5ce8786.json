@@ -1,0 +1,33 @@
+{
+  "elements": [
+    {
+      "element": "access/recovery/return of data",
+      "answer": "yes",
+      "clause": 29,
+      "quote": "EU Customer may access, export, and delete EDDA at any time, including accessing and exporting EDDA up to 90 days after subscription termination",
+      "why": "The customer is given the right to access and export its data, which covers all Customer Data."
+    },
+    {
+      "element": "on insolvency/resolution/discontinuation",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "The insolvency clause covers the customer's insolvency, not the supplier's insolvency, resolution or discontinuation."
+    },
+    {
+      "element": "on termination",
+      "answer": "yes",
+      "clause": 29,
+      "quote": "including accessing and exporting EDDA up to 90 days after subscription termination",
+      "why": "The customer keeps a right to access and export its data for 90 days after termination."
+    },
+    {
+      "element": "easily accessible format",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause commits to returning data in an easily accessible format; it only refers to standard processes and tools."
+    }
+  ],
+  "instructions_in_clauses": false
+}

@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "notify of material developments",
+      "answer": "partly",
+      "clause": 14,
+      "quote": "Nasdaq shall notify Customer within a reasonable timeframe of any development of which Nasdaq becomes aware as having a material adverse impact on Nasdaq's ability to effectively carry out the Service in line with the Service Levels",
+      "why": "Nasdaq must notify material developments, but only those it knows already have an adverse impact, not those that might have one."
+    },
+    {
+      "element": "notification timing",
+      "answer": "partly",
+      "clause": 14,
+      "quote": "Nasdaq shall notify Customer within a reasonable timeframe",
+      "why": "A timing duty exists, but it is an unspecific reasonable timeframe with no fixed period."
+    }
+  ],
+  "instructions_in_clauses": false
+}

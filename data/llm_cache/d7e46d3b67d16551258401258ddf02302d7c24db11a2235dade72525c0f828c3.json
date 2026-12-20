@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "notify of material developments",
+      "answer": "yes",
+      "clause": 9,
+      "quote": "incident.io will promptly notify Customer of developments that may materially impact its ability to effectively deliver its Services that are supporting critical or important functions, in line with the agreed service levels.",
+      "why": "The supplier commits to notify the customer of developments that may materially affect delivery of critical or important services."
+    },
+    {
+      "element": "notification timing",
+      "answer": "partly",
+      "clause": 9,
+      "quote": "incident.io will promptly notify Customer",
+      "why": "Notice must be prompt, but no specific period is set, and service level notices are only posted on a public status page."
+    }
+  ],
+  "instructions_in_clauses": false
+}

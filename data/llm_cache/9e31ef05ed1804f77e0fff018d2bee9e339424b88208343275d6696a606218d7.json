@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "provider participates",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "we agree to participate in any reasonable security awareness and digital operational resilience training required by you, which is proportionate and relevant to the services which we provide to you, subject to additional fees at our then current rates",
+      "why": "KX commits to take part in the customer's training and states the conditions, including relevance and fees, which the text allows."
+    },
+    {
+      "element": "awareness / resilience training",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "security awareness and digital operational resilience training required by you",
+      "why": "The commitment covers both the customer's security awareness training and its digital operational resilience training."
+    }
+  ],
+  "instructions_in_clauses": false
+}

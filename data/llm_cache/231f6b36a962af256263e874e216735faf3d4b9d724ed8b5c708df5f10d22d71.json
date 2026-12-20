@@ -1,0 +1,33 @@
+{
+  "elements": [
+    {
+      "element": "access/recovery/return of data",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "incident.io will take appropriate steps to enable access to, recovery of, and return of all (non-)personal data processed for Customer",
+      "why": "Access, recovery and return are promised, but only as 'appropriate steps', and clause 6.2 makes return depend on technical feasibility."
+    },
+    {
+      "element": "on insolvency/resolution/discontinuation",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "In the event of insolvency, resolution, or discontinuation of incident.io's business operations",
+      "why": "The data commitment explicitly applies on insolvency, resolution or discontinuation of the supplier's business."
+    },
+    {
+      "element": "on termination",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "or termination of the Terms, incident.io will take appropriate steps to enable access to, recovery of, and return of all (non-)personal data",
+      "why": "The data commitment explicitly applies on termination of the Terms."
+    },
+    {
+      "element": "easily accessible format",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause commits to an easily accessible format; data is only provided 'as is' in its current condition."
+    }
+  ],
+  "instructions_in_clauses": false
+}

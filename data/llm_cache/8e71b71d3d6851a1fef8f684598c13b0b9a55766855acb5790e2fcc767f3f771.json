@@ -1,0 +1,40 @@
+{
+  "elements": [
+    {
+      "element": "availability",
+      "answer": "yes",
+      "clause": 1,
+      "quote": "ICE will implement appropriate ICT security requirements related to the availability, authenticity, integrity and confidentiality of Regulated Service Recipient Data",
+      "why": "ICE commits to implement security requirements covering the availability of customer data."
+    },
+    {
+      "element": "authenticity",
+      "answer": "yes",
+      "clause": 1,
+      "quote": "ICE will implement appropriate ICT security requirements related to the availability, authenticity, integrity and confidentiality of Regulated Service Recipient Data",
+      "why": "ICE commits to implement security requirements covering the authenticity of customer data."
+    },
+    {
+      "element": "integrity",
+      "answer": "yes",
+      "clause": 1,
+      "quote": "ICE will implement appropriate ICT security requirements related to the availability, authenticity, integrity and confidentiality of Regulated Service Recipient Data",
+      "why": "ICE commits to implement security requirements covering the integrity of customer data."
+    },
+    {
+      "element": "confidentiality",
+      "answer": "yes",
+      "clause": 1,
+      "quote": "ICE will implement appropriate ICT security requirements related to the availability, authenticity, integrity and confidentiality of Regulated Service Recipient Data",
+      "why": "ICE commits to implement security requirements covering confidentiality, with details in the Agreement's confidentiality provisions."
+    },
+    {
+      "element": "personal data",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "\"Regulated Service Recipient Data\" means Personal Data and other data provided by a Regulated Service Recipient to ICE in connection with the ICT Services.",
+      "why": "The protected data under ICE's security commitment in clause 1 is defined to include personal data."
+    }
+  ],
+  "instructions_in_clauses": false
+}

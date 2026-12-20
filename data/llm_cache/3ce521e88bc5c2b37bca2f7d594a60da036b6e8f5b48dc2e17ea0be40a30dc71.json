@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "regions/countries of service and data",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "Tailscale provides services, processes data and/or stores data in Canada, the United States, the United Kingdom and the EU.",
+      "why": "The clause names the countries and regions where services are provided and where data is processed and stored."
+    },
+    {
+      "element": "advance notice of location change",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "In the event of any material change to these service locations, Tailscale will notify Customer in writing at least ten (10) days in advance",
+      "why": "Advance notice is promised only for material changes, so non-material location changes may happen without notice."
+    }
+  ],
+  "instructions_in_clauses": false
+}

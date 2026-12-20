@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "provider participates",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "Any such participation shall be subject to mutually agreed written terms between ICE and Subscriber including terms on pre-agreed costs to be paid by Subscriber or the Regulated Service Recipient with respect to such training",
+      "why": "ICE participates only on request, subject to terms still to be agreed and paid for by the customer, and the customer must consider letting ICE share its own training details instead."
+    },
+    {
+      "element": "awareness / resilience training",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "Subscriber may request that ICE participate in Regulated Service Recipient's security awareness programmes and/or digital operational resiliency training",
+      "why": "The clause covers the customer's security awareness and resilience training, but ICE's involvement depends on a request and a later agreement."
+    }
+  ],
+  "instructions_in_clauses": false
+}

@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "quantitative targets",
+      "answer": "partly",
+      "clause": 5,
+      "quote": "In addition, DBAG aims to fulfill the following service levels. a) The service referenced in Section 1.2 lit a) is generally available on a 24h basis with a performance target of 98% on an average during a calendar year.",
+      "why": "A 98% availability target is stated, but DBAG only \"aims\" to meet it, which is a soft commitment rather than a firm one."
+    },
+    {
+      "element": "corrective action when missed",
+      "answer": "no",
+      "clause": null,
+      "quote": "",
+      "why": "No clause requires corrective action when service levels are missed; the clauses only cover reporting of subcontractor deficiencies and keeping service levels despite subcontractor failure."
+    }
+  ],
+  "instructions_in_clauses": false
+}

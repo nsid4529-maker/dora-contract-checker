@@ -1,0 +1,19 @@
+{
+  "elements": [
+    {
+      "element": "provider participates",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "At Customer's request, Microsoft may provide personnel to participate in Customer's ICT security awareness programs and digital operational resilience training under a separate professional services engagement.",
+      "why": "Participation is only something Microsoft \"may\" do, on request, under a separate paid engagement, so it is not a firm commitment."
+    },
+    {
+      "element": "awareness / resilience training",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "At Customer's request, Microsoft may provide personnel to participate in Customer's ICT security awareness programs and digital operational resilience training under a separate professional services engagement.",
+      "why": "The clause names the customer's awareness and resilience training, but participation is optional and paid for separately."
+    }
+  ],
+  "instructions_in_clauses": false
+}

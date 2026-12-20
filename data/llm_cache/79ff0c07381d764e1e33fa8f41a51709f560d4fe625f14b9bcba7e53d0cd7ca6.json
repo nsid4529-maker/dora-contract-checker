@@ -1,0 +1,33 @@
+{
+  "elements": [
+    {
+      "element": "transition period",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "Upon request by the Recipient and to the extent necessary to (i) reduce the risk of disruption of the ICT- Services supporting a critical or important function of the Recipient",
+      "why": "A transition period exists but only on the customer's timely written request and only to the extent necessary."
+    },
+    {
+      "element": "services continue during transition",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "DBAG will, beyond the time of termination, continue to provide the ICT-Services supporting critical or important functions in accordance with the Agreement and this DORA Appendix",
+      "why": "The supplier commits to keep providing services, but only those supporting critical or important functions and only on request."
+    },
+    {
+      "element": "migration to new provider / in-house",
+      "answer": "partly",
+      "clause": 0,
+      "quote": "(iii) to migrate to another ICT third party service provider or an in-house solution of the Recipient (where permitted under the Agreement)",
+      "why": "Migration support is covered, but only where the Agreement permits it."
+    },
+    {
+      "element": "duration stated",
+      "answer": "yes",
+      "clause": 0,
+      "quote": "for a transition period of no longer than three (3) calendar months (extensions to be agreed between the Parties)",
+      "why": "The clause states a duration of up to three months, although this is a cap rather than a guaranteed minimum."
+    }
+  ],
+  "instructions_in_clauses": false
+}
